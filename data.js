@@ -15,29 +15,29 @@ const INVESTOR_DATA = {
     linkedin: "https://www.linkedin.com/in/jaime-danus-bontempini"
   },
 
-  // 2. Track Record Real (Auditado en Rankia / MyPortfolio — Noviembre 2026)
+  // 2. Track Record Real (Auditado en Rankia / MyPortfolio — 20 Noviembre 2026)
   trackRecord: {
     rankiaPublicUrl: "https://myportfolio.rankia.com/portfolios/public/64ae6d6b-8717-4959-add8-2eddeb9287eb?cmp=1&metric=twr&tab=posiciones",
     stats: {
-      period: "2 oct 2026 – 13 nov 2026",
-      alpha: "+8,87%", // +8,9 p.p. vs benchmark (-2,01%)
+      period: "2 oct 2026 – 20 nov 2026",
+      alpha: "+6,10%", // +6,1 p.p. vs benchmark (-9,51%)
       alphaBenchmark: "Vanguard S&P 500 ETF (con dividendos)",
-      portfolioReturn: "+6,86%",
-      benchmarkReturn: "-2,01%",
-      totalValue: "10.686,44 €",
+      portfolioReturn: "-3,41%",
+      benchmarkReturn: "-9,51%",
+      totalValue: "9.603,85 €",
       initialCapital: "10.000,00 €",
-      investedCapital: "10.191,37 € (96,09%)",
-      cashWeight: "414,69 € (3,91%)",
-      realizedProfit: "+161,55 €",
+      investedCapital: "9.043,07 € (94,16%)",
+      cashWeight: "560,78 € (5,84%)",
+      realizedProfit: "+83,13 €",
       bestRealizedTrade: "+44,52% (XP Inc.)",
-      openPositionsCount: "14 Posiciones Activas"
+      openPositionsCount: "15 Posiciones Activas"
     },
     
-    // Evolución de rentabilidad acumulada (%) del 2 de Octubre al 13 de Noviembre de 2026 (Datos Oficiales MyPortfolio Rankia)
+    // Evolución de rentabilidad acumulada (%) del 2 de Octubre al 20 de Noviembre de 2026 (Datos Oficiales MyPortfolio Rankia)
     chart: {
-      labels: ["2 oct", "5 oct", "8 oct", "12 oct", "15 oct", "16 oct", "19 oct", "21 oct", "23 oct", "26 oct", "28 oct", "30 oct", "2 nov", "4 nov", "6 nov", "9 nov", "11 nov", "13 nov"],
-      portfolioData: [0.0, 1.06, -0.09, 2.30, 1.27, 2.25, 0.67, 1.39, -1.07, 0.34, 1.78, 2.95, 4.19, 6.75, 5.62, 6.12, 7.15, 6.86],
-      benchmarkData: [0.0, 0.06, -1.79, -0.60, -1.13, -1.10, -1.50, -0.50, -2.73, -1.96, -1.85, -0.33, -2.29, -0.45, -4.68, -4.46, -2.15, -2.01]
+      labels: ["2 oct", "5 oct", "8 oct", "12 oct", "15 oct", "16 oct", "19 oct", "21 oct", "23 oct", "26 oct", "28 oct", "30 oct", "2 nov", "4 nov", "6 nov", "9 nov", "11 nov", "13 nov", "16 nov", "18 nov", "20 nov"],
+      portfolioData: [0.0, 1.06, -0.09, 2.30, 1.27, 2.25, 0.67, 1.39, -1.07, 0.34, 1.78, 2.95, 4.19, 6.75, 5.62, 6.12, 7.15, 6.86, 4.80, 0.60, -3.41],
+      benchmarkData: [0.0, 0.06, -1.79, -0.60, -1.13, -1.10, -1.50, -0.50, -2.73, -1.96, -1.85, -0.33, -2.29, -0.45, -4.68, -4.46, -2.15, -2.01, -3.90, -5.20, -9.51]
     },
 
     // Posiciones cerradas (Track Record monetizado)
@@ -64,22 +64,23 @@ const INVESTOR_DATA = {
       }
     ],
 
-    // Cartera activa (14 posiciones auditadas en MyPortfolio Rankia a 13 de noviembre de 2026)
+    // Cartera activa (15 posiciones auditadas en MyPortfolio Rankia a 20 de noviembre de 2026)
     openPositions: [
-      { name: "Amper, S.A.", ticker: "AMP.MC", weight: "9,95%", value: "1.054,79 €", returnPct: "+5,82%", isThesis: true, thesisId: "amper" },
-      { name: "Grenergy Renovables", ticker: "GRE.MC", weight: "9,03%", value: "958,06 €", returnPct: "-7,27%", isThesis: true, thesisId: "grenergy-renovables" },
-      { name: "JPMorgan Chase & Co.", ticker: "JPM", weight: "8,89%", value: "942,70 €", returnPct: "+6,43%", isThesis: false },
-      { name: "Electrolux AB", ticker: "ELUX-A.ST", weight: "7,83%", value: "830,25 €", returnPct: "+18,61%", isThesis: false },
-      { name: "Wizz Air Holdings", ticker: "WIZZ.L", weight: "7,74%", value: "820,53 €", returnPct: "+10,48%", isThesis: false },
-      { name: "Douglas AG", ticker: "DOU.F", weight: "6,99%", value: "741,00 €", returnPct: "+8,18%", isThesis: true, thesisId: "douglas-ag" },
-      { name: "Forvia SE", ticker: "FRVIA.PA", weight: "6,35%", value: "673,31 €", returnPct: "-3,81%", isThesis: false },
-      { name: "Grifols, S.A.", ticker: "GRF.MC", weight: "6,34%", value: "672,07 €", returnPct: "+22,19%", isThesis: false },
-      { name: "Meliá Hotels International", ticker: "MEL.MC", weight: "6,14%", value: "651,61 €", returnPct: "+8,60%", isThesis: false },
-      { name: "Atalaya Mining Plc", ticker: "ATYM.L", weight: "5,65%", value: "599,40 €", returnPct: "-18,59%", isThesis: false },
-      { name: "Slb N.V.", ticker: "SLB", weight: "5,44%", value: "577,07 €", returnPct: "+8,27%", isThesis: false },
-      { name: "Moody's Corporation", ticker: "MCO", weight: "5,42%", value: "574,36 €", returnPct: "+17,56%", isThesis: false },
-      { name: "Acciona, S.A.", ticker: "ANA.MC", weight: "5,38%", value: "570,22 €", returnPct: "-4,96%", isThesis: false },
-      { name: "Colonial SFL SOCIMI", ticker: "COL.MC", weight: "4,96%", value: "526,01 €", returnPct: "+5,20%", isThesis: true, thesisId: "colonial-sfl" }
+      { name: "Grenergy Renovables", ticker: "GRE.MC", weight: "7,49%", value: "719,25 €", returnPct: "-30,39%", isThesis: true, thesisId: "grenergy-renovables" },
+      { name: "Amper, S.A.", ticker: "AMP.MC", weight: "6,95%", value: "667,01 €", returnPct: "-5,37%", isThesis: true, thesisId: "amper" },
+      { name: "Electrolux AB", ticker: "ELUX-A.ST", weight: "6,77%", value: "650,54 €", returnPct: "+6,71%", isThesis: false },
+      { name: "OKEA Asa", ticker: "OKEA.OL", weight: "6,76%", value: "649,46 €", returnPct: "-0,08%", isThesis: false },
+      { name: "Atalaya Mining Plc", ticker: "ATYM.L", weight: "6,76%", value: "649,39 €", returnPct: "-24,56%", isThesis: false },
+      { name: "Grifols, S.A.", ticker: "GRF.MC", weight: "6,55%", value: "629,09 €", returnPct: "+14,38%", isThesis: false },
+      { name: "Meliá Hotels International", ticker: "MEL.MC", weight: "6,25%", value: "600,70 €", returnPct: "+8,31%", isThesis: false },
+      { name: "Forvia SE", ticker: "FRVIA.PA", weight: "6,24%", value: "598,84 €", returnPct: "-14,45%", isThesis: false },
+      { name: "Wizz Air Holdings", ticker: "WIZZ.L", weight: "6,14%", value: "589,87 €", returnPct: "+4,27%", isThesis: false },
+      { name: "Caltagirone S.p.A.", ticker: "CALT.MI", weight: "6,08%", value: "584,14 €", returnPct: "-2,64%", isThesis: false },
+      { name: "JPMorgan Chase & Co.", ticker: "JPM", weight: "6,03%", value: "578,89 €", returnPct: "-4,12%", isThesis: false },
+      { name: "Douglas AG", ticker: "DOU.F", weight: "6,02%", value: "578,33 €", returnPct: "-1,25%", isThesis: true, thesisId: "douglas-ag" },
+      { name: "Moody's Corporation", ticker: "MCO", weight: "5,52%", value: "530,28 €", returnPct: "+8,54%", isThesis: false },
+      { name: "Slb N.V.", ticker: "SLB", weight: "5,36%", value: "515,01 €", returnPct: "-3,37%", isThesis: false },
+      { name: "Colonial SFL SOCIMI", ticker: "COL.MC", weight: "5,23%", value: "502,27 €", returnPct: "+0,45%", isThesis: true, thesisId: "colonial-sfl" }
     ]  },
 
   // 3. Catálogo de Tesis de Inversión Reales de Jaime Danús
