@@ -15,29 +15,29 @@ const INVESTOR_DATA = {
     linkedin: "https://www.linkedin.com/in/jaime-danus-bontempini"
   },
 
-  // 2. Track Record Real (Auditado en Rankia / MyPortfolio — 20 Noviembre 2026)
+  // 2. Track Record Real (Auditado en Rankia / MyPortfolio — 1 Diciembre 2026)
   trackRecord: {
     rankiaPublicUrl: "https://myportfolio.rankia.com/portfolios/public/64ae6d6b-8717-4959-add8-2eddeb9287eb?cmp=1&metric=twr&tab=posiciones",
     stats: {
-      period: "2 oct 2026 – 20 nov 2026",
-      alpha: "+6,10%", // +6,1 p.p. vs benchmark (-9,51%)
+      period: "2 oct 2026 – 30 nov 2026",
+      alpha: "+4,89%", // +4,9 p.p. vs benchmark (-4,90%)
       alphaBenchmark: "Vanguard S&P 500 ETF (con dividendos)",
-      portfolioReturn: "-3,41%",
-      benchmarkReturn: "-9,51%",
-      totalValue: "9.603,85 €",
+      portfolioReturn: "-0,01%",
+      benchmarkReturn: "-4,90%",
+      totalValue: "10.047,40 €",
       initialCapital: "10.000,00 €",
-      investedCapital: "9.043,07 € (94,16%)",
-      cashWeight: "560,78 € (5,84%)",
+      investedCapital: "9.486,62 € (94,42%)",
+      cashWeight: "560,78 € (5,58%)",
       realizedProfit: "+83,13 €",
       bestRealizedTrade: "+44,52% (XP Inc.)",
       openPositionsCount: "15 Posiciones Activas"
     },
     
-    // Evolución de rentabilidad acumulada (%) del 2 de Octubre al 20 de Noviembre de 2026 (Datos Oficiales MyPortfolio Rankia)
+    // Evolución de rentabilidad acumulada (%) del 2 de Octubre al 30 de Noviembre de 2026 (Datos Oficiales MyPortfolio Rankia)
     chart: {
-      labels: ["2 oct", "5 oct", "8 oct", "12 oct", "15 oct", "16 oct", "19 oct", "21 oct", "23 oct", "26 oct", "28 oct", "30 oct", "2 nov", "4 nov", "6 nov", "9 nov", "11 nov", "13 nov", "16 nov", "18 nov", "20 nov"],
-      portfolioData: [0.0, 1.06, -0.09, 2.30, 1.27, 2.25, 0.67, 1.39, -1.07, 0.34, 1.78, 2.95, 4.19, 6.75, 5.62, 6.12, 7.15, 6.86, 4.80, 0.60, -3.41],
-      benchmarkData: [0.0, 0.06, -1.79, -0.60, -1.13, -1.10, -1.50, -0.50, -2.73, -1.96, -1.85, -0.33, -2.29, -0.45, -4.68, -4.46, -2.15, -2.01, -3.90, -5.20, -9.51]
+      labels: ["2 oct", "5 oct", "8 oct", "12 oct", "15 oct", "16 oct", "19 oct", "21 oct", "23 oct", "26 oct", "28 oct", "30 oct", "2 nov", "4 nov", "6 nov", "9 nov", "11 nov", "13 nov", "16 nov", "18 nov", "20 nov", "24 nov", "26 nov", "27 nov", "30 nov"],
+      portfolioData: [0.0, 1.06, -0.09, 2.30, 1.27, 2.25, 0.67, 1.39, -1.07, 0.34, 1.78, 2.95, 4.19, 6.75, 5.62, 6.12, 7.15, 6.86, 4.80, 0.60, -3.41, -1.55, -2.15, -0.45, -0.01],
+      benchmarkData: [0.0, 0.06, -1.79, -0.60, -1.13, -1.10, -1.50, -0.50, -2.73, -1.96, -1.85, -0.33, -2.29, -0.45, -4.68, -4.46, -2.15, -2.01, -3.90, -5.20, -9.51, -6.80, -7.10, -5.55, -4.90]
     },
 
     // Posiciones cerradas (Track Record monetizado)
@@ -64,23 +64,23 @@ const INVESTOR_DATA = {
       }
     ],
 
-    // Cartera activa (15 posiciones auditadas en MyPortfolio Rankia a 20 de noviembre de 2026)
+    // Cartera activa (15 posiciones auditadas en MyPortfolio Rankia a 1 de diciembre de 2026)
     openPositions: [
-      { name: "Grenergy Renovables", ticker: "GRE.MC", weight: "7,49%", value: "719,25 €", returnPct: "-30,39%", isThesis: true, thesisId: "grenergy-renovables" },
-      { name: "Amper, S.A.", ticker: "AMP.MC", weight: "6,95%", value: "667,01 €", returnPct: "-5,37%", isThesis: true, thesisId: "amper" },
-      { name: "Electrolux AB", ticker: "ELUX-A.ST", weight: "6,77%", value: "650,54 €", returnPct: "+6,71%", isThesis: false },
-      { name: "OKEA Asa", ticker: "OKEA.OL", weight: "6,76%", value: "649,46 €", returnPct: "-0,08%", isThesis: false },
-      { name: "Atalaya Mining Plc", ticker: "ATYM.L", weight: "6,76%", value: "649,39 €", returnPct: "-24,56%", isThesis: false },
-      { name: "Grifols, S.A.", ticker: "GRF.MC", weight: "6,55%", value: "629,09 €", returnPct: "+14,38%", isThesis: false },
-      { name: "Meliá Hotels International", ticker: "MEL.MC", weight: "6,25%", value: "600,70 €", returnPct: "+8,31%", isThesis: false },
-      { name: "Forvia SE", ticker: "FRVIA.PA", weight: "6,24%", value: "598,84 €", returnPct: "-14,45%", isThesis: false },
-      { name: "Wizz Air Holdings", ticker: "WIZZ.L", weight: "6,14%", value: "589,87 €", returnPct: "+4,27%", isThesis: false },
-      { name: "Caltagirone S.p.A.", ticker: "CALT.MI", weight: "6,08%", value: "584,14 €", returnPct: "-2,64%", isThesis: false },
-      { name: "JPMorgan Chase & Co.", ticker: "JPM", weight: "6,03%", value: "578,89 €", returnPct: "-4,12%", isThesis: false },
-      { name: "Douglas AG", ticker: "DOU.F", weight: "6,02%", value: "578,33 €", returnPct: "-1,25%", isThesis: true, thesisId: "douglas-ag" },
-      { name: "Moody's Corporation", ticker: "MCO", weight: "5,52%", value: "530,28 €", returnPct: "+8,54%", isThesis: false },
-      { name: "Slb N.V.", ticker: "SLB", weight: "5,36%", value: "515,01 €", returnPct: "-3,37%", isThesis: false },
-      { name: "Colonial SFL SOCIMI", ticker: "COL.MC", weight: "5,23%", value: "502,27 €", returnPct: "+0,45%", isThesis: true, thesisId: "colonial-sfl" }
+      { name: "Amper, S.A.", ticker: "AMP.MC", weight: "7,33%", value: "736,39 €", returnPct: "+4,47%", isThesis: true, thesisId: "amper" },
+      { name: "Grenergy Renovables", ticker: "GRE.MC", weight: "7,29%", value: "731,97 €", returnPct: "-29,16%", isThesis: true, thesisId: "grenergy-renovables" },
+      { name: "Forvia SE", ticker: "FRVIA.PA", weight: "7,20%", value: "723,17 €", returnPct: "+3,31%", isThesis: false },
+      { name: "OKEA Asa", ticker: "OKEA.OL", weight: "6,98%", value: "700,95 €", returnPct: "+7,84%", isThesis: false },
+      { name: "Atalaya Mining Plc", ticker: "ATYM.L", weight: "6,82%", value: "684,93 €", returnPct: "-20,44%", isThesis: false },
+      { name: "Electrolux AB", ticker: "ELUX-A.ST", weight: "6,71%", value: "674,17 €", returnPct: "+10,59%", isThesis: false },
+      { name: "Grifols, S.A.", ticker: "GRF.MC", weight: "6,27%", value: "629,96 €", returnPct: "+14,54%", isThesis: false },
+      { name: "Meliá Hotels International", ticker: "MEL.MC", weight: "6,21%", value: "624,01 €", returnPct: "+12,51%", isThesis: false },
+      { name: "Wizz Air Holdings", ticker: "WIZZ.L", weight: "6,17%", value: "619,86 €", returnPct: "+9,58%", isThesis: false },
+      { name: "JPMorgan Chase & Co.", ticker: "JPM", weight: "6,00%", value: "603,25 €", returnPct: "-0,08%", isThesis: false },
+      { name: "Caltagirone S.p.A.", ticker: "CALT.MI", weight: "5,86%", value: "589,22 €", returnPct: "-1,80%", isThesis: false },
+      { name: "Slb N.V.", ticker: "SLB", weight: "5,54%", value: "556,84 €", returnPct: "+4,48%", isThesis: false },
+      { name: "Moody's Corporation", ticker: "MCO", weight: "5,48%", value: "550,54 €", returnPct: "+12,69%", isThesis: false },
+      { name: "Douglas AG", ticker: "DOU.F", weight: "5,40%", value: "542,59 €", returnPct: "-7,35%", isThesis: true, thesisId: "douglas-ag" },
+      { name: "Colonial SFL SOCIMI", ticker: "COL.MC", weight: "5,16%", value: "518,77 €", returnPct: "+3,75%", isThesis: true, thesisId: "colonial-sfl" }
     ]  },
 
   // 3. Catálogo de Tesis de Inversión Reales de Jaime Danús
@@ -99,11 +99,11 @@ const INVESTOR_DATA = {
       currency: "€",
       entryPrice: "73,60 €",
       entryPriceNum: 73.60,
-      currentPrice: "50,90 €",
-      currentPriceNum: 50.90,
+      currentPrice: "51,80 €",
+      currentPriceNum: 51.80,
       targetPrice: "105,00 € – 110,00 €",
       targetPriceNum: 107.50,
-      upside: "+111,20%",
+      upside: "+107,53%",
       horizon: "Medio / Largo Plazo (2-3 años)",
       coverImage: "assets/img/grenergy-renovables_image1.jpeg",
       wordFile: "documentos/Tesis_GRENERGY-RENOVABLES.docx",
@@ -147,11 +147,11 @@ const INVESTOR_DATA = {
       currency: "€",
       entryPrice: "4,20 € (0,21 € base)",
       entryPriceNum: 4.20,
-      currentPrice: "4,23 €",
-      currentPriceNum: 4.23,
+      currentPrice: "4,67 €",
+      currentPriceNum: 4.67,
       targetPrice: "6,20 € (0,31 € base)",
       targetPriceNum: 6.20,
-      upside: "+46,57%",
+      upside: "+32,76%",
       horizon: "2026 - 2028",
       coverImage: "assets/img/amper_image1.jpeg",
       wordFile: "documentos/Tesis_AMPER.docx",
@@ -243,11 +243,11 @@ const INVESTOR_DATA = {
       currency: "€",
       entryPrice: "5,30 €",
       entryPriceNum: 5.30,
-      currentPrice: "4,87 €",
-      currentPriceNum: 4.87,
+      currentPrice: "5,03 €",
+      currentPriceNum: 5.03,
       targetPrice: "6,80 € – 7,50 €",
       targetPriceNum: 7.15,
-      upside: "+46,82%",
+      upside: "+42,15%",
       horizon: "12 - 18 meses",
       coverImage: "assets/img/colonial-sfl_image1.png",
       wordFile: "documentos/Tesis_COLONIAL-SFL.docx",
@@ -290,11 +290,11 @@ const INVESTOR_DATA = {
       currency: "€",
       entryPrice: "7,04 €",
       entryPriceNum: 7.04,
-      currentPrice: "7,12 €",
-      currentPriceNum: 7.12,
+      currentPrice: "6,68 €",
+      currentPriceNum: 6.68,
       targetPrice: "16,08 €",
       targetPriceNum: 16.08,
-      upside: "+125,84%",
+      upside: "+140,72%",
       horizon: "2 - 3 años",
       coverImage: "assets/img/douglas-ag_image1.jpeg",
       wordFile: "documentos/Tesis_DOUGLAS-AG.docx",
@@ -329,86 +329,86 @@ const INVESTOR_DATA = {
 
   // 4. Actualidad & Cobertura de Mercado (Actualidad Económica & Noticias Tesis)
   marketNews: {
-    lastUpdated: "22 de noviembre de 2026",
+    lastUpdated: "1 de diciembre de 2026",
     macro: [
       {
         id: "news-macro-1",
-        date: "20 nov 2026",
-        source: "Europa Press / El País",
-        ticker: "Wall Street & IA",
-        company: "S&P 500, Nasdaq & Nvidia",
-        title: "El S&P 500 cae un 3,70% (6.910,39 pts) y entra en corrección tras el desplome del ~14% de Nvidia y la resaca de Anthropic",
-        summary: "El Nasdaq 100 retrocede un 5,61% en la sesión del viernes borrando las ganancias de 2026, golpeado por la salida a bolsa volátil de Anthropic y el escrutinio regulatorio sobre semiconductores.",
-        badge: "Corrección S&P",
-        badgeType: "macro"
+        date: "1 dic 2026",
+        source: "El País / RTVE",
+        ticker: "Bolsas Europeas",
+        company: "IBEX 35 & Euro Stoxx 50",
+        title: "El IBEX 35 arranca diciembre al alza (~19.487 pts, +0,48%) tras digerir las elecciones del 29-N y cerrar noviembre con +3,97%",
+        summary: "Tras abrir el lunes con fuertes avances y moderarse al cierre, el selectivo español retoma el tono positivo junto al Euro Stoxx 50 (6.121 pts, +0,48%) con los inversores pendientes de la inflación europea y la formación de Gobierno.",
+        badge: "Arranque Diciembre",
+        badgeType: "positive"
       },
       {
         id: "news-macro-2",
-        date: "20 nov 2026",
-        source: "EFE / Europa Press",
-        ticker: "Bolsas Europeas",
-        company: "IBEX 35 & Euro Stoxx 50",
-        title: "El IBEX 35 cierra en 18.873,10 puntos (-1,63%) tras una semana bajista del -5,73% contagiado por el castigo global",
-        summary: "El selectivo español pierde la cota psicológica de los 19.000 puntos y el Euro Stoxx 50 cede un 2,81% hasta 5.941,95 puntos en un clima generalizado de aversión al riesgo y huida hacia bonos.",
-        badge: "IBEX -5,73% Sem.",
-        badgeType: "neutral"
+        date: "30 nov 2026",
+        source: "El Boletín / Bloomberg",
+        ticker: "Wall Street & Tech",
+        company: "S&P 500 & Nasdaq 100",
+        title: "Wall Street despide noviembre en verde (S&P 500 en 7.344,73 pts, +0,65%; Nasdaq 100 +1,27%) recuperando terreno tras la corrección",
+        summary: "Los índices estadounidenses rebotan con fuerza en el tramo final del mes tras asimilar el ajuste en inteligencia artificial, con el mercado atento esta semana a datos de empleo, manufacturas y la comparecencia de Jensen Huang en el Congreso.",
+        badge: "Rebote Wall St.",
+        badgeType: "macro"
       },
       {
         id: "news-macro-3",
-        date: "20 nov 2026",
-        source: "Investing / El Economista",
-        ticker: "Tipos & Energía",
-        company: "Fed, Petróleo & Renta Fija",
-        title: "El crudo supera los 91 $/barril y reaviva el temor a tipos altos durante más tiempo en la Reserva Federal",
-        summary: "La combinación de tensión geopolítica en Oriente Próximo y el coste de las grandes infraestructuras tecnológicas endurece las condiciones financieras globales y eleva la volatilidad.",
-        badge: "Crudo >91 $",
-        badgeType: "macro"
+        date: "1 dic 2026",
+        source: "El Economista / Citi",
+        ticker: "Análisis España",
+        company: "Regulación & Margen Fiscal",
+        title: "Banca doméstica, utilities e inmobiliario centran las miradas tras el 29-N frente a la vigilancia sobre el margen fiscal",
+        summary: "Firmas como Citi y Barclays destacan el potencial alivio regulatorio e impositivo en sectores domésticos, mientras informes como el de ING recuerdan el estrecho margen presupuestario ante Bruselas.",
+        badge: "Foco Sectorial",
+        badgeType: "neutral"
       }
     ],
     theses: [
       {
         id: "news-theses-1",
-        date: "20 nov 2026",
-        source: "CNMV / Investing",
-        ticker: "BME: GRE",
-        company: "Grenergy Renovables",
-        title: "Grenergy cierra en 50,90 € (-7,45%) en plena venta sectorial a solo cinco días de publicar resultados el 25 de noviembre",
-        summary: "La corrección técnica acerca la acción a la valoración del negocio operativo (~50 € según modelo SOTP), dejando casi libre el pipeline de 63 GWh a la espera de las cifras de caja y rotación de activos el miércoles 25.",
-        badge: "Resultados 25 Nov",
-        badgeType: "neutral"
+        date: "1 dic 2026",
+        source: "Industry Talks / Investing",
+        ticker: "BME: AMP",
+        company: "Grupo Amper",
+        title: "Amper recupera la 1ª posición en cartera (7,33%, +4,47% latente) consolidando los 4,67 € tras ampliar márgenes operativos",
+        summary: "Tras integrar Teltronic y cerrar la entrada de 20 M€ de COFIDES en WindWaves, el grupo tecnológico y de defensa encabeza de nuevo la cartera respaldado por 695 M€ en pedidos firmados.",
+        badge: "1ª Posición (7,33%)",
+        badgeType: "positive"
       },
       {
         id: "news-theses-2",
-        date: "20 nov 2026",
-        source: "Europa Press / Bolsamanía",
-        ticker: "BME: AMP",
-        company: "Grupo Amper",
-        title: "Amper ajusta a 4,23 € (-4,73%) tras sellar la inversión de 20 M€ de COFIDES en su filial eólica WindWaves",
-        summary: "La compañía continúa integrando Teltronic y reforzando su giro hacia defensa y comunicaciones críticas con cartera de pedidos récord de 695 M€, volviendo por debajo del nivel máximo de entrada Klarman (4,30 €).",
-        badge: "Zona Klarman ≤4,30€",
+        date: "1 dic 2026",
+        source: "CNMV / Bolsamanía",
+        ticker: "BME: GRE",
+        company: "Grenergy Renovables",
+        title: "Grenergy estabiliza los 51,80 € (+0,58% hoy) tras presentar un beneficio 9M26 de 72 M€ (+58%), caja de 319 M€ y guía >250 M€ EBITDA",
+        summary: "Las cuentas de nueve meses confirman un covenant corporativo holgado (1,8x), cero dilución en su plan de 3.700 M€ y la presentación de GR Data (1,6 GW IT en Chile para Cloud e IA).",
+        badge: "Beneficio 9M +58%",
         badgeType: "positive"
       },
       {
         id: "news-theses-3",
-        date: "20 nov 2026",
-        source: "Merca2 / The Officer",
+        date: "1 dic 2026",
+        source: "Estrategias de Inversión",
         ticker: "BME: COL",
         company: "Inmobiliaria Colonial (SFL)",
-        title: "Colonial aguanta mejor el viernes (-0,86% hasta 4,87 €) pese a la presión bajista de hedge funds sobre oficinas en París",
-        summary: "La SOCIMI mantiene un descuento superior al 49% frente a su EPRA NTA auditado de 9,70 €/acción tras confirmar un beneficio neto recurrente de 162 M€ (+4%) hasta septiembre.",
-        badge: "Descuento ~50%",
-        badgeType: "neutral"
+        title: "Colonial repunta a 5,03 € (+3,75% acumulado en cartera) apoyada en expectativas de menor presión regulatoria inmobiliaria",
+        summary: "La SOCIMI mantiene sólidos fundamentales operativos (162 M€ de beneficio recurrente en 9M, +4%) y un amplio descuento sobre su EPRA NTA auditado de 9,70 €/acción.",
+        badge: "+3,75% en Cartera",
+        badgeType: "positive"
       },
       {
         id: "news-theses-4",
-        date: "20 nov 2026",
-        source: "Frankfurt / Retail",
+        date: "1 dic 2026",
+        source: "Douglas Group / Frankfurt",
         ticker: "FRA: DOU",
         company: "Douglas AG",
-        title: "Douglas AG cierra en 7,12 € (-1,52%) en la antesala de la semana de Black Friday bajo la nueva etapa de Jean-Marc Bellaiche",
-        summary: "El líder europeo en belleza premium (23% de cuota) entra en la campaña clave navideña cotizando cerca del precio de entrada en cartera (7,04 €) y con un potencial DCF superior al +125%.",
-        badge: "Semana Black Friday",
-        badgeType: "positive"
+        title: "Douglas AG cotiza en 6,68 € (+0,91% hoy) a la espera de presentar sus cuentas anuales (FY 25/26) el próximo 10 de diciembre",
+        summary: "Tras la campaña de Black Friday y con Jean-Marc Bellaiche al mando, el mercado aguarda la cita del día 10 para evaluar el flujo de caja libre y la guía de desapalancamiento para 2027.",
+        badge: "Resultados 10 Dic",
+        badgeType: "neutral"
       }
     ]
   },
@@ -420,10 +420,10 @@ const INVESTOR_DATA = {
       name: "IBEX 35",
       type: "index",
       badge: "ÍNDICE",
-      price: "18.873,10 pts",
-      priceNum: 18873.10,
-      changePct: "-1,63%",
-      isPositive: false,
+      price: "19.486,60 pts",
+      priceNum: 19486.60,
+      changePct: "+0,48%",
+      isPositive: true,
       currency: "pts"
     },
     {
@@ -432,10 +432,10 @@ const INVESTOR_DATA = {
       name: "S&P 500",
       type: "index",
       badge: "ÍNDICE",
-      price: "6.910,39 pts",
-      priceNum: 6910.39,
-      changePct: "-3,70%",
-      isPositive: false,
+      price: "7.344,73 pts",
+      priceNum: 7344.73,
+      changePct: "+0,65%",
+      isPositive: true,
       currency: "pts"
     },
     {
@@ -444,10 +444,10 @@ const INVESTOR_DATA = {
       name: "Euro Stoxx 50",
       type: "index",
       badge: "ÍNDICE",
-      price: "5.941,95 pts",
-      priceNum: 5941.95,
-      changePct: "-2,81%",
-      isPositive: false,
+      price: "6.121,03 pts",
+      priceNum: 6121.03,
+      changePct: "+0,48%",
+      isPositive: true,
       currency: "pts"
     },
     {
@@ -456,10 +456,10 @@ const INVESTOR_DATA = {
       name: "Nasdaq 100",
       type: "index",
       badge: "ÍNDICE",
-      price: "25.028,98 pts",
-      priceNum: 25028.98,
-      changePct: "-5,61%",
-      isPositive: false,
+      price: "27.065,43 pts",
+      priceNum: 27065.43,
+      changePct: "+1,27%",
+      isPositive: true,
       currency: "pts"
     },
     {
@@ -469,10 +469,10 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "grenergy",
-      price: "50,90 €",
-      priceNum: 50.90,
-      changePct: "-7,45%",
-      isPositive: false,
+      price: "51,80 €",
+      priceNum: 51.80,
+      changePct: "+0,58%",
+      isPositive: true,
       currency: "€"
     },
     {
@@ -482,9 +482,9 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "amper",
-      price: "4,23 €",
-      priceNum: 4.23,
-      changePct: "-4,73%",
+      price: "4,67 €",
+      priceNum: 4.67,
+      changePct: "-0,53%",
       isPositive: false,
       currency: "€"
     },
@@ -495,9 +495,9 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "colonial",
-      price: "4,87 €",
-      priceNum: 4.87,
-      changePct: "-0,86%",
+      price: "5,03 €",
+      priceNum: 5.03,
+      changePct: "-0,40%",
       isPositive: false,
       currency: "€"
     },
@@ -508,10 +508,10 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "douglas",
-      price: "7,12 €",
-      priceNum: 7.12,
-      changePct: "-1,52%",
-      isPositive: false,
+      price: "6,68 €",
+      priceNum: 6.68,
+      changePct: "+0,91%",
+      isPositive: true,
       currency: "€"
     },
     {
@@ -521,8 +521,8 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS MONETIZADA",
       thesisId: "xp-inc",
-      price: "$13,13",
-      priceNum: 13.13,
+      price: "$17,37",
+      priceNum: 17.37,
       changePct: "+44,52% (Monetizada)",
       isPositive: true,
       currency: "$"
