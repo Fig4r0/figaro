@@ -4,11 +4,15 @@ import json
 import os
 import sys
 
-TOKEN = os.environ.get('NETLIFY_AUTH_TOKEN', 'nfp_NafgFZbwXdX8ZGnwmncF6UP4FtLUYStFea87')
+TOKEN = os.environ.get('NETLIFY_AUTH_TOKEN')
 SITE_ID = '0ed8822d-d58e-4363-bca4-50b4f423e44d'
 ZIP_PATH = '/Users/jaimedanus/Desktop/jaimedanus-web.zip'
 
 def deploy():
+    if not TOKEN:
+        print("Error: define la variable de entorno NETLIFY_AUTH_TOKEN con tu token de Netlify.")
+        sys.exit(1)
+
     if not os.path.exists(ZIP_PATH):
         print(f"Error: {ZIP_PATH} not found.")
         sys.exit(1)
