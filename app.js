@@ -72,30 +72,30 @@ function initTrackRecordChart() {
         {
           label: 'Mi Cartera (Rankia)',
           data: chartData.portfolioData,
-          borderColor: '#0284c7', // Azul brillante Rankia
-          backgroundColor: 'rgba(2, 132, 199, 0.08)',
+          borderColor: '#c9a96e', // Oro: cartera
+          backgroundColor: (c) => { const g = c.chart.ctx.createLinearGradient(0, 0, 0, c.chart.height || 400); g.addColorStop(0, 'rgba(201, 169, 110, 0.28)'); g.addColorStop(1, 'rgba(201, 169, 110, 0)'); return g; },
           fill: true,
           tension: 0.35,
           borderWidth: 2.5,
-          pointBackgroundColor: '#0284c7',
-          pointBorderColor: '#ffffff',
+          pointBackgroundColor: '#c9a96e',
+          pointBorderColor: '#0a0d13',
           pointBorderWidth: 2,
-          pointRadius: 4,
+          pointRadius: 0,
           pointHoverRadius: 6
         },
         {
           label: (INVESTOR_DATA.trackRecord.stats.alphaBenchmark || 'Vanguard S&P 500 ETF (con dividendos)'),
           data: chartData.benchmarkData,
-          borderColor: '#64748b',
+          borderColor: '#7d8594',
           backgroundColor: 'transparent',
           fill: false,
           borderDash: [5, 5],
           tension: 0.35,
           borderWidth: 2,
-          pointBackgroundColor: '#64748b',
-          pointBorderColor: '#ffffff',
+          pointBackgroundColor: '#7d8594',
+          pointBorderColor: '#0a0d13',
           pointBorderWidth: 2,
-          pointRadius: 3,
+          pointRadius: 0,
           pointHoverRadius: 5
         }
       ]
@@ -108,9 +108,9 @@ function initTrackRecordChart() {
           display: false
         },
         tooltip: {
-          backgroundColor: '#0f172a',
-          titleFont: { family: 'Plus Jakarta Sans', size: 13, weight: '700' },
-          bodyFont: { family: 'Plus Jakarta Sans', size: 12, weight: '600' },
+          backgroundColor: '#11161f', borderColor: 'rgba(201, 169, 110, 0.4)', borderWidth: 1, titleColor: '#f3ede1', bodyColor: '#c9c3b6',
+          titleFont: { family: 'IBM Plex Mono', size: 13, weight: '700' },
+          bodyFont: { family: 'IBM Plex Mono', size: 12, weight: '600' },
           padding: 12,
           cornerRadius: 8,
           callbacks: {
@@ -128,17 +128,17 @@ function initTrackRecordChart() {
             display: false
           },
           ticks: {
-            font: { family: 'Plus Jakarta Sans', size: 11, weight: '500' },
-            color: '#64748b'
+            font: { family: 'IBM Plex Mono', size: 11, weight: '500' },
+            color: '#8d8a82'
           }
         },
         y: {
           grid: {
-            color: '#f1f5f9'
+            color: 'rgba(236, 230, 217, 0.06)'
           },
           ticks: {
-            font: { family: 'Plus Jakarta Sans', size: 11, weight: '600' },
-            color: '#64748b',
+            font: { family: 'IBM Plex Mono', size: 11, weight: '600' },
+            color: '#8d8a82',
             callback: function(value) {
               return (value > 0 ? '+' : '') + value + '%';
             }
@@ -242,8 +242,8 @@ function renderTheses(thesesList) {
 
   if (thesesList.length === 0) {
     container.innerHTML = `
-      <div style="grid-column: 1 / -1; text-align: center; padding: 48px; background: #fff; border: 1px dashed #cbd5e1; border-radius: 12px;">
-        <p style="color: #64748b; font-size: 1.1rem;">No se encontraron tesis con los filtros seleccionados.</p>
+      <div style="grid-column: 1 / -1; text-align: center; padding: 48px; background: var(--bg-card); border: 1px dashed var(--border-subtle); border-radius: 12px;">
+        <p style="color: var(--text-muted); font-size: 1.1rem;">No se encontraron tesis con los filtros seleccionados.</p>
       </div>
     `;
     return;
@@ -979,8 +979,8 @@ function initNewsSection() {
 
     if (items.length === 0) {
       container.innerHTML = `
-        <div style="grid-column: 1 / -1; text-align: center; padding: 36px; background: #fff; border-radius: 12px; border: 1px dashed #cbd5e1;">
-          <p style="color: #64748b;">No hay noticias registradas en esta categoría.</p>
+        <div style="grid-column: 1 / -1; text-align: center; padding: 36px; background: var(--bg-card); border-radius: 12px; border: 1px dashed var(--border-subtle);">
+          <p style="color: var(--text-muted);">No hay noticias registradas en esta categoría.</p>
         </div>
       `;
       return;
@@ -1006,6 +1006,7 @@ function initNewsSection() {
 
         <h3 class="news-card-title">${item.title}</h3>
         <p class="news-card-summary">${item.summary}</p>
+        ${item.url ? `<a class="news-card-link" href="${item.url}" target="_blank" rel="noopener noreferrer">Leer fuente ↗</a>` : ''}
       `;
 
       container.appendChild(card);
