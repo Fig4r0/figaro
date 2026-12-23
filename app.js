@@ -6,7 +6,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initProfileData();
   initTickerTape();
-  initTrackRecordChart();
+  cargarGraficoAlVerlo();
   initTrackTabs();
   renderTrackRecordTables();
   renderTheses(INVESTOR_DATA.theses);
@@ -57,6 +57,21 @@ function initProfileData() {
  */
 let performanceChart = null;
 
+// La librería del gráfico solo se descarga cuando el visitante se acerca a él
+function cargarGraficoAlVerlo() {
+  const lienzo = document.getElementById('performanceChart');
+  if (!lienzo) return;
+  const cargar = () => {
+    const s = document.createElement('script');
+    s.src = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js';
+    s.onload = initTrackRecordChart;
+    document.head.appendChild(s);
+  };
+  if (!('IntersectionObserver' in window)) { cargar(); return; }
+  const o = new IntersectionObserver(e => { if (e.some(x => x.isIntersecting)) { o.disconnect(); cargar(); } }, { rootMargin: '800px' });
+  o.observe(lienzo.parentElement);
+}
+
 function initTrackRecordChart() {
   const ctx = document.getElementById('performanceChart');
   if (!ctx) return;
@@ -72,12 +87,12 @@ function initTrackRecordChart() {
         {
           label: 'Mi Cartera (Rankia)',
           data: chartData.portfolioData,
-          borderColor: '#c9a96e', // Oro: cartera
-          backgroundColor: (c) => { const g = c.chart.ctx.createLinearGradient(0, 0, 0, c.chart.height || 400); g.addColorStop(0, 'rgba(201, 169, 110, 0.28)'); g.addColorStop(1, 'rgba(201, 169, 110, 0)'); return g; },
+          borderColor: '#9db3d3',
+          backgroundColor: (c) => { const g = c.chart.ctx.createLinearGradient(0, 0, 0, c.chart.height || 400); g.addColorStop(0, 'rgba(157, 179, 211, 0.18)'); g.addColorStop(1, 'rgba(157, 179, 211, 0)'); return g; },
           fill: true,
           tension: 0.35,
           borderWidth: 2.5,
-          pointBackgroundColor: '#c9a96e',
+          pointBackgroundColor: '#9db3d3',
           pointBorderColor: '#0a0d13',
           pointBorderWidth: 2,
           pointRadius: 0,
@@ -108,7 +123,7 @@ function initTrackRecordChart() {
           display: false
         },
         tooltip: {
-          backgroundColor: '#11161f', borderColor: 'rgba(201, 169, 110, 0.4)', borderWidth: 1, titleColor: '#f3ede1', bodyColor: '#c9c3b6',
+          backgroundColor: '#11161f', borderColor: 'rgba(157, 179, 211, 0.4)', borderWidth: 1, titleColor: '#f1f3f6', bodyColor: '#c2c8d2',
           titleFont: { family: 'Inter', size: 13, weight: '700' },
           bodyFont: { family: 'Inter', size: 12, weight: '600' },
           padding: 12,
@@ -129,16 +144,16 @@ function initTrackRecordChart() {
           },
           ticks: {
             font: { family: 'Inter', size: 11, weight: '500' },
-            color: '#8d8a82'
+            color: '#929aa8'
           }
         },
         y: {
           grid: {
-            color: 'rgba(236, 230, 217, 0.06)'
+            color: 'rgba(190, 203, 224, 0.08)'
           },
           ticks: {
             font: { family: 'Inter', size: 11, weight: '600' },
-            color: '#8d8a82',
+            color: '#929aa8',
             callback: function(value) {
               return (value > 0 ? '+' : '') + value + '%';
             }
@@ -152,6 +167,11 @@ function initTrackRecordChart() {
 /**
  * 3. Renderiza las tablas de Track Record Real (Posiciones Cerradas y Cartera Activa)
  */
+function paginaDe(id) {
+  const t = INVESTOR_DATA.theses.find(x => x.id === id);
+  return t && t.page ? t.page : '#tesis';
+}
+
 function renderTrackRecordTables() {
   // A) Posiciones Cerradas
   const closedTbody = document.getElementById('closed-positions-body');
@@ -175,7 +195,7 @@ function renderTrackRecordTables() {
             <span class="status-pill ${isPositive ? 'status-active' : 'status-closed'}">
               ${item.status}
             </span>
-            ${item.thesisId ? `<button class="btn-read-thesis" style="font-size: 0.75rem; padding: 2px 6px;" onclick="openThesisModal('${item.thesisId}')">Ver Tesis</button>` : ''}
+            ${item.thesisId ? `<a class="btn-read-thesis" style="font-size: 0.75rem; padding: 2px 6px;" href="${paginaDe(item.thesisId)}">Leer tesis</a>` : ''}
           </div>
         </td>
       `;
@@ -199,9 +219,7 @@ function renderTrackRecordTables() {
         <td class="${isPositive ? 'text-success' : 'text-danger'}"><strong>${pos.returnPct}</strong></td>
         <td>
           ${pos.isThesis 
-            ? `<button class="btn-read-thesis" style="font-size: 0.8rem; font-weight: 700;" onclick="openThesisModal('${pos.thesisId}')">
-                Tesis en Web →
-              </button>` 
+            ? `<a class="btn-read-thesis" style="font-size: 0.8rem; font-weight: 600;" href="${paginaDe(pos.thesisId)}">Leer tesis</a>` 
             : `<span style="color: var(--text-muted); font-size: 0.78rem;">Cartera</span>`}
         </td>
       `;
@@ -259,14 +277,14 @@ function renderTheses(thesesList) {
 
     card.innerHTML = `
       <div class="thesis-card-img-wrap">
-        <img src="${item.coverImage}" alt="${item.company}" loading="lazy" onerror="this.style.display='none'">
+        <img src="${item.coverImage}" alt="Sede o instalaciones de ${item.company}" width="900" height="560" loading="lazy" decoding="async" onerror="this.style.display='none'">
         <span class="thesis-card-rating-badge">${item.ratingBadge || item.statusLabel}</span>
       </div>
 
       <div class="thesis-card-body">
         <div class="card-top">
           <span class="ticker-badge">${item.ticker}</span>
-          <span class="status-pill ${isClosed ? 'status-closed' : 'status-active'}">
+          <span class="status-pill ${isClosed ? 'status-closed' : item.statusLabel === 'COMPRA' ? 'status-active' : 'status-neutro'}">
             ${item.statusLabel}
           </span>
         </div>
@@ -730,8 +748,7 @@ function initAboutModal() {
   // Elementos que abren el modal Sobre Mí:
   const triggers = [
     document.getElementById('about-vignette-btn'),
-    document.getElementById('hero-about-link'),
-    ...document.querySelectorAll('a[href="#sobre-mi"]')
+    document.getElementById('hero-about-link')
   ];
 
   triggers.forEach(trig => {
@@ -811,7 +828,7 @@ function initTickerTape() {
     if (isThesis) {
       return `
         <div class="ticker-item is-thesis" data-symbol="${item.symbol}">
-          <a href="#tesis" class="ticker-item-link" title="Explorar tesis de inversión de ${item.name}">
+          <a href="${(INVESTOR_DATA.theses.find(t => t.symbol === item.symbol) || {}).page || '#tesis'}" class="ticker-item-link" title="Leer la tesis de ${item.name}">
             ${innerContent}
           </a>
           <span class="ticker-item-separator">/</span>
@@ -852,6 +869,8 @@ async function initDynamicQuotes() {
       if (Date.parse(data.timestamp) < Date.parse(INVESTOR_DATA.quotesUpdatedAt)) return;
 
       const quotes = data.quotes;
+      const hora = document.getElementById('hero-hora');
+      if (hora) hora.textContent = new Date(data.timestamp).toLocaleString('es-ES', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
 
       // 1. Actualización de las Tesis en Tarjetas y Modales
       INVESTOR_DATA.theses.forEach(thesis => {

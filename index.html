@@ -84,13 +84,11 @@
   <!-- Google Fonts: Source Serif 4 (titulares) e Inter (texto y cifras) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 
-  <!-- Chart.js para visualización de Track Record -->
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 
   <!-- Estilos principales -->
-  <link rel="stylesheet" href="styles.css?v=20261223_a3">
+  <link rel="stylesheet" href="styles.css?v=20261223_b1">
 </head>
 <body>
 
@@ -122,38 +120,12 @@
           </button>
 
           <div class="nav-dropdown-menu" id="nav-dropdown-menu" role="menu">
-            <a href="#inicio" class="dropdown-item" role="menuitem">
-              <span class="dropdown-item-icon">🏠</span>
-              <span class="dropdown-item-text">Inicio</span>
-            </a>
-            <div class="dropdown-divider-subtle"></div>
-            <a href="#filosofia" class="dropdown-item" role="menuitem">
-              <span class="dropdown-item-icon">⚖️</span>
-              <span class="dropdown-item-text">Filosofía de Inversión</span>
-            </a>
-            <div class="dropdown-divider-subtle"></div>
-            <a href="#tesis" class="dropdown-item" role="menuitem">
-              <span class="dropdown-item-icon">📊</span>
-              <span class="dropdown-item-text">Tesis de Inversión</span>
-            </a>
-            <div class="dropdown-divider-subtle"></div>
-            <a href="#track-record" class="dropdown-item" role="menuitem">
-              <span class="dropdown-item-icon">📈</span>
-              <span class="dropdown-item-text">Track Record & Cartera</span>
-            </a>
-            <div class="dropdown-divider-subtle"></div>
-            <a href="#actualidad" class="dropdown-item" role="menuitem">
-              <span class="dropdown-item-icon">🌐</span>
-              <span class="dropdown-item-text">Actualidad</span>
-            </a>
-            <div class="dropdown-divider"></div>
-            <a href="#sobre-mi" class="dropdown-item" role="menuitem">
-              <span class="dropdown-item-icon">👤</span>
-              <span class="dropdown-item-text">Sobre Mí</span>
-            </a>
-            <div class="dropdown-divider-subtle"></div>
+            <a href="#tesis" class="dropdown-item" role="menuitem"><span class="dropdown-item-text">Tesis</span></a>
+            <a href="#track-record" class="dropdown-item" role="menuitem"><span class="dropdown-item-text">Cartera</span></a>
+            <a href="#filosofia" class="dropdown-item" role="menuitem"><span class="dropdown-item-text">Método</span></a>
+            <a href="#actualidad" class="dropdown-item" role="menuitem"><span class="dropdown-item-text">Actualidad</span></a>
+            <a href="#sobre-mi" class="dropdown-item" role="menuitem"><span class="dropdown-item-text">Sobre mí</span></a>
             <a href="https://www.linkedin.com/in/jaime-danus-bontempini" target="_blank" rel="noopener noreferrer" class="dropdown-item dropdown-item-external" role="menuitem">
-              <span class="dropdown-item-icon">💼</span>
               <span class="dropdown-item-text">LinkedIn ↗</span>
             </a>
           </div>
@@ -164,8 +136,13 @@
         </a>
       </div>
 
-      <nav class="nav-links">
-        <a href="https://www.linkedin.com/in/jaime-danus-bontempini" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm" style="display: inline-flex; align-items: center; gap: 6px;">
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#tesis">Tesis</a>
+        <a href="#track-record">Cartera</a>
+        <a href="#filosofia">Método</a>
+        <a href="#actualidad">Actualidad</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="https://www.linkedin.com/in/jaime-danus-bontempini" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45c-.88 0-1.6.72-1.6 1.6 0 .89.72 1.61 1.6 1.61.89 0 1.61-.72 1.61-1.61 0-.88-.72-1.6-1.61-1.6z"/></svg>
           LinkedIn
         </a>
@@ -178,98 +155,53 @@
     <section id="inicio" class="hero-section">
       <div class="container hero-container">
         <div class="hero-content">
-          <div class="hero-badge">
-            <span class="pulse-dot"></span>
-            Value Investing & Turnarounds Atractivos
-          </div>
-          <h1 class="hero-title">
-            Jaime Danús <span class="text-highlight">· Inversión con convicción</span>
-          </h1>
+          <h1 class="hero-title">Jaime Danús <small>Tesis de inversión en bolsa europea</small></h1>
           <p class="hero-subtitle">Estudio Economía en la Universidad de Cantabria y publico mis tesis sobre empresas europeas: el precio objetivo, los riesgos y lo que me haría cambiar de idea.</p>
-
           <div class="hero-actions">
-            <a href="#tesis" class="btn btn-primary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-              Explorar Tesis
-            </a>
-            <a href="#track-record" class="btn btn-secondary">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-              Ver Track Record
-            </a>
+            <a href="#tesis" class="btn btn-primary">Ver las tesis</a>
+            <a href="#track-record" class="btn btn-secondary">Ver la cartera</a>
           </div>
         </div>
-
-        <div class="hero-card-preview">
-          <div class="preview-card-inner">
-            <div class="preview-card-header">
-              <span class="hero-cover-tag">Equity Research</span>
-              <div class="author-header-meta">
-                <h3 id="hero-card-name">Jaime Danús</h3>
-                <p>Estudiante de Economía (Bilingüe) · Analista Fundamental</p>
-              </div>
-            </div>
-            <div class="preview-card-body">
-              <div class="metric-row">
-                <span class="metric-row-label">Filosofía:</span>
-                <span class="metric-row-val">Value Investing + Turnarounds atractivos</span>
-              </div>
-            </div>
-            <div class="preview-card-footer">
-              <span class="status-indicator active"></span>
-              <span>Cartera activa</span>
-              <button class="preview-about-link" id="hero-about-link" type="button">Conoce mi perfil ↗</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <hr class="section-divider">
-
-    <!-- FILOSOFÍA DE INVERSIÓN: VALUE + TURNAROUNDS ATRACTIVOS -->
-    <section id="filosofia" class="section">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">Metodología</span>
-          <h2 class="section-title">Principios de Inversión</h2>
-          <p class="section-subtitle">
-            Un marco analítico disciplinado enfocado en Value Investing clásico y situaciones especiales de Turnaround con catalizadores operativos tangibles.
-          </p>
-        </div>
-
-        <div class="grid-3">
-          <div class="feature-card reveal reveal-delay-1">
-            <div class="feature-icon icon-blue">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            </div>
-            <h3>Value Investing Clásico</h3>
-            <p>
-              Búsqueda de negocios con fosos económicos duraderos (<em>moats</em>), visibilidad de flujos de caja y valoración con descuento significativo sobre el valor intrínseco (Graham, Buffett, Klarman).
-            </p>
-          </div>
-
-          <div class="feature-card reveal reveal-delay-2">
-            <div class="feature-icon icon-green">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
-            </div>
-            <h3>Turnarounds Atractivos</h3>
-            <p>
-              Identificación de compañías con valor deprimido temporalmente por el mercado pero con catalizadores claros: saneamiento de deuda, reestructuración estratégica o inflexión de ciclo.
-            </p>
-          </div>
-
-          <div class="feature-card reveal reveal-delay-3">
-            <div class="feature-icon icon-purple">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
-            </div>
-            <h3>Margen de Seguridad & Capital</h3>
-            <p>
-              Comprar por debajo del valor intrínseco estimado mediante DCF y múltiplos normalizados para proteger el capital ante imprevistos, exigiendo una asignación eficiente del capital (ROIC/ROCE).
-            </p>
-          </div>
+        <div>
+          <table class="hero-tabla">
+            <caption>Tesis publicadas</caption>
+            <thead><tr><th scope="col">Empresa</th><th scope="col">Decisión</th><th scope="col" class="col-precio">Cotización</th><th scope="col">Objetivo</th><th scope="col">Potencial</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a href="tesis/grenergy/">Grenergy</a><small>Renovables y baterías</small></th>
+                <td>Compra</td>
+                <td class="col-precio" data-ticker="GRE.MC"><span class="price-val">57,70 €</span></td>
+                <td>90–95 €</td>
+                <td><span class="val text-success upside-val" data-upside-ticker="GRE.MC">+60,31%</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="tesis/amper/">Amper</a><small>Defensa y comunicaciones</small></th>
+                <td>Mantener</td>
+                <td class="col-precio" data-ticker="AMP.MC"><span class="price-val">5,50 €</span></td>
+                <td>7,00 €</td>
+                <td><span class="val text-success upside-val" data-upside-ticker="AMP.MC">+27,27%</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="tesis/colonial/">Colonial SFL</a><small>Oficinas</small></th>
+                <td>Compra</td>
+                <td class="col-precio" data-ticker="COL.MC"><span class="price-val">5,08 €</span></td>
+                <td>6,40–7,10 €</td>
+                <td><span class="val text-success upside-val" data-upside-ticker="COL.MC">+32,87%</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a href="tesis/douglas/">Douglas AG</a><small>Perfumerías</small></th>
+                <td>Compra</td>
+                <td class="col-precio" data-ticker="DOU.F"><span class="price-val">6,88 €</span></td>
+                <td>12,93 €</td>
+                <td><span class="val text-success upside-val" data-upside-ticker="DOU.F">+87,94%</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="hero-hora">Precios del <span id="hero-hora">23 de diciembre de 2026</span>. Las cuatro empresas están en mi cartera. Es mi opinión, no una recomendación de inversión.</p>
         </div>
       </div>
     </section>
+
 
     <hr class="section-divider">
 
@@ -278,25 +210,10 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-tag">Análisis Fundamental</span>
-          <h2 class="section-title">Tesis de Inversión</h2>
+          <h2 class="section-title">Tesis de inversión</h2>
           <p class="section-subtitle">
             Cada tesis explica el negocio, cuánto creo que vale, qué puede salir mal y a qué precio dejaría de comprar.
           </p>
-        </div>
-
-        <!-- Filtros y Búsqueda -->
-        <div class="theses-controls reveal reveal-delay-1">
-          <div class="filter-pills" id="category-filters">
-            <button class="filter-pill active" data-category="todas">Todas las Tesis</button>
-            <button class="filter-pill" data-category="defensa">Defensa & Uso Dual</button>
-            <button class="filter-pill" data-category="energia">Energía & BESS</button>
-            <button class="filter-pill" data-category="inmobiliario">Inmobiliario (SOCIMIs)</button>
-            <button class="filter-pill" data-category="consumo">Consumo & Retail</button>
-          </div>
-          <div class="search-box">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-            <input type="text" id="theses-search" aria-label="Buscar tesis por empresa o ticker" placeholder="Buscar por empresa o ticker (ej: Grenergy, Amper)...">
-          </div>
         </div>
 
         <!-- Cuadrícula de Tesis -->
@@ -313,7 +230,7 @@
       <div class="container">
         <div class="section-header reveal">
           <span class="section-tag">Transparencia · Sin Mandato de Benchmark</span>
-          <h2 class="section-title">Track Record & Cartera</h2>
+          <h2 class="section-title">Cartera y resultados</h2>
           <p class="section-subtitle">
             Todas las posiciones y las ventas, con aciertos y errores. La cartera se puede consultar en MyPortfolio Rankia.
           </p>
@@ -325,7 +242,7 @@
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
           </div>
           <div class="note-content" style="flex-grow: 1;">
-            <strong>Aclaración Metodológica sobre Benchmark:</strong> La cartera no opera bajo ningún <em>benchmark</em> o índice obligatorio; la selección de valores se realiza de forma libre y con horizonte de largo plazo. Para evaluar el rendimiento relativo y el coste de oportunidad de forma transparente, contrastamos la evolución frente al <strong>Vanguard S&P 500 ETF (con dividendos)</strong>: +1,76% frente a −5,02% en dólares. Medido en euros, la moneda de la cartera, el mismo índice cae en torno a un 0,2% por la subida del dólar.
+<strong>Con qué me comparo.</strong> Con el Vanguard S&amp;P 500 ETF, dividendos incluidos. En euros, la moneda de mi cartera, cae en torno a un 0,2 % en el mismo periodo; en dólares, un 5,02 %. La diferencia es la subida del dólar. Son menos de tres meses: muy poco para sacar conclusiones.
           </div>
           <a href="https://myportfolio.rankia.com/portfolios/public/64ae6d6b-8717-4959-add8-2eddeb9287eb?cmp=1&amp;metric=twr&amp;tab=posiciones" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm" style="white-space: nowrap; align-self: center; font-weight: 600;">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
@@ -338,11 +255,11 @@
           <div class="kpi-card">
             <span class="kpi-label">Rentabilidad desde Inicio</span>
             <span class="kpi-value text-success">+1,76%</span>
-            <span class="kpi-benchmark">TWR del 2 oct al 22 dic 2026 · S&amp;P 500 ETF: −5,02% (USD) · MyPortfolio Rankia</span>
+            <span class="kpi-benchmark">Del 2 oct al 22 dic 2026 (TWR) · S&amp;P 500 ETF: −0,2 % aprox. en euros y −5,02 % en dólares</span>
           </div>
           <div class="kpi-card">
             <span class="kpi-label">Valor Total de Cartera</span>
-            <span class="kpi-value text-success">10.435,54 €</span>
+            <span class="kpi-value text-neutral">10.435,54 €</span>
             <span class="kpi-benchmark">Al cierre del 22 dic · Liquidez: 774,90 € · MWR +1,83%</span>
           </div>
         </div>
@@ -352,7 +269,7 @@
           <div class="chart-card-header">
             <div>
               <h3 class="chart-title">Evolución de la rentabilidad (%)</h3>
-              <p class="chart-subtitle">Mi Cartera (+1,76%) vs. Benchmark: Vanguard S&P 500 ETF en USD (−5,02%)</p>
+              <p class="chart-subtitle">El índice está en dólares; en euros cae en torno a un 0,2 %.</p>
             </div>
             <div class="chart-legend-custom">
               <span class="legend-item"><span class="legend-dot dot-portfolio"></span> Mi Cartera (+1,76%)</span>
@@ -367,18 +284,18 @@
         <!-- Selector de Pestañas Institucionales -->
         <div class="track-tabs-container reveal reveal-delay-4">
           <div class="track-tabs-nav" role="tablist">
-            <button class="track-tab-btn active" data-tab="tab-closed" role="tab">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              Operaciones Cerradas
-            </button>
-            <button class="track-tab-btn" data-tab="tab-portfolio" role="tab">
+            <button class="track-tab-btn active" data-tab="tab-portfolio" role="tab">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
               Composición de Cartera (16 Activos)
+            </button>
+            <button class="track-tab-btn" data-tab="tab-closed" role="tab">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              Operaciones Cerradas
             </button>
           </div>
 
           <!-- PESTAÑA 1: POSICIONES CERRADAS -->
-          <div class="track-tab-pane active" id="tab-closed">
+          <div class="track-tab-pane" id="tab-closed">
             <div class="table-card">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
                 <div>
@@ -408,11 +325,11 @@
           </div>
 
           <!-- PESTAÑA 2: COMPOSICIÓN DE CARTERA (SOBRIA, INSTITUCIONAL) -->
-          <div class="track-tab-pane" id="tab-portfolio">
+          <div class="track-tab-pane active" id="tab-portfolio">
             <div class="table-card">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
                 <div>
-                  <h3 class="table-card-title" style="margin-bottom: 4px;">Desglose Patrimonial Completo</h3>
+                  <h3 class="table-card-title" style="margin-bottom: 4px;">Posiciones actuales</h3>
                   <p style="font-size: 0.85rem; color: var(--text-muted);">Posiciones vivas en MyPortfolio Rankia (precios del 23 de diciembre de 2026).</p>
                 </div>
                 <div class="portfolio-meta-pills">
@@ -447,14 +364,55 @@
 
     <hr class="section-divider">
 
+    <!-- FILOSOFÍA DE INVERSIÓN: VALUE + TURNAROUNDS ATRACTIVOS -->
+    <section id="filosofia" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Metodología</span>
+          <h2 class="section-title">Cómo invierto</h2>
+          <p class="section-subtitle">
+            Busco empresas europeas que valgan bastante más de lo que cuestan, y compro solo cuando hay margen por si me equivoco.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon icon-blue">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Negocios que entiendo</h3>
+            <p>Empresas con una ventaja difícil de copiar y una caja que se puede prever, compradas por debajo de lo que estimo que valen.</p>
+          </div>
+
+          <div class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon icon-green">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+            </div>
+            <h3>Empresas en recuperación</h3>
+            <p>Compañías castigadas por un problema que tiene arreglo: demasiada deuda, una reestructuración o un mal momento del ciclo. Antes de comprar tengo que saber qué lo va a arreglar.</p>
+          </div>
+
+          <div class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon icon-purple">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            </div>
+            <h3>Margen de seguridad</h3>
+            <p>Cada tesis lleva un precio máximo de compra. También calculo cuánto valdría la empresa si las cosas van peor de lo que espero.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
     <!-- ACTUALIDAD ECONÓMICA & NOTICIAS TESIS -->
     <section id="actualidad" class="section bg-soft">
       <div class="container">
         <div class="section-header reveal">
           <span class="section-tag">Información de Mercado & Tesis</span>
-          <h2 class="section-title">Actualidad Económica & Noticias de Mercado</h2>
+          <h2 class="section-title">Actualidad</h2>
           <p class="section-subtitle">
-            Información periódica sobre la coyuntura macroeconómica, política monetaria y las últimas novedades de nuestras tesis de inversión.
+            Lo que ha pasado en los mercados y en las empresas de mis tesis, con enlace a la fuente.
           </p>
         </div>
 
@@ -462,19 +420,17 @@
         <div class="news-controls-wrap reveal reveal-delay-1">
           <div class="news-tabs-nav" id="news-tabs">
             <button type="button" class="news-tab-btn active" data-tab="macro">
-              <span class="news-tab-icon">🌐</span>
               <span class="news-tab-text">Actualidad Económica</span>
               <span class="news-tab-count" id="macro-news-count">3</span>
             </button>
             <button type="button" class="news-tab-btn" data-tab="theses">
-              <span class="news-tab-icon">📈</span>
               <span class="news-tab-text">Noticias Tesis</span>
               <span class="news-tab-count" id="theses-news-count">4</span>
             </button>
           </div>
           <div class="news-last-updated">
             <span class="live-dot-pulse"></span>
-            <span>Última revisión: <strong id="news-last-updated-date">1 de diciembre de 2026</strong></span>
+            <span>Última revisión: <strong id="news-last-updated-date">23 de diciembre de 2026</strong></span>
           </div>
         </div>
 
@@ -487,31 +443,31 @@
 
     <hr class="section-divider">
 
-    <!-- VIÑETA INTERACTIVA COMPACTA: SOBRE MÍ -->
-    <section class="vignette-section" id="sobre-mi">
+    <!-- SOBRE MÍ -->
+    <section class="section" id="sobre-mi">
       <div class="container">
-        <div class="about-vignette-pill reveal" id="about-vignette-btn" role="button" tabindex="0" title="Haz clic para ver el perfil completo">
-          <div class="vignette-badge">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color: var(--primary);"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-            <span class="vignette-status-dot"></span>
-          </div>
-          <div class="vignette-body">
-            <div class="vignette-meta-row">
-              <span class="vignette-category">Perfil Académico & Analista</span>
-              <span class="vignette-divider">·</span>
-              <span class="vignette-institution">Universidad de Cantabria</span>
-            </div>
-            <div class="vignette-headline">
-              <strong>Jaime Danús</strong>: Estudiante de Economía (Itinerario Bilingüe) · C1 British Council · Value & Turnarounds Atractivos
+        <div class="section-header"><h2 class="section-title">Sobre mí</h2></div>
+        <div class="sobre-grid">
+          <div>
+            <p>Soy Jaime Danús y estudio Economía, en el itinerario bilingüe, en la Universidad de Cantabria. Aquí publico el trabajo que hago por mi cuenta: elijo una empresa, leo sus cuentas, estimo cuánto vale y lo dejo por escrito con fecha y precio.</p>
+            <p>Lo publico para que se pueda comprobar. Las tesis se actualizan cuando cambian los datos, también cuando me equivoco, y la cartera se puede consultar en Rankia.</p>
+            <p>Quiero dedicarme al análisis de empresas en una gestora.</p>
+            <div class="sobre-acciones">
+              <a class="btn btn-primary" href="https://www.linkedin.com/in/jaime-danus-bontempini" target="_blank" rel="noopener noreferrer">Contactar por LinkedIn</a>
+              <button class="btn btn-secondary" id="about-vignette-btn" type="button">Perfil completo</button>
             </div>
           </div>
-          <div class="vignette-btn-action">
-            <span>Conoce mi perfil</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </div>
+          <dl class="sobre-datos">
+            <div><dt>Estudios</dt><dd>Grado en Economía (2024 – hoy)</dd></div>
+            <div><dt>Universidad</dt><dd>Universidad de Cantabria</dd></div>
+            <div><dt>Inglés</dt><dd>C1, British Council</dd></div>
+            <div><dt>Qué sigo</dt><dd>Empresas europeas cotizadas</dd></div>
+            <div><dt>Objetivo</dt><dd>Analista en una gestora</dd></div>
+          </dl>
         </div>
       </div>
     </section>
+
 
     <hr class="section-divider">
 
@@ -521,9 +477,9 @@
         <div class="contact-card reveal">
           <div class="contact-content">
             <span class="section-tag">Contacto Profesional</span>
-            <h2>Conectemos en LinkedIn</h2>
+            <h2>¿Ves algo que no cuadra?</h2>
             <p>
-              Escríbeme para debatir sobre cualquiera de las tesis publicadas, contrastar modelos de valoración fundamental o intercambiar ideas de inversión.
+              Me interesa sobre todo quien piensa lo contrario. Escríbeme por LinkedIn y lo hablamos.
             </p>
 
             <div class="contact-links">
@@ -679,7 +635,7 @@
           <div class="nav-logo">
             <span class="logo-name" id="footer-author-name">Jaime Danús</span>
           </div>
-          <p class="footer-desc">Análisis fundamental independiente de renta variable, modelización financiera y gestión disciplinada de cartera.</p>
+          <p class="footer-desc">Tesis de inversión en bolsa europea.</p>
         </div>
         <div class="footer-nav">
           <h4>Navegación</h4>
@@ -709,7 +665,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="data.js?v=20261223_a3"></script>
-  <script src="app.js?v=20261223_a3"></script>
+  <script src="data.js?v=20261223_b1"></script>
+  <script src="app.js?v=20261223_b1"></script>
 </body>
 </html>
