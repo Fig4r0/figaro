@@ -51,7 +51,7 @@ def fmt_es_num(val: float, decimals: int = 2) -> str:
 
 
 def fetch_quote(symbol: str):
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?interval=1d&range=5d"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(symbol)}?interval=1d&range=1d"
     raw = subprocess.check_output(
         ["curl", "-fsSL", "--retry", "2", "--retry-delay", "1", "-m", "10", "-A", "Mozilla/5.0", url],
         text=True,
@@ -59,9 +59,9 @@ def fetch_quote(symbol: str):
     payload = json.loads(raw)
     res = payload["chart"]["result"][0]
     meta = res["meta"]
-    closes = [c for c in res["indicators"]["quote"][0]["close"] if c is not None]
     price = float(meta["regularMarketPrice"])
-    prev = float(closes[-2]) if len(closes) >= 2 else float(meta.get("previousClose", price))
+    # Con range=1d, chartPreviousClose es el cierre de la sesión anterior (la serie diaria puede traer huecos)
+    prev = float(meta.get("chartPreviousClose") or meta.get("previousClose") or price)
     pct = ((price - prev) / prev * 100.0) if prev else 0.0
     return round(price, 2), round(pct, 2)
 

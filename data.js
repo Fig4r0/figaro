@@ -286,10 +286,34 @@ const INVESTOR_DATA = {
 
   // 4. Actualidad & Cobertura de Mercado (Actualidad Económica & Noticias Tesis)
   marketNews: {
-    lastUpdated: "19 de diciembre de 2026",
+    lastUpdated: "23 de diciembre de 2026",
     macro: [
       {
         id: "news-macro-1",
+        date: "23 dic 2026",
+        source: "El Español / Invertia",
+        url: "https://www.elespanol.com/invertia/mercados/20261223/ibex-bolsa-directo-hoy-cotizaciones-noticias-tiempo-real/1003744504869_10.html",
+        ticker: "Bolsa España",
+        company: "IBEX 35",
+        title: "El IBEX 35 sube un 0,85 % y cierra en torno a 19.465 puntos, su quinta sesión seguida al alza",
+        summary: "Es la última sesión completa de la semana de Navidad. El martes había subido un 0,84 %, hasta los 19.300 puntos.",
+        badge: "Quinta subida",
+        badgeType: "positive"
+      },
+      {
+        id: "news-macro-2",
+        date: "22 dic 2026",
+        source: "CNBC",
+        url: "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+        ticker: "Wall Street",
+        company: "S&P 500",
+        title: "El S&P 500 cae un 0,42 % (7.318,07) y corta una racha de cuatro subidas por la caída de los fabricantes de chips",
+        summary: "El índice de semiconductores perdió un 4,57 % y Nvidia un 4,6 %, tras aprobar el Congreso límites a la venta de chips avanzados a China. Aun así, subieron 309 valores del índice.",
+        badge: "Chips −4,57 %",
+        badgeType: "neutral"
+      },
+      {
+        id: "news-macro-3",
         date: "17 dic 2026",
         source: "Banco Central Europeo",
         url: "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.es.html",
@@ -299,67 +323,55 @@ const INVESTOR_DATA = {
         summary: "El Consejo de Gobierno eleva los tres tipos oficiales en la penúltima reunión de Lagarde y mantiene que decidirá reunión a reunión según los datos. La próxima cita es el 4 de febrero.",
         badge: "Tipos 2,75 %",
         badgeType: "macro"
-      },
-      {
-        id: "news-macro-2",
-        date: "18 dic 2026",
-        source: "Bolsamanía / ON Economia",
-        url: "https://www.bolsamania.com/noticias/cronica-ibex/18-diciembre-2026-cuadruple-hora-bruja-rebote-gato-muerto--24479432.html",
-        ticker: "Bolsa España",
-        company: "IBEX 35",
-        title: "El IBEX 35 recupera los 19.000 puntos (19.003,5; +0,88 %) en la cuádruple hora bruja, pero cierra la semana con un −0,2 %",
-        summary: "Segunda semana seguida de pérdidas tras la subida de tipos del BCE y el encarecimiento del petróleo. En el año el selectivo acumula un +9,8 %, lejos de los más de 20.200 puntos del verano.",
-        badge: "Semana −0,2 %",
-        badgeType: "neutral"
-      },
-      {
-        id: "news-macro-3",
-        date: "9 dic 2026",
-        source: "El Boletín / Finect",
-        url: "https://www.elboletin.com/wall-street-resiste-la-subida-de-tipos-de-la-fed-y-recupera-terreno-en-la-recta-final-de-la-sesion/",
-        ticker: "Wall Street",
-        company: "Reserva Federal",
-        title: "La Fed sube los tipos al 4,00 %–4,25 % por unanimidad y su mediana apunta a dos alzas más en 2027",
-        summary: "El S&P 500 llegó a caer un 1,4 % tras el anuncio y recuperó lo perdido antes del cierre. El viernes 18 terminó en 7.301,33 puntos (+1,46 %).",
-        badge: "Fed más dura",
-        badgeType: "macro"
       }
     ],
     theses: [
       {
         id: "news-theses-1",
+        date: "23 dic 2026",
+        source: "Bolsamanía",
+        url: "https://www.bolsamania.com/noticias/empresas/colonial-alcanza-529-millones-euros-desinversiones-6-encima-objetivo--24499780.html",
+        ticker: "BME: COL",
+        company: "Colonial SFL",
+        title: "Colonial alcanza 529 M€ en desinversiones, un 6 % por encima de su objetivo inicial",
+        summary: "Suma el edificio de Josefa Valcárcel 40 bis, en Madrid. Más de 517 M€ están cerrados y 12 M€ comprometidos. La compañía habla de prima sobre tasación, sin dar el porcentaje. El programa ampliado llega a 700 M€.",
+        badge: "529 M€ vendidos",
+        badgeType: "positive"
+      },
+      {
+        id: "news-theses-2",
+        date: "22 dic 2026",
+        source: "Bolsamanía",
+        url: "https://www.bolsamania.com/noticias/empresas/amper-firma-contratos-por-105-millones-para-el-suministro-de-equipos-al-eurofighter--24493045.html",
+        ticker: "BME: AMP",
+        company: "Amper",
+        title: "Amper firma contratos por 10,5 M€ para suministrar equipos eléctricos al Eurofighter",
+        summary: "Incluyen la fabricación en serie de unidades de control de generadores para aviones de tres países. La acción cerró ese día en 5,10 € y el 23 de diciembre en 5,50 €.",
+        badge: "10,5 M€",
+        badgeType: "positive"
+      },
+      {
+        id: "news-theses-3",
+        date: "22 dic 2026",
+        source: "BNamericas",
+        url: "https://bnamericas.com/es/noticias/grenergy-busca-aprobacion-ambiental-para-hibrido-solar-con-baterias-de-us230-millones-en-chile",
+        ticker: "BME: GRE",
+        company: "Grenergy Renovables",
+        title: "Grenergy pide la aprobación ambiental de Carrizalillo, un proyecto solar con baterías en Atacama",
+        summary: "Prevé 188 MW solares y 150 MW / 900 MWh de almacenamiento, con una inversión de unos 227 M$. Es un trámite inicial: el proyecto todavía no está en construcción.",
+        badge: "900 MWh en trámite",
+        badgeType: "neutral"
+      },
+      {
+        id: "news-theses-4",
         date: "9 dic 2026",
         source: "Douglas Group (comunicado)",
         url: "https://menafn.com/1112090233/DOUGLAS-Group-Closes-FY-202526-In-Line-With-Guidance-E-Commerce-Is-Gaining-Momentum",
         ticker: "XETRA: DOU",
         company: "Douglas AG",
         title: "Douglas cierra el ejercicio 2025/26 dentro de la guía revisada: ventas de 4.600 M€ (+0,6 %) y flujo de caja libre de 474,6 M€ (+3,0 %)",
-        summary: "El EBITDA ajustado cae un 9,6 % hasta 694,8 M€ (margen del 15,1 % frente al 16,8 %) y el apalancamiento queda en 3,1x. La acción cerró el viernes en 7,13 € (+3,33 %).",
+        summary: "El EBITDA ajustado cae un 9,6 % hasta 694,8 M€ (margen del 15,1 % frente al 16,8 %) y el apalancamiento queda en 3,1x. Para 2026/27 prevé un margen EBIT ajustado del 3,5 % al 6,0 %, frente al 6,6 % de este año.",
         badge: "Resultados FY 25/26",
-        badgeType: "neutral"
-      },
-      {
-        id: "news-theses-2",
-        date: "17 dic 2026",
-        source: "El Inmobiliario mes a mes",
-        url: "https://elinmobiliariomesames.com/noticias-inmobiliarias/colonial-sfl-cierra-la-venta-del-edificio-de-oficinas-paseo-de-los-tilos-2-6-en-barcelona-y-alcanza-los-500-millones-en-desinversiones",
-        ticker: "BME: COL",
-        company: "Colonial SFL",
-        title: "Colonial vende el edificio de Paseo de los Tilos 2-6 en Barcelona y alcanza 500 M€ en desinversiones, adelantando la primera fase de su plan",
-        summary: "Por el lado negativo, Deutsche Bank recorta su precio objetivo para reflejar el entorno de tipos más altos. La acción cerró el viernes en 5,00 € (+2,04 %).",
-        badge: "500 M€ vendidos",
-        badgeType: "positive"
-      },
-      {
-        id: "news-theses-3",
-        date: "7 dic 2026",
-        source: "El Boletín",
-        url: "https://www.elboletin.com/grenergy-vuelve-a-sufrir-el-castigo-de-la-bolsa-y-pierde-cerca-del-60-de-su-valor-desde-mayo/",
-        ticker: "BME: GRE",
-        company: "Grenergy Renovables",
-        title: "Grenergy pierde cerca del 60 % desde el máximo de mayo (136,60 €) pese a ganar 72 M€ en nueve meses",
-        summary: "La compañía presentó Pacific Oasis en Perú (960 MWp y 3.080 MWh) y, según prensa chilena, sondea la venta de 1,2 GW y 4,6 GWh en Chile; esto último no consta en comunicado oficial. Cerró el viernes en 55,80 € (−1,06 %).",
-        badge: "−60 % desde máximos",
         badgeType: "neutral"
       }
     ]
@@ -374,7 +386,7 @@ const INVESTOR_DATA = {
       badge: "ÍNDICE",
       price: "19.464,30 pts",
       priceNum: 19464.30,
-      changePct: "+1,70%",
+      changePct: "+0,85%",
       isPositive: true,
       currency: "pts"
     },
@@ -384,10 +396,10 @@ const INVESTOR_DATA = {
       name: "S&P 500",
       type: "index",
       badge: "ÍNDICE",
-      price: "7.335,49 pts",
-      priceNum: 7335.49,
-      changePct: "-0,19%",
-      isPositive: false,
+      price: "7.333,20 pts",
+      priceNum: 7333.20,
+      changePct: "+0,21%",
+      isPositive: true,
       currency: "pts"
     },
     {
@@ -398,7 +410,7 @@ const INVESTOR_DATA = {
       badge: "ÍNDICE",
       price: "6.241,50 pts",
       priceNum: 6241.50,
-      changePct: "+1,32%",
+      changePct: "+1,11%",
       isPositive: true,
       currency: "pts"
     },
@@ -408,10 +420,10 @@ const INVESTOR_DATA = {
       name: "Nasdaq 100",
       type: "index",
       badge: "ÍNDICE",
-      price: "27.664,77 pts",
-      priceNum: 27664.77,
-      changePct: "-0,84%",
-      isPositive: false,
+      price: "27.651,69 pts",
+      priceNum: 27651.69,
+      changePct: "+0,45%",
+      isPositive: true,
       currency: "pts"
     },
     {
