@@ -1,0 +1,71 @@
+/* Páginas de tesis: una columna de lectura */
+.t-body { background: var(--bg-primary); }
+.t-barra-sup { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: #080b11; border-bottom: 1px solid var(--border-color); }
+.t-marca { font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--text-main); text-decoration: none; }
+.t-volver { color: var(--gold); font-size: 0.92rem; text-decoration: none; }
+.t-volver:hover { text-decoration: underline; }
+.t-main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+.t-main a { color: var(--gold); }
+.t-main a.btn-primary { color: var(--on-primary); }
+.t-main a.btn-secondary { color: var(--text-main); }
+.t-migas { color: var(--gold); font-size: 0.9rem; margin-bottom: 10px; }
+.t-main h1 { font-size: clamp(2.3rem, 6vw, 3.2rem); line-height: 1.1; color: var(--text-main); }
+.t-frase { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.45; color: var(--text-main); margin: 16px 0; }
+.t-meta { color: var(--text-muted); font-size: 0.9rem; }
+.t-datos { display: grid; grid-template-columns: repeat(4, 1fr); margin: 28px 0; border-top: 1px solid var(--gold); border-bottom: 1px solid var(--border-subtle); }
+.t-datos div { padding: 16px 12px 16px 0; }
+.t-datos span, .t-datos small { display: block; color: var(--text-muted); font-size: 0.8rem; line-height: 1.4; }
+.t-datos b { display: block; color: var(--text-main); font-size: 1.12rem; font-weight: 600; font-variant-numeric: tabular-nums; margin: 3px 0; }
+.t-interes { border: 1px solid var(--primary-border); padding: 14px 16px; font-size: 0.94rem; border-radius: var(--radius-sm); }
+.t-interes b { color: var(--text-main); }
+.t-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 36px; }
+.t-acciones .btn { padding: 11px 18px; font-size: 0.92rem; }
+.t-indice ol { columns: 2; padding-left: 20px; color: var(--text-muted); font-size: 0.94rem; }
+.t-indice li { margin-bottom: 6px; }
+.t-indice a { text-decoration: none; }
+.t-indice a:hover { text-decoration: underline; }
+.t-texto { margin-top: 36px; font-size: 1.05rem; line-height: 1.75; }
+.t-texto > p { margin-bottom: 18px; }
+.t-texto b { color: var(--text-main); font-weight: 600; }
+.t-texto h2 { font-size: 1.65rem; color: var(--text-main); margin: 52px 0 18px; padding-top: 22px; border-top: 1px solid var(--border-color); scroll-margin-top: 70px; }
+.t-texto h2 span { color: var(--gold); margin-right: 8px; }
+.t-texto h3 { font-size: 1.2rem; color: var(--gold); margin: 30px 0 12px; }
+.t-texto ol, .t-texto ul { padding-left: 22px; margin-bottom: 18px; }
+.t-texto li { margin-bottom: 10px; }
+.t-texto .t-nota { font-family: var(--font-display); color: var(--gold); padding-left: 16px; border-left: 2px solid var(--gold-deep); }
+.t-ficha div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--border-subtle); font-size: 0.97rem; }
+.t-ficha dt { color: var(--text-muted); }
+.t-ficha dd { color: var(--text-main); font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; }
+.t-texto figure { margin: 30px 0; }
+.t-texto figcaption { color: var(--text-main); font-weight: 600; font-size: 0.98rem; margin-bottom: 10px; line-height: 1.45; }
+.t-texto figcaption span { color: var(--gold); }
+.t-tabla { overflow-x: auto; }
+.t-tabla table { width: 100%; border-collapse: collapse; font-size: 0.9rem; line-height: 1.5; border-top: 1px solid var(--gold); }
+.t-tabla th, .t-tabla td { text-align: left; vertical-align: top; padding: 10px 14px 10px 0; border-bottom: 1px solid var(--border-subtle); }
+.t-tabla th { color: var(--text-muted); font-weight: 500; }
+.t-tabla .num { text-align: right; font-variant-numeric: tabular-nums; }
+.t-tabla .fuerte td { color: var(--text-main); font-weight: 600; }
+.t-fuente, .t-legal { color: var(--text-muted); font-size: 0.8rem; line-height: 1.6; margin-top: 8px; }
+.t-barra { display: grid; grid-template-columns: 210px 1fr auto; gap: 14px; align-items: center; padding: 7px 0; font-size: 0.92rem; }
+.t-barra-v { height: 10px; background: var(--bg-tertiary); }
+.t-barra-v i { display: block; height: 100%; background: #6f7683; }
+.t-barra.es-clave i { background: var(--gold); }
+.t-barra b { font-variant-numeric: tabular-nums; text-align: right; min-width: 74px; }
+.t-caja { border: 1px solid var(--gold-deep); padding: 20px 22px 8px; margin: 30px 0; }
+.t-texto .t-caja h3 { margin-top: 0; }
+.t-firma { font-family: var(--font-display); font-size: 1.3rem; color: var(--gold); margin-top: 30px; }
+.t-mas { margin-top: 56px; }
+.t-mas h2 { font-size: 1.4rem; color: var(--text-main); margin-bottom: 14px; }
+.t-mas a { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 1px solid var(--border-subtle); text-decoration: none; }
+.t-mas a span { color: var(--text-muted); font-size: 0.9rem; text-align: right; }
+.t-pie { border-top: 1px solid var(--border-color); padding: 24px; text-align: center; color: var(--text-muted); font-size: 0.88rem; }
+.t-pie a { color: var(--gold); }
+@media (max-width: 640px) {
+  .t-main { padding-top: 36px; }
+  .t-datos { grid-template-columns: 1fr 1fr; }
+  .t-indice ol { columns: 1; }
+  .t-barra { grid-template-columns: 1fr auto; gap: 4px 12px; }
+  .t-barra-v { grid-column: 1 / -1; grid-row: 2; }
+  .t-tabla table { min-width: 520px; }
+}
+@media print { .t-barra-sup, .t-acciones, .t-indice, .t-mas, .t-pie { display: none; } }

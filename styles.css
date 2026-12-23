@@ -2998,7 +2998,7 @@ h1, h2, h3,
 .hero-section {
   background:
     linear-gradient(180deg, rgba(10, 13, 19, 0.55) 0%, rgba(10, 13, 19, 0.92) 70%, var(--bg-primary) 100%),
-    url("assets/img/hero-cityscape.png") center 35% / cover no-repeat;
+    url("assets/img/hero-cityscape.jpg") center 35% / cover no-repeat;
   border-bottom: 1px solid var(--border-color);
   padding: 110px 0 120px;
 }
@@ -3081,3 +3081,6 @@ button, input, select, textarea { font-family: inherit; }
   .methodology-note-banner .note-content { flex-basis: 0; min-width: 0; }
   .methodology-note-banner .btn { width: 100%; justify-content: center; }
 }
+.thesis-interest { margin-top: 14px; color: var(--text-muted); font-size: 0.82rem; }
+.btn-word-pill, .btn-word-pill:visited { color: var(--gold); }
+.btn-word-pill:hover { color: var(--gold-bright); }

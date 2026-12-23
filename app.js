@@ -295,15 +295,16 @@ function renderTheses(thesesList) {
             <span class="val text-success upside-val" data-upside-ticker="${item.symbol}">${item.upside}</span>
           </div>
         </div>
+        <p class="thesis-interest">Declaración de intereses: este valor está en mi cartera pública de Rankia.</p>
       </div>
 
       <div class="card-footer">
-        <a href="${item.pdfFile}" target="_blank" rel="noopener" class="btn-word-pill" title="Abrir la tesis completa en PDF">
+        <a href="${item.page}" class="btn-word-pill" title="Leer la tesis completa de ${item.company}">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-          Leer tesis (PDF)
+          Leer la tesis
         </a>
         <button class="btn-read-thesis" onclick="openThesisModal('${item.id}')">
-          Ver tesis explicada
+          Resumen rápido
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </button>
       </div>
@@ -554,6 +555,7 @@ function openThesisModal(thesisId) {
 
       ${risksHtml}
     </div>
+    <p class="thesis-interest">Declaración de intereses: ${thesis.company} está en mi cartera pública de Rankia. Opinión personal actualizada el ${thesis.updated}.</p>
   `;
 
   // Mostrar modal

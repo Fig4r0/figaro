@@ -81,7 +81,7 @@ const INVESTOR_DATA = {
   theses: [
     {
       id: "grenergy-renovables",
-      ticker: "BME: GREG",
+      ticker: "BME: GRE",
       symbol: "GRE.MC",
       company: "Grenergy Renovables",
       sector: "Energía / Baterías Gigantes BESS & Parques Solares",
@@ -100,7 +100,8 @@ const INVESTOR_DATA = {
       targetPriceNum: 92.5,
       upside: "+60,31%",
       horizon: "Medio / Largo Plazo (2-3 años)",
-      coverImage: "assets/img/grenergy-renovables_image1.jpeg",
+      coverImage: "assets/img/portada-grenergy.jpg",
+      page: "tesis/grenergy/",
       pdfFile: "documentos/Tesis_05_Grenergy.pdf",
       summary: "Construye baterías gigantes para guardar energía solar y venderla de noche, cuando la electricidad es más cara. La acción ha caído desde octubre por un trimestre flojo, más deuda y varios retrasos. Bajo el precio objetivo, pero mantengo la idea.",
       simplified: {
@@ -149,7 +150,8 @@ const INVESTOR_DATA = {
       targetPriceNum: 7.0,
       upside: "+27,27%",
       horizon: "2026 - 2028",
-      coverImage: "assets/img/amper_image1.jpeg",
+      coverImage: "assets/img/portada-amper.jpg",
+      page: "tesis/amper/",
       pdfFile: "documentos/Tesis_02_Amper.pdf",
       summary: "Compañía tecnológica e industrial española en transformación hacia la defensa y las comunicaciones críticas. Ya ha cerrado la compra de Teltronic. El negocio va mejor de lo que esperaba, pero la acción está cerca de máximos y la deuda, en el límite. Mantengo.",
       simplified: {
@@ -197,7 +199,8 @@ const INVESTOR_DATA = {
       targetPriceNum: 6.75,
       upside: "+32,87%",
       horizon: "12 - 18 meses",
-      coverImage: "assets/img/colonial-sfl_image1.png",
+      coverImage: "assets/img/portada-colonial.jpg",
+      page: "tesis/colonial/",
       pdfFile: "documentos/Tesis_03_Colonial.pdf",
       summary: "Dueña de edificios de oficinas en el centro de París, Madrid y Barcelona. Las rentas suben, la ocupación es del 94% y vende edificios por encima de tasación, pero los tipos más altos encarecen su deuda. Cotiza un 48% por debajo de su valor neto.",
       simplified: {
@@ -245,7 +248,8 @@ const INVESTOR_DATA = {
       targetPriceNum: 12.93,
       upside: "+87,94%",
       horizon: "2 - 3 años",
-      coverImage: "assets/img/douglas-ag_image1.jpeg",
+      coverImage: "assets/img/portada-douglas.jpg",
+      page: "tesis/douglas/",
       pdfFile: "documentos/Tesis_04_Douglas.pdf",
       summary: "La mayor cadena de perfumerías premium de Europa (23% de cuota, 1.979 tiendas y 64 millones de socios). Cerró el año dentro de su guía rebajada, pero prevé ganar menos margen en 2026/27. Bajo el precio objetivo y la convicción; mantengo la compra.",
       simplified: {
