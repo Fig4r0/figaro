@@ -87,13 +87,13 @@ function initTrackRecordChart() {
         {
           label: 'Mi Cartera (Rankia)',
           data: chartData.portfolioData,
-          borderColor: '#9db3d3',
-          backgroundColor: (c) => { const g = c.chart.ctx.createLinearGradient(0, 0, 0, c.chart.height || 400); g.addColorStop(0, 'rgba(157, 179, 211, 0.18)'); g.addColorStop(1, 'rgba(157, 179, 211, 0)'); return g; },
+          borderColor: '#a8c1e6',
+          backgroundColor: (c) => { const g = c.chart.ctx.createLinearGradient(0, 0, 0, c.chart.height || 400); g.addColorStop(0, 'rgba(168, 193, 230, 0.18)'); g.addColorStop(1, 'rgba(168, 193, 230, 0)'); return g; },
           fill: true,
           tension: 0.35,
           borderWidth: 2.5,
-          pointBackgroundColor: '#9db3d3',
-          pointBorderColor: '#0a0d13',
+          pointBackgroundColor: '#a8c1e6',
+          pointBorderColor: '#0b1322',
           pointBorderWidth: 2,
           pointRadius: 0,
           pointHoverRadius: 6
@@ -108,7 +108,7 @@ function initTrackRecordChart() {
           tension: 0.35,
           borderWidth: 2,
           pointBackgroundColor: '#7d8594',
-          pointBorderColor: '#0a0d13',
+          pointBorderColor: '#0b1322',
           pointBorderWidth: 2,
           pointRadius: 0,
           pointHoverRadius: 5
@@ -123,7 +123,7 @@ function initTrackRecordChart() {
           display: false
         },
         tooltip: {
-          backgroundColor: '#11161f', borderColor: 'rgba(157, 179, 211, 0.4)', borderWidth: 1, titleColor: '#f1f3f6', bodyColor: '#c2c8d2',
+          backgroundColor: '#121d31', borderColor: 'rgba(168, 193, 230, 0.4)', borderWidth: 1, titleColor: '#f5f1e8', bodyColor: '#c2c8d2',
           titleFont: { family: 'Inter', size: 13, weight: '700' },
           bodyFont: { family: 'Inter', size: 12, weight: '600' },
           padding: 12,

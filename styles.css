@@ -3147,3 +3147,45 @@ button, input, select, textarea { font-family: inherit; }
   .hero-tabla thead th { font-size: 0.74rem; padding-right: 7px; }
   .hero-tabla tbody th small { white-space: normal; font-size: 0.74rem; line-height: 1.35; }
 }
+
+/* ==========================================================================
+   Punto medio (23 dic 2026): marino en lugar de negro, blanco cálido, imagen y detalle
+   ========================================================================== */
+:root {
+  --bg-deep: #070d18; --bg-primary: #0b1322; --bg-secondary: #0f192b; --bg-tertiary: #1b2740; --bg-card: #121d31;
+  --text-main: #f5f1e8; --text-body: #c9cfd9; --text-muted: #98a3b6; --text-light: #98a3b6;
+  --accent: #a8c1e6; --accent-bright: #d3e0f5; --accent-deep: #4a648d; --primary: #a8c1e6; --primary-hover: #d3e0f5;
+  --border-color: rgba(150, 178, 220, 0.18); --border-subtle: rgba(160, 184, 220, 0.17);
+}
+.navbar { background: rgba(9, 15, 27, 0.86); }
+.hero-section {
+  padding: 96px 0 100px;
+  background:
+    linear-gradient(180deg, rgba(11, 19, 34, 0.42) 0%, rgba(11, 19, 34, 0.68) 62%, var(--bg-primary) 100%),
+    linear-gradient(90deg, rgba(11, 19, 34, 0.72) 0%, rgba(11, 19, 34, 0.15) 60%),
+    url("assets/img/hero-ciudad.webp") center 30% / cover no-repeat;
+}
+.hero-subtitle { color: #dbe0e8; }
+.hero-panel { padding: 24px 26px; background: rgba(12, 21, 38, 0.88); border: 1px solid var(--primary-border); border-top: 2px solid var(--accent); border-radius: 6px; box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7); }
+.hero-tabla caption { font-family: var(--font-display); font-size: 1.2rem; }
+.btn-primary, .btn-primary:hover { color: #0b1322; }
+.btn-primary { background: linear-gradient(180deg, #dce7f8, #b4caeb); }
+.btn-primary:hover { background: linear-gradient(180deg, #eaf1fc, #c6d8f2); }
+.section-title::after { display: block; width: 44px; height: 2px; margin: 16px 0 0; background: var(--accent); }
+.contact-card .section-title::after { margin-left: auto; margin-right: auto; }
+.feature-card, .kpi-card, .chart-container-card, .table-card, .thesis-card, .news-card, .contact-card {
+  background: linear-gradient(180deg, rgba(168, 193, 230, 0.055), rgba(168, 193, 230, 0) 55%), var(--bg-card);
+  box-shadow: 0 14px 34px -22px rgba(0, 0, 0, 0.8);
+}
+.feature-card:hover, .thesis-card:hover, .news-card:hover { transform: translateY(-3px); border-color: rgba(168, 193, 230, 0.42); }
+.feature-icon { display: flex; border-radius: 6px; background: rgba(168, 193, 230, 0.09) !important; }
+.kpi-card { border-left: 2px solid var(--accent-deep); }
+.thesis-card-img-wrap { height: 230px; }
+.thesis-card-img-wrap img { filter: saturate(0.88) brightness(0.96); }
+.thesis-card-rating-badge { color: var(--text-main); }
+.contact-card { border-top: 2px solid var(--accent); }
+@media (max-width: 560px) {
+  .hero-section { padding: 52px 0 60px; }
+  .hero-panel { padding: 18px 14px; }
+  .hero-tabla th, .hero-tabla td { font-size: 0.8rem; padding-right: 5px; }
+}
