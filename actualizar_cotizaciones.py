@@ -34,12 +34,11 @@ TICKER_MAP = [
     ("amper", "AMP.MC", "€"),
     ("colonial", "COL.MC", "€"),
     ("douglas", "DOU.F", "€"),
-    ("xp", "XP", "$"),
 ]
 
 THESIS_MAP = [
     ("grenergy-renovables", "GRE.MC", 92.50),
-    ("amper", "AMP.MC", 6.05),
+    ("amper", "AMP.MC", 7.00),
     ("colonial-sfl", "COL.MC", 6.75),
     ("douglas-ag", "DOU.F", 12.93),
 ]
@@ -109,7 +108,7 @@ def update_once(push: bool = True) -> bool:
         if n != 1:
             print(f"[WARN] No se encontró bloque de tesis para {thesis_id}", file=sys.stderr)
 
-    # 2. Actualizar los 9 elementos del marketTicker en ticker_js
+    # 2. Actualizar los 8 elementos del marketTicker en ticker_js
     for item_id, sym, currency in TICKER_MAP:
         if sym not in quotes:
             continue
@@ -160,7 +159,7 @@ def update_once(push: bool = True) -> bool:
             [
                 JSC_BIN,
                 "-e",
-                "load('data.js'); if (!INVESTOR_DATA || INVESTOR_DATA.marketTicker.length !== 9) throw 'invalid';",
+                "load('data.js'); if (!INVESTOR_DATA || INVESTOR_DATA.marketTicker.length !== 8) throw 'invalid';",
             ],
             cwd=REPO_DIR,
             capture_output=True,

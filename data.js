@@ -50,7 +50,7 @@ const INVESTOR_DATA = {
         profitEur: "+237,30 €",
         totalIncome: "770,28 €",
         closeDate: "13/10/2026",
-        thesisId: "xp-inc",
+        thesisId: null,
         status: "Tesis Monetizada con Éxito"
       },
       {
@@ -153,9 +153,9 @@ const INVESTOR_DATA = {
       entryPriceNum: 5.25,
       currentPrice: "5,50 €",
       currentPriceNum: 5.50,
-      targetPrice: "6,05 €",
-      targetPriceNum: 6.05,
-      upside: "+10,00%",
+      targetPrice: "7,00 €",
+      targetPriceNum: 7.0,
+      upside: "+27,27%",
       horizon: "2026 - 2028",
       coverImage: "assets/img/amper_image1.jpeg",
       pdfFile: "documentos/Tesis_02_Amper.pdf",
@@ -173,7 +173,7 @@ const INVESTOR_DATA = {
           "Posicionamiento único en tecnologías de uso dual: comunicaciones de misión crítica (TETRA/LTE/5G) y estructuras para eólica marina / offshore (Navacel).",
           "Financiación mixta de las compras: efectivo, acciones nuevas y un coinversor (COFIDES, con 50 M€)."
         ],
-        valuation: "Ajuste sobre mi modelo DCF de julio (WACC del 8,12%): valor de empresa de 924,9 M€, menos 236,2 M€ de deuda con Teltronic incluida y 91,2 M€ de minoritarios, entre 98,7 M de acciones. Precio objetivo de 6,05 € (antes, 7,68 € tras ajustar el contrasplit de 1 por 25). Precio máximo de compra: 4,24 €.",
+        valuation: "Ajuste sobre mi modelo DCF de julio (WACC del 8,12%): valor de empresa de 924,9 M€, menos 236,2 M€ de deuda con Teltronic incluida y 91,2 M€ de minoritarios, entre 98,7 M de acciones. El modelo da 6,05 €. Pongo el objetivo en 7,00 €, que supone pagar 13,6x el EBITDA de 2026 con Teltronic (antes, 7,68 € tras ajustar el contrasplit de 1 por 25). Precio máximo de compra: 4,90 €.",
         risks: [
           "Deuda en el límite: unas 2,95x EBITDA con Teltronic, según mi cálculo, frente a un máximo de 3,0x.",
           "Riesgo de dilución accionarial por pagos mixtos en adquisiciones.",
@@ -181,56 +181,6 @@ const INVESTOR_DATA = {
         ],
         charts: [
           { src: "assets/img/amper_image2.png", caption: "Trayectoria de Ingresos y EBITDA: 2025A reportado vs. proyección de mi modelo de julio de 2026" }
-        ]
-      }
-    },
-    {
-      id: "xp-inc",
-      ticker: "NASDAQ: XP",
-      symbol: "XP",
-      company: "XP Inc.",
-      sector: "Fintech / Plataforma de Inversión Tecnológica",
-      category: "fintech",
-      status: "active",
-      statusLabel: "VIGILAR",
-      ratingBadge: "Posición Cerrada · +44,52%",
-      date: "27 de junio de 2026",
-      updated: "23 de diciembre de 2026",
-      currency: "$",
-      entryPrice: "16,13 $",
-      entryPriceNum: 16.13,
-      currentPrice: "16,52 $",
-      currentPriceNum: 16.52,
-      targetPrice: "20,25 $",
-      targetPriceNum: 20.25,
-      upside: "+22,58%",
-      horizon: "3 años",
-      coverImage: "assets/img/xp-inc_image1.jpeg",
-      pdfFile: "documentos/Tesis_01_XP.pdf",
-      summary: "La mayor plataforma de inversión independiente de Brasil. Cerré la posición el 13 de octubre con un +44,52%. Trece días después, tras las elecciones, la acción perdió cerca de la mitad de su valor. El negocio aguanta, pero al precio actual no tiene el margen que pido.",
-      simplified: {
-        whatTheyDo: "Es la plataforma digital que conecta a 4,8 millones de clientes con más de 800 productos financieros de terceros a través de una red de 18.400 asesores.",
-        theOpportunity: "La victoria de Lula en la segunda vuelta del 26 de octubre disparó el riesgo país. La acción cayó cerca de un 50% en una sesión, mientras el beneficio por acción del tercer trimestre subió un 9%.",
-        theTurnaround: "La tesis de junio está cerrada con un +44,52% de ganancia realizada. Ahora la vigilo: volvería a mirarla para comprar por debajo de 14,17 $."
-      },
-      analysis: {
-        pitch: "El mercado confunde el riesgo de Brasil con un deterioro del negocio. XP vive de comisiones (take rate del 1,25%), con una rentabilidad sobre el capital del 21,7%. En contra: entra un 26% menos de dinero nuevo y el crédito crece un 28%.",
-        moats: [
-          "Red de asesores financieros independientes (18.400): red de dos caras altamente cautiva, donde el asesor perdería su cartera de clientes si abandona XP.",
-          "Plataforma abierta con más de 800 productos financieros de terceros agregados, frente a la oferta cerrada de los bancos tradicionales (Itaú, Bradesco).",
-          "Ventaja de estructura de costes: margen neto del 27,8% sin el lastre de agencias bancarias físicas ni nóminas fijas de sucursales.",
-          "Devuelve capital: recompra de R$1.500 M y dividendo de R$1.300 M en 2026."
-        ],
-        valuation: "Tres escenarios para 2027 con el real a 5,65 por dólar: pesimista 9,44 $, base 20,35 $ y optimista 33,46 $. Media ponderada de 20,25 $ (antes, 23,63 $). Dejo de usar la suma de partes, porque contaba como caja propia dinero que puede ser de los clientes.",
-        risks: [
-          "Volatilidad macroeconómica y depreciación adicional del tipo de cambio BRL/USD.",
-          "Presión de compresión sobre el take rate si desciende sostenidamente por debajo del 1,0%.",
-          "Expansión en el segmento de crédito que requiere validarse en un ciclo económico completo."
-        ],
-        charts: [
-          { src: "assets/img/xp-inc_image2.png", caption: "Evolución histórica y proyección del tipo de cambio BRL/USD" },
-          { src: "assets/img/xp-inc_image3.png", caption: "Ventas, Tesorería Neta, Flujo Libre y Desapalancamiento (2021-2028)" },
-          { src: "assets/img/xp-inc_image4.png", caption: "Evolución de la cuenta de resultados y márgenes operativos de XP Inc." }
         ]
       }
     },
@@ -434,9 +384,9 @@ const INVESTOR_DATA = {
       name: "S&P 500",
       type: "index",
       badge: "ÍNDICE",
-      price: "7.328,64 pts",
-      priceNum: 7328.64,
-      changePct: "-0,28%",
+      price: "7.335,49 pts",
+      priceNum: 7335.49,
+      changePct: "-0,19%",
       isPositive: false,
       currency: "pts"
     },
@@ -458,9 +408,9 @@ const INVESTOR_DATA = {
       name: "Nasdaq 100",
       type: "index",
       badge: "ÍNDICE",
-      price: "27.633,17 pts",
-      priceNum: 27633.17,
-      changePct: "-0,95%",
+      price: "27.664,77 pts",
+      priceNum: 27664.77,
+      changePct: "-0,84%",
       isPositive: false,
       currency: "pts"
     },
@@ -515,19 +465,6 @@ const INVESTOR_DATA = {
       changePct: "-0,58%",
       isPositive: false,
       currency: "€"
-    },
-    {
-      id: "xp",
-      symbol: "XP",
-      name: "XP Inc. ($XP)",
-      type: "thesis",
-      badge: "TESIS MONETIZADA",
-      thesisId: "xp-inc",
-      price: "$16,52",
-      priceNum: 16.52,
-      changePct: "+44,52% (Monetizada)",
-      isPositive: true,
-      currency: "$"
     }
   ]
 };
