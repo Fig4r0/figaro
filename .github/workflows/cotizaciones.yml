@@ -3,7 +3,7 @@ name: Cotizaciones del banner
 # Renueva cotizaciones.json en la rama "cotizaciones"; la web lo lee desde ahí.
 on:
   schedule:
-    - cron: "*/15 7-21 * * 1-5" # hora UTC, de la apertura europea al cierre de Nueva York
+    - cron: "7,22,37,52 7-21 * * 1-5" # hora UTC; minutos sueltos porque GitHub retrasa o salta los de más demanda
   workflow_dispatch:
   push:
     branches: [main]

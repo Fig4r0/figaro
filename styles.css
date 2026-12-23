@@ -3084,3 +3084,13 @@ button, input, select, textarea { font-family: inherit; }
 .thesis-interest { margin-top: 14px; color: var(--text-muted); font-size: 0.82rem; }
 .btn-word-pill, .btn-word-pill:visited { color: var(--gold); }
 .btn-word-pill:hover { color: var(--gold-bright); }
+
+/* Auditoría 23 dic 2026: contraste y sobriedad */
+:root { --text-light: #8d8a82; }
+.dropdown-item-icon, .news-tab-icon, .pillar-icon, .btn-deep-dive-icon { display: none; }
+.news-tab-count { color: var(--text-main); }
+.news-status-badge.badge-macro { color: #9db8f2; }
+.news-status-badge.badge-neutral { color: var(--text-body); }
+.contact-btn-linkedin, .contact-btn-linkedin span { color: #fff; }
+.hero-subtitle { max-width: 620px; margin-bottom: 32px; color: var(--text-body); }
+.news-status-badge.badge-positive { background: var(--success-bg); color: var(--success); border-color: var(--success-border); }

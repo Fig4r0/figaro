@@ -277,7 +277,7 @@ function renderTheses(thesesList) {
 
         <div class="thesis-metrics">
           <div class="thesis-metric-item">
-            <span class="lbl">Precio Entrada (${item.date}):</span>
+            <span class="lbl">Precio al publicar (${item.date}):</span>
             <span class="val">${item.entryPrice}</span>
           </div>
           <div class="thesis-metric-item live-metric-item">
@@ -460,7 +460,7 @@ function openThesisModal(thesisId) {
   let chartsHtml = '';
   if (a.charts && a.charts.length > 0) {
     chartsHtml = `
-      <h4>Gráficos Forenses y Modelos Analíticos</h4>
+      <h4>Gráficos</h4>
       <div class="modal-charts-grid">
         ${a.charts.map(c => `
           <div class="modal-chart-item">
@@ -476,7 +476,7 @@ function openThesisModal(thesisId) {
     <!-- 1. VISIÓN SIMPLIFICADA (ACCESIBLE PARA TODOS) -->
     <div class="simplified-thesis-section">
       <div class="simplified-banner">
-        <span class="simplified-badge">💡 Explicación Sencilla & Directa</span>
+        <span class="simplified-badge">Resumen</span>
         <h3 class="simplified-heading">Entendiendo la Tesis en 3 Puntos Clave</h3>
         <p class="simplified-sub">Diseñado para que cualquier persona comprenda el negocio y la idea de inversión, sin tecnicismos.</p>
       </div>
@@ -514,8 +514,8 @@ function openThesisModal(thesisId) {
         <div class="btn-deep-dive-inner">
           <div class="btn-deep-dive-icon">📊</div>
           <div class="btn-deep-dive-text">
-            <strong>Profundizar en el Análisis Técnico e Institucional</strong>
-            <span>Ver modelo DCF / SOTP, ventajas competitivas (Moats), riesgos y gráficos forenses</span>
+            <strong>Ver el análisis completo</strong>
+            <span>Ver modelo DCF / SOTP, ventajas competitivas, riesgos y gráficos</span>
           </div>
         </div>
         <div class="btn-deep-dive-arrow">
@@ -529,7 +529,7 @@ function openThesisModal(thesisId) {
     <div class="deep-dive-panel collapsed" id="deep-dive-panel">
       <div class="deep-dive-header-notice">
         <span class="tech-badge">ANÁLISIS FINANCIERO CUANTITATIVO</span>
-        <p>Informe con rigor institucional: métricas de balance, valoración DCF/SOTP, desapalancamiento y riesgos de ejecución.</p>
+        <p>Valoración, balance y riesgos de ejecución.</p>
       </div>
 
       <div class="callout-box" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
