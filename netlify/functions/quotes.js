@@ -4,7 +4,7 @@
  */
 
 exports.handler = async function(event, context) {
-  const tickers = ['^IBEX', '^GSPC', '^STOXX50E', '^NDX', 'GRE.MC', 'AMP.MC', 'COL.MC', 'DOU.DE', 'XP'];
+  const tickers = ['^IBEX', '^GSPC', '^STOXX50E', '^NDX', 'GRE.MC', 'AMP.MC', 'COL.MC', 'DOU.DE'];
   const quotes = {};
 
   await Promise.all(

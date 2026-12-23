@@ -66,6 +66,25 @@ def fetch_quote(symbol: str):
     return round(price, 2), round(pct, 2)
 
 
+def write_json(path: str) -> bool:
+    """Guarda las cotizaciones en JSON (lo usa la acción de GitHub que alimenta el banner)."""
+    quotes = {}
+    for _, sym, _ in TICKER_MAP:
+        try:
+            price, pct = fetch_quote(sym)
+            quotes[sym] = {"price": price, "changePct": pct}
+        except Exception as exc:
+            print(f"[WARN] No se pudo obtener {sym}: {exc}", file=sys.stderr)
+    if len(quotes) < 5:
+        print("[ERROR] Insuficientes cotizaciones recibidas.", file=sys.stderr)
+        return False
+    now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"timestamp": now_iso, "quotes": quotes}, f, indent=1)
+    print(f"{len(quotes)} cotizaciones guardadas en {path}")
+    return True
+
+
 def update_once(push: bool = True) -> bool:
     quotes = {}
     for _, sym, _ in TICKER_MAP:
@@ -120,35 +139,28 @@ def update_once(push: bool = True) -> bool:
         else:
             price_str = f"{fmt_es_num(price)} €"
 
-        if item_id == "xp":
-            pattern = re.compile(
-                rf'(id:\s*"xp".*?price:\s*")[^"]*(".*?priceNum:\s*)[0-9.]+',
-                re.DOTALL,
-            )
-            ticker_js, _ = pattern.subn(
-                rf"\g<1>{price_str}\g<2>{price:.2f}",
-                ticker_js,
-                count=1,
-            )
-        else:
-            is_pos = "true" if pct >= 0 else "false"
-            sign = "+" if pct >= 0 else ""
-            pct_str = f"{sign}{fmt_es_num(pct)}%"
-            pattern = re.compile(
-                rf'(id:\s*"{re.escape(item_id)}".*?price:\s*")[^"]*(".*?priceNum:\s*)[0-9.]+(.*?changePct:\s*")[^"]*(".*?isPositive:\s*)(?:true|false)',
-                re.DOTALL,
-            )
-            ticker_js, _ = pattern.subn(
-                rf"\g<1>{price_str}\g<2>{price:.2f}\g<3>{pct_str}\g<4>{is_pos}",
-                ticker_js,
-                count=1,
-            )
+        is_pos = "true" if pct >= 0 else "false"
+        sign = "+" if pct >= 0 else ""
+        pct_str = f"{sign}{fmt_es_num(pct)}%"
+        pattern = re.compile(
+            rf'(id:\s*"{re.escape(item_id)}".*?price:\s*")[^"]*(".*?priceNum:\s*)[0-9.]+(.*?changePct:\s*")[^"]*(".*?isPositive:\s*)(?:true|false)',
+            re.DOTALL,
+        )
+        ticker_js, _ = pattern.subn(
+            rf"\g<1>{price_str}\g<2>{price:.2f}\g<3>{pct_str}\g<4>{is_pos}",
+            ticker_js,
+            count=1,
+        )
 
     updated_js = head_js + sep + ticker_js
 
     if updated_js == original_js:
         print(f"[{datetime.datetime.now().strftime('%H:%M:%S')}] Sin cambios en las cotizaciones.")
         return False
+
+    # Marca de tiempo: la web descarta el archivo en vivo si es más antiguo que estos precios
+    now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    updated_js = re.sub(r'(quotesUpdatedAt:\s*")[^"]*', rf"\g<1>{now_iso}", updated_js, count=1)
 
     # Escribir data.js y validar sintaxis con JavaScriptCore antes de hacer commit
     with open(DATA_JS, "w", encoding="utf-8") as f:
@@ -210,7 +222,11 @@ def main():
         help="Ejecutar en bucle continuo cada N segundos (por defecto 900s = 15 min)",
     )
     parser.add_argument("--no-push", action="store_true", help="Actualizar archivos locales sin hacer git push")
+    parser.add_argument("--json", metavar="RUTA", help="Solo guardar las cotizaciones en un JSON, sin tocar la web")
     args = parser.parse_args()
+
+    if args.json:
+        sys.exit(0 if write_json(args.json) else 1)
 
     if args.watch is None:
         update_once(push=not args.no_push)

@@ -109,8 +109,8 @@ function initTrackRecordChart() {
         },
         tooltip: {
           backgroundColor: '#11161f', borderColor: 'rgba(201, 169, 110, 0.4)', borderWidth: 1, titleColor: '#f3ede1', bodyColor: '#c9c3b6',
-          titleFont: { family: 'IBM Plex Mono', size: 13, weight: '700' },
-          bodyFont: { family: 'IBM Plex Mono', size: 12, weight: '600' },
+          titleFont: { family: 'Inter', size: 13, weight: '700' },
+          bodyFont: { family: 'Inter', size: 12, weight: '600' },
           padding: 12,
           cornerRadius: 8,
           callbacks: {
@@ -128,7 +128,7 @@ function initTrackRecordChart() {
             display: false
           },
           ticks: {
-            font: { family: 'IBM Plex Mono', size: 11, weight: '500' },
+            font: { family: 'Inter', size: 11, weight: '500' },
             color: '#8d8a82'
           }
         },
@@ -137,7 +137,7 @@ function initTrackRecordChart() {
             color: 'rgba(236, 230, 217, 0.06)'
           },
           ticks: {
-            font: { family: 'IBM Plex Mono', size: 11, weight: '600' },
+            font: { family: 'Inter', size: 11, weight: '600' },
             color: '#8d8a82',
             callback: function(value) {
               return (value > 0 ? '+' : '') + value + '%';
@@ -836,13 +836,18 @@ function initTickerTape() {
 /**
  * 11. Seguimiento de Cotizaciones en Vivo y Recálculo Dinámico de Potencial a Objetivo
  */
+// La acción .github/workflows/cotizaciones.yml renueva este archivo cada 15 minutos en horario de mercado
+const QUOTES_URL = 'https://raw.githubusercontent.com/Fig4r0/figaro/cotizaciones/cotizaciones.json';
+
 async function initDynamicQuotes() {
   async function fetchAndApplyQuotes() {
     try {
-      const res = await fetch('/.netlify/functions/quotes');
+      const res = await fetch(QUOTES_URL, { cache: 'no-store' });
       if (!res.ok) return;
       const data = await res.json();
       if (!data || !data.quotes) return;
+      // No pisar los precios de data.js con un archivo más antiguo
+      if (Date.parse(data.timestamp) < Date.parse(INVESTOR_DATA.quotesUpdatedAt)) return;
 
       const quotes = data.quotes;
 
@@ -908,7 +913,7 @@ async function initDynamicQuotes() {
               formattedPrice = `${livePrice.toFixed(2).replace('.', ',')} €`;
             } else {
               // Puntos de índice con separador de miles
-              formattedPrice = `${new Intl.NumberFormat('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 2 }).format(livePrice)} pts`;
+              formattedPrice = `${new Intl.NumberFormat('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' }).format(livePrice)} pts`;
             }
             item.price = formattedPrice;
 
