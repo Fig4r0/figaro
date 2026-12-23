@@ -1,14 +1,17 @@
 name: Cotizaciones del banner
 
 # Renueva cotizaciones.json en la rama "cotizaciones"; la web lo lee desde ahí.
+# GitHub retrasa o salta muchas tareas programadas. Por eso cada turno sigue renovando
+# los precios cada 15 minutos durante 5 horas, y el siguiente espera en cola para relevarlo.
 on:
   schedule:
-    - cron: "7,22,37,52 7-21 * * 1-5" # hora UTC; minutos sueltos porque GitHub retrasa o salta los de más demanda
+    - cron: "7,22,37,52 6-21 * * 1-5" # hora UTC
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - .github/workflows/cotizaciones.yml
+      - .github/renovar_cotizaciones.sh
       - actualizar_cotizaciones.py
 
 permissions:
@@ -16,21 +19,18 @@ permissions:
 
 concurrency:
   group: cotizaciones
+  # un turno programado espera a que acabe el anterior; un cambio en el código lo sustituye
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
 
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 320
     steps:
       - uses: actions/checkout@v4
-      - name: Descargar cotizaciones
-        run: mkdir salida && python3 actualizar_cotizaciones.py --json salida/cotizaciones.json
-      - name: Publicar en la rama cotizaciones
+        with:
+          persist-credentials: false
+      - name: Renovar cotizaciones
         env:
           TOKEN: ${{ github.token }}
-        run: |
-          cd salida
-          git init -q -b cotizaciones
-          git add cotizaciones.json
-          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Cotizaciones"
-          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" cotizaciones
+        run: DESTINO="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .github/renovar_cotizaciones.sh
