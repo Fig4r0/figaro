@@ -38,10 +38,10 @@ TICKER_MAP = [
 ]
 
 THESIS_MAP = [
-    ("grenergy-renovables", "GRE.MC", 107.50),
-    ("amper", "AMP.MC", 6.20),
-    ("colonial-sfl", "COL.MC", 7.15),
-    ("douglas-ag", "DOU.F", 16.08),
+    ("grenergy-renovables", "GRE.MC", 92.50),
+    ("amper", "AMP.MC", 6.05),
+    ("colonial-sfl", "COL.MC", 6.75),
+    ("douglas-ag", "DOU.F", 12.93),
 ]
 
 

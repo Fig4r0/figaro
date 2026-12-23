@@ -298,9 +298,9 @@ function renderTheses(thesesList) {
       </div>
 
       <div class="card-footer">
-        <a href="${item.wordFile}" download class="btn-word-pill" title="Descargar y abrir informe en Word (.docx)">
+        <a href="${item.pdfFile}" target="_blank" rel="noopener" class="btn-word-pill" title="Abrir la tesis completa en PDF">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-          Abrir Word (.docx)
+          Leer tesis (PDF)
         </a>
         <button class="btn-read-thesis" onclick="openThesisModal('${item.id}')">
           Ver tesis explicada
@@ -384,11 +384,10 @@ function openThesisModal(thesisId) {
 
   const isClosed = thesis.status === 'closed';
 
-  // Actualizar enlace al documento Word original
+  // Actualizar enlace a la tesis en PDF
   const wordBtn = document.getElementById('modal-btn-word');
   if (wordBtn) {
-    wordBtn.href = thesis.wordFile;
-    wordBtn.download = thesis.wordFile.split('/').pop();
+    wordBtn.href = thesis.pdfFile;
   }
 
   // Poblar datos de cabecera del modal
@@ -408,7 +407,7 @@ function openThesisModal(thesisId) {
   if (titleEl) titleEl.textContent = `${thesis.company} (${thesis.ticker})`;
 
   const dateEl = document.getElementById('modal-date');
-  if (dateEl) dateEl.textContent = thesis.date;
+  if (dateEl) dateEl.textContent = `${thesis.date} · Actualizada el ${thesis.updated}`;
 
   const horizonEl = document.getElementById('modal-horizon');
   if (horizonEl) horizonEl.textContent = thesis.horizon;
@@ -478,7 +477,7 @@ function openThesisModal(thesisId) {
       <div class="simplified-banner">
         <span class="simplified-badge">💡 Explicación Sencilla & Directa</span>
         <h3 class="simplified-heading">Entendiendo la Tesis en 3 Puntos Clave</h3>
-        <p class="simplified-sub">Diseñado para que cualquier persona comprenda la lógica del negocio y por qué existe una gran oportunidad de inversión, sin tecnicismos complejos.</p>
+        <p class="simplified-sub">Diseñado para que cualquier persona comprenda el negocio y la idea de inversión, sin tecnicismos.</p>
       </div>
 
       <div class="simplified-pillars-grid">
@@ -501,7 +500,7 @@ function openThesisModal(thesisId) {
         <div class="simplified-pillar-card">
           <div class="pillar-icon">🚀</div>
           <div class="pillar-content">
-            <h5>3. ¿Por qué va a subir? (Los catalizadores)</h5>
+            <h5>3. ¿Qué tiene que pasar? (Los catalizadores)</h5>
             <p>${s.theTurnaround}</p>
           </div>
         </div>
@@ -537,9 +536,9 @@ function openThesisModal(thesisId) {
           <strong>Resumen de Valoración Fundamental:</strong><br>
           ${thesis.summary}
         </div>
-        <a href="${thesis.wordFile}" download class="btn-word-pill" style="font-size: 0.85rem; padding: 8px 14px;">
+        <a href="${thesis.pdfFile}" target="_blank" rel="noopener" class="btn-word-pill" style="font-size: 0.85rem; padding: 8px 14px;">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-          Descargar Informe Completo Word (.docx)
+          Leer la tesis completa (PDF)
         </a>
       </div>
 

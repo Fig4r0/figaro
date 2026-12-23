@@ -96,34 +96,35 @@ const INVESTOR_DATA = {
       category: "energia",
       status: "active",
       statusLabel: "COMPRA",
-      ratingBadge: "Asimetría Favorable",
+      ratingBadge: "Convicción Media-Alta",
       date: "Octubre 2026",
+      updated: "23 de diciembre de 2026",
       currency: "€",
       entryPrice: "73,60 €",
       entryPriceNum: 73.60,
-      currentPrice: "55,80 €",
-      currentPriceNum: 55.80,
-      targetPrice: "105,00 € – 110,00 €",
-      targetPriceNum: 107.50,
-      upside: "+92,65%",
+      currentPrice: "57,70 €",
+      currentPriceNum: 57.70,
+      targetPrice: "90,00 € – 95,00 €",
+      targetPriceNum: 92.5,
+      upside: "+60,31%",
       horizon: "Medio / Largo Plazo (2-3 años)",
       coverImage: "assets/img/grenergy-renovables_image1.jpeg",
-      wordFile: "documentos/Tesis_GRENERGY-RENOVABLES.docx",
-      summary: "Líder en baterías gigantes para almacenar energía solar y venderla de noche cuando la electricidad es más cara. El mercado castiga su deuda reciente, sin ver que son proyectos ya asegurados y autofinanciados con contratos fijos a 15 años.",
+      pdfFile: "documentos/Tesis_05_Grenergy.pdf",
+      summary: "Construye baterías gigantes para guardar energía solar y venderla de noche, cuando la electricidad es más cara. La acción ha caído desde octubre por un trimestre flojo, más deuda y varios retrasos. Bajo el precio objetivo, pero mantengo la idea.",
       simplified: {
         whatTheyDo: "Construye y opera grandes parques de energía solar combinados con sistemas masivos de baterías (BESS) capaces de inyectar luz limpia durante las horas nocturnas en Chile, España y otros mercados.",
         theOpportunity: "El mercado se asustó por la deuda utilizada para construir estos proyectos. Sin embargo, el 65% de esa deuda no tiene recurso a la empresa matriz (está garantizada solo por los parques) y el 79% de los ingresos futuros ya está vendido por contrato firmado a 15 años.",
-        theTurnaround: "A medida que los megaparques de baterías como Oasis Atacama se conecten y vendan energía en las horas de mayor demanda y precio, los beneficios y el flujo de caja se dispararán hacia el valor real."
+        theTurnaround: "Que los proyectos en construcción entren en funcionamiento a tiempo. La compañía calcula más de 250 M€ de EBITDA anual cuando estén en marcha los que ya opera o construye. Oviedo y Escuderos se han retrasado al tercer trimestre de 2027."
       },
       analysis: {
-        pitch: "El mercado penaliza el apalancamiento a corto plazo (4,6x deuda neta/EBITDA LTM) omitiendo que el 65% es Project Finance sin recurso a la matriz (apalancamiento corporativo real de 1,7x). El capex construye ingresos contratados a largo plazo (79% de producción contratada, 6,8 TWh de PPAs firmados por 5.300 M€ a 15 años).",
+        pitch: "La deuda neta es de 1.224 M€ y 5,1x EBITDA, pero con la definición de los contratos de deuda el ratio es de 1,8x. En junio, el 65% no tenía recurso a la matriz. El mercado castiga un trimestre sin ventas de proyectos (EBITDA de 14,6 M€, −40,9%), que no cambia el valor de lo que se está construyendo.",
         moats: [
           "Escala pionera en almacenamiento (First-mover BESS): Oasis Atacama es el mayor proyecto BESS de América, con un pipeline de 63 GWh e integración vertical en baterías con CATL y BYD.",
           "Desvinculación de la 'curva de pato' solar: capacidad de inyectar energía nocturna capturando los precios más altos del pool eléctrico.",
           "Contratos tipo peaje y derisking regulatorio: Tollings financieros a 10-12 años y mercados de capacidad (UK a 15 años, Polonia a 17 años) con flujos indexados al IPC.",
           "Track record probado de rotación de activos: 73 proyectos rotados desde 2017 a una media de 1,6x EV/IC, autofinanciando el crecimiento sin diluir al accionista."
         ],
-        valuation: "Valoración por Suma de las Partes (SOTP) aplicando múltiplos conservadores de industria madura (D&C a 8-10x, Energía a 10-13x EV/EBITDA). El negocio operativo actual proporciona un suelo de ~50 €/acción. Al precio actual, el mercado cobra una prima insignificante por adquirir íntegramente su pipeline de 63 GWh. Exigiendo un margen de seguridad estricto, el valor intrínseco se sitúa en 105 € - 110 € por acción.",
+        valuation: "Suma de las Partes con los últimos doce meses (D&C a 8-10x, Energía a 10-13x EV/EBITDA): el negocio actual vale unos 44 €/acción en el caso base y 26 € en el conservador. Al crecimiento le quito un 15% por los retrasos y los tipos. Precio objetivo de 90-95 € (antes, 105-110 €). Precio máximo de compra: 64,75 €.",
         risks: [
           "Cuellos de botella logísticos o disrupción en la cadena asiática de contenedores de baterías.",
           "Refinanciación de la deuda corporativa (35% restante con bono verde al 5,0%).",
@@ -143,42 +144,43 @@ const INVESTOR_DATA = {
       sector: "Defensa, Seguridad Nacional & Tecnologías de Uso Dual",
       category: "defensa",
       status: "active",
-      statusLabel: "COMPRA",
-      ratingBadge: "Convicción Moderada-Alta",
+      statusLabel: "MANTENER",
+      ratingBadge: "Convicción Media",
       date: "17 de julio de 2026",
+      updated: "23 de diciembre de 2026",
       currency: "€",
-      entryPrice: "4,20 € (0,21 € base)",
-      entryPriceNum: 4.20,
-      currentPrice: "4,81 €",
-      currentPriceNum: 4.81,
-      targetPrice: "6,20 € (0,31 € base)",
-      targetPriceNum: 6.20,
-      upside: "+28,90%",
+      entryPrice: "5,25 € (0,21 € antes del contrasplit)",
+      entryPriceNum: 5.25,
+      currentPrice: "5,50 €",
+      currentPriceNum: 5.50,
+      targetPrice: "6,05 €",
+      targetPriceNum: 6.05,
+      upside: "+10,00%",
       horizon: "2026 - 2028",
       coverImage: "assets/img/amper_image1.jpeg",
-      wordFile: "documentos/Tesis_AMPER.docx",
-      summary: "Compañía tecnológica e industrial española en plena transformación hacia defensa militar y telecomunicaciones estratégicas. Tras superar años difíciles, hoy bate récords de pedidos firmados y compra negocios clave a precio de ganga frente a sus rivales europeos.",
+      pdfFile: "documentos/Tesis_02_Amper.pdf",
+      summary: "Compañía tecnológica e industrial española en transformación hacia la defensa y las comunicaciones críticas. Ya ha cerrado la compra de Teltronic. El negocio va mejor de lo que esperaba, pero la acción está cerca de máximos y la deuda, en el límite. Mantengo.",
       simplified: {
         whatTheyDo: "Diseña y fabrica redes de telecomunicaciones seguras para cuerpos policiales, emergencias y defensa nacional, junto con grandes estructuras metálicas para parques de energía eólica marina.",
         theOpportunity: "Arrastra el castigo bursátil de su reestructuración de hace una década, mientras que sus competidores europeos de defensa se han revalorizado con fuerza y cotizan a valoraciones que triplican a las de Amper.",
-        theTurnaround: "Bajo un nuevo plan estratégico cumplido con rigor, ya tiene asegurada una cartera de pedidos récord de 695 M€ y ha adquirido a precio de liquidación Teltronic, disparando los beneficios del grupo."
+        theTurnaround: "Teltronic ya es de Amper desde el 30 de octubre. Falta demostrar que la suma genera caja: las cuentas de 2026 serán las primeras con Teltronic en el balance."
       },
       analysis: {
-        pitch: "Amper cotiza con el descuento de iliquidez heredado de su reestructuración de 2014, mientras los múltiplos europeos de defensa se han duplicado de 7x a 17x EV/EBITDA. La directiva ha cumplido sus objetivos de 2025 (EBITDA >46 M€ vs >41 M€ objetivo, apalancamiento <3,0x) y ejecuta un M&A muy disciplinado.",
+        pitch: "Amper arrastraba el descuento de su reestructuración de 2014 y una parte ya se ha cerrado. La directiva cumplió en 2025 (EBITDA de 46 M€ frente a 41 M€ prometidos) y espera cumplir en 2026. Con Teltronic entera, el EBITDA de 2026 rondaría los 75 M€, un año por delante de mi modelo.",
         moats: [
           "Arbitraje de múltiplos disciplinado: adquisición de Teltronic a <9x EBITDA 2025 cuando pares cotizados (Rheinmetall, Thales) cotizan a 17x-27x.",
-          "Cartera de pedidos visible: 695 M€ en cartera, con el 55% de las ventas orgánicas de 2026 ya comprometidas en el primer trimestre.",
+          "Cartera de pedidos visible: 676,2 M€ en junio de 2026, un 18,2% más que un año antes.",
           "Posicionamiento único en tecnologías de uso dual: comunicaciones de misión crítica (TETRA/LTE/5G) y estructuras para eólica marina / offshore (Navacel).",
-          "Disciplina estricta de apalancamiento: techo autoimpuesto y verificado de DFN/EBITDA por debajo de 3,0x mediante financiación mixta."
+          "Financiación mixta de las compras: efectivo, acciones nuevas y un coinversor (COFIDES, con 50 M€)."
         ],
-        valuation: "Modelo DCF propio con WACC del 8,12%, tasa de crecimiento a perpetuidad de 2,5% y múltiplo de salida de 8,5x EV/EBITDA (muy conservador frente al sector). Arroja un Equity Value de 699,5 M€ y un valor intrínseco objetivo de 6,20 €/acción (+39% de potencial). Precio máximo de entrada según margen Klarman: ≤4,30 €.",
+        valuation: "Ajuste sobre mi modelo DCF de julio (WACC del 8,12%): valor de empresa de 924,9 M€, menos 236,2 M€ de deuda con Teltronic incluida y 91,2 M€ de minoritarios, entre 98,7 M de acciones. Precio objetivo de 6,05 € (antes, 7,68 € tras ajustar el contrasplit de 1 por 25). Precio máximo de compra: 4,24 €.",
         risks: [
-          "Condicionada al cierre definitivo de Teltronic y aprobaciones administrativas.",
+          "Deuda en el límite: unas 2,95x EBITDA con Teltronic, según mi cálculo, frente a un máximo de 3,0x.",
           "Riesgo de dilución accionarial por pagos mixtos en adquisiciones.",
           "Concentración del 87% del Enterprise Value en el valor terminal."
         ],
         charts: [
-          { src: "assets/img/amper_image2.png", caption: "Trayectoria de Ingresos y EBITDA: 2025A reportado vs. Proyección DCF Modelo Jaime Danus" }
+          { src: "assets/img/amper_image2.png", caption: "Trayectoria de Ingresos y EBITDA: 2025A reportado vs. proyección de mi modelo de julio de 2026" }
         ]
       }
     },
@@ -190,35 +192,36 @@ const INVESTOR_DATA = {
       sector: "Fintech / Plataforma de Inversión Tecnológica",
       category: "fintech",
       status: "active",
-      statusLabel: "COMPRA / MONETIZADA",
-      ratingBadge: "Alta Convicción",
+      statusLabel: "VIGILAR",
+      ratingBadge: "Posición Cerrada · +44,52%",
       date: "27 de junio de 2026",
+      updated: "23 de diciembre de 2026",
       currency: "$",
       entryPrice: "16,13 $",
       entryPriceNum: 16.13,
-      currentPrice: "30,41 $",
-      currentPriceNum: 30.41,
-      targetPrice: "23,63 $ (Objetivo cumplido)",
-      targetPriceNum: 23.63,
-      upside: "+44,52% (Plusvalía Cerrada)",
+      currentPrice: "16,52 $",
+      currentPriceNum: 16.52,
+      targetPrice: "20,25 $",
+      targetPriceNum: 20.25,
+      upside: "+22,58%",
       horizon: "3 años",
       coverImage: "assets/img/xp-inc_image1.jpeg",
-      wordFile: "documentos/Tesis_XP-INC.docx",
-      summary: "El mayor bróker y plataforma financiera online de Brasil (el 'Amazon de las inversiones'). Un negocio tecnológico de altísima rentabilidad y sin deuda que se desplomó en bolsa solo por el pánico a la divisa brasileña, creando una oportunidad extraordinaria.",
+      pdfFile: "documentos/Tesis_01_XP.pdf",
+      summary: "La mayor plataforma de inversión independiente de Brasil. Cerré la posición el 13 de octubre con un +44,52%. Trece días después, tras las elecciones, la acción perdió cerca de la mitad de su valor. El negocio aguanta, pero al precio actual no tiene el margen que pido.",
       simplified: {
-        whatTheyDo: "Es la plataforma digital líder que conecta a más de 4,8 millones de personas con más de 800 fondos y productos financieros de terceros a través de una red exclusiva de 18.300 asesores.",
-        theOpportunity: "Los fondos internacionales vendieron precipitadamente activos brasileños por la depreciación del real frente al dólar, arrastrando a XP a valoraciones de banco en crisis a pesar de tener una caja neta impecable de 21.900 M de reales.",
-        theTurnaround: "Tesis monetizada con éxito (+44,52% de ganancia realizada en cartera): la combinación de recompras masivas de acciones a precios irrisorios y la fortaleza de sus beneficios catapultó el precio hacia su valor real."
+        whatTheyDo: "Es la plataforma digital que conecta a 4,8 millones de clientes con más de 800 productos financieros de terceros a través de una red de 18.400 asesores.",
+        theOpportunity: "La victoria de Lula en la segunda vuelta del 26 de octubre disparó el riesgo país. La acción cayó cerca de un 50% en una sesión, mientras el beneficio por acción del tercer trimestre subió un 9%.",
+        theTurnaround: "La tesis de junio está cerrada con un +44,52% de ganancia realizada. Ahora la vigilo: volvería a mirarla para comprar por debajo de 14,17 $."
       },
       analysis: {
-        pitch: "El mercado aplicaba a XP el descuento de un banco tradicional brasileño, ignorando que es un modelo de plataforma fee-based (take rate del 1,18%) de muy baja intensidad de capital, con caja neta de 21.900M BRL y crecimiento de beneficios de doble dígito. La caída en dólares se debió a la divisa BRL/USD, no a sus fundamentales.",
+        pitch: "El mercado confunde el riesgo de Brasil con un deterioro del negocio. XP vive de comisiones (take rate del 1,25%), con una rentabilidad sobre el capital del 21,7%. En contra: entra un 26% menos de dinero nuevo y el crédito crece un 28%.",
         moats: [
-          "Red de asesores financieros independientes (18.300 IFAs): red de dos caras altamente cautiva, donde el asesor perdería su cartera de clientes si abandona XP.",
+          "Red de asesores financieros independientes (18.400): red de dos caras altamente cautiva, donde el asesor perdería su cartera de clientes si abandona XP.",
           "Plataforma abierta con más de 800 productos financieros de terceros agregados, frente a la oferta cerrada de los bancos tradicionales (Itaú, Bradesco).",
           "Ventaja de estructura de costes: margen neto del 27,8% sin el lastre de agencias bancarias físicas ni nóminas fijas de sucursales.",
-          "Asignación de capital alineada: recompras agresivas (R$1.200M) a 7,8x beneficios y dividendo del ~7,5% yield."
+          "Devuelve capital: recompra de R$1.500 M y dividendo de R$1.300 M en 2026."
         ],
-        valuation: "Suma de las Partes (SOTP) asignando múltiplos diferenciados por vertical (Retail fee business a 10-14x, Wholesale a 8-10x, sumando caja neta de 21.900M BRL) que arrojaba un valor por acción de 24,7 $ a 31,3 $ en USD. Tesis cerrada y monetizada con una plusvalía neta de +237,30 € en cartera (+44,52%).",
+        valuation: "Tres escenarios para 2027 con el real a 5,65 por dólar: pesimista 9,44 $, base 20,35 $ y optimista 33,46 $. Media ponderada de 20,25 $ (antes, 23,63 $). Dejo de usar la suma de partes, porque contaba como caja propia dinero que puede ser de los clientes.",
         risks: [
           "Volatilidad macroeconómica y depreciación adicional del tipo de cambio BRL/USD.",
           "Presión de compresión sobre el take rate si desciende sostenidamente por debajo del 1,0%.",
@@ -239,42 +242,43 @@ const INVESTOR_DATA = {
       sector: "Inmobiliario / Oficinas Prime en Centros Financieros",
       category: "inmobiliario",
       status: "active",
-      statusLabel: "SOBREPONDERAR",
-      ratingBadge: "Deep Value Asimétrico",
+      statusLabel: "COMPRA",
+      ratingBadge: "Convicción Media",
       date: "4 de septiembre de 2026",
+      updated: "23 de diciembre de 2026",
       currency: "€",
       entryPrice: "5,30 €",
       entryPriceNum: 5.30,
-      currentPrice: "5,00 €",
-      currentPriceNum: 5.00,
-      targetPrice: "6,80 € – 7,50 €",
-      targetPriceNum: 7.15,
-      upside: "+43,00%",
+      currentPrice: "5,08 €",
+      currentPriceNum: 5.08,
+      targetPrice: "6,40 € – 7,10 €",
+      targetPriceNum: 6.75,
+      upside: "+32,87%",
       horizon: "12 - 18 meses",
       coverImage: "assets/img/colonial-sfl_image1.png",
-      wordFile: "documentos/Tesis_COLONIAL-SFL.docx",
-      summary: "Dueña de los edificios de oficinas más prestigiosos en los centros neurálgicos de París, Madrid y Barcelona. Con sus inmuebles casi al 100% de ocupación y alquileres subiendo con el IPC, sus acciones cotizan con un descuento del 45% respecto a su valor real auditado.",
+      pdfFile: "documentos/Tesis_03_Colonial.pdf",
+      summary: "Dueña de edificios de oficinas en el centro de París, Madrid y Barcelona. Las rentas suben, la ocupación es del 94% y vende edificios por encima de tasación, pero los tipos más altos encarecen su deuda. Cotiza un 48% por debajo de su valor neto.",
       simplified: {
         whatTheyDo: "Es una sociedad inmobiliaria (SOCIMI) propietaria de torres de oficinas de máxima categoría ubicadas exclusivamente en las mejores calles y distritos financieros de París, Madrid y Barcelona.",
         theOpportunity: "El miedo indiscriminado al teletrabajo hizo que la bolsa castigara a todas las oficinas por igual. Sin embargo, las grandes empresas están abandonando los polígonos lejanos para mudarse justo a los edificios céntricos y modernos de Colonial.",
-        theTurnaround: "Los edificios están al 97% de ocupación y los contratos se están renovando con subidas de precios de hasta el +18% en París. A medida que el Banco Central Europeo baje los tipos de interés, la acción cerrará su enorme brecha con el valor real de sus propiedades."
+        theTurnaround: "Las ventas de edificios (529 M€, por encima de tasación) demuestran que el valor es real. El BCE ha subido los tipos en vez de bajarlos, así que el descuento puede tardar más en cerrarse. Mientras tanto, el dividendo da cerca de un 6%."
       },
       analysis: {
-        pitch: "El mercado aplica a Colonial una prima de riesgo generalista de 'oficinas periféricas', ignorando que su cartera es 100% prime CBD en ubicaciones con escasez estructural de oferta. Sus fundamentales operativos mejoran trimestre a trimestre y el test de estrés demuestra que el valor de los activos tendría que desplomarse un 26,6% adicional para romper covenants.",
+        pitch: "El mercado trata como oficinas genéricas una cartera que está en el centro de tres capitales. Rentas de 311 M€ hasta septiembre (+5%) y beneficio previsto de 0,39-0,41 € por acción en 2028, mantenido pese a la deuda más cara. Los edificios tendrían que bajar un 24% para que la deuda llegara al 50% de su valor.",
         moats: [
           "Localizaciones insustituibles en centros financieros europeos (CBD) con escasez estructural de suelo.",
           "Inquilinos de máxima solvencia: aceleración de demanda tecnológica e IA (representa el 30% de los nuevos contratos en 1S26).",
-          "Poder de fijación de precios (Pricing Power): release spreads del +7% a nivel de grupo (+18% en París, renovaciones hasta +26%).",
-          "Asignación de capital pro-accionista: desinversiones cerradas por encima de tasación (350 M€ con prima), recompras al 45% de descuento sobre NTA y dividendo creciente (~6%)."
+          "Poder de fijación de precios (Pricing Power): los contratos nuevos suben un 7% en el grupo y un 16% en París.",
+          "Asignación de capital pro-accionista: desinversiones cerradas por encima de tasación (529 M€ con prima), recompra de 48 M€ y dividendo de 0,32 € (~6%)."
         ],
-        valuation: "EPRA NTA auditado de 9,70 €/acción frente a ~5,08 € de cotización. Descuento del ~48% en la parte alta de su rango histórico. Rango objetivo razonable de 6,80 € - 7,50 € (+40,75% de potencial) a medida que el BCE consolide bajadas de tipos y se valide el suelo de tasaciones.",
+        valuation: "Valor neto (EPRA NTA) de 9,82 €/acción en junio de 2026. Aplico un descuento del 28-35%, cinco puntos más que en septiembre, por el coste y el nivel de la deuda. Rango objetivo de 6,40-7,10 € (antes, 6,80-7,50 €). Precio máximo de compra: 5,06 €.",
         risks: [
-          "Diferencial entre el coste de la nueva deuda emitida (bono verde al 3,875%) y el coste medio histórico (1,99%).",
+          "Refinanciación más cara: la deuda cuesta hoy un 2,0% y la compañía espera un 3,2% en 2028.",
           "Riesgo de ejecución en la nueva expansión en el CBD de Berlín.",
           "Persistencia temporal de vacantes en entregas recientes (Madnum, Haussmann)."
         ],
         charts: [
-          { src: "assets/img/colonial-sfl_image2.png", caption: "Análisis de Sensibilidad de Covenants: margen del 26,6% de caída adicional de GAV antes de tensión" }
+          { src: "assets/img/colonial-sfl_image2.png", caption: "Análisis de Sensibilidad de Covenants: margen del 26,6% calculado en septiembre; con datos de noviembre es del 24%" }
         ]
       }
     },
@@ -287,43 +291,44 @@ const INVESTOR_DATA = {
       category: "consumo",
       status: "active",
       statusLabel: "COMPRA",
-      ratingBadge: "Alta Convicción / Reversión",
+      ratingBadge: "Convicción Media",
       date: "21 de septiembre de 2026",
+      updated: "23 de diciembre de 2026",
       currency: "€",
       entryPrice: "7,04 €",
       entryPriceNum: 7.04,
-      currentPrice: "7,13 €",
-      currentPriceNum: 7.13,
-      targetPrice: "16,08 €",
-      targetPriceNum: 16.08,
-      upside: "+125,53%",
+      currentPrice: "6,88 €",
+      currentPriceNum: 6.88,
+      targetPrice: "12,93 €",
+      targetPriceNum: 12.93,
+      upside: "+87,94%",
       horizon: "2 - 3 años",
       coverImage: "assets/img/douglas-ag_image1.jpeg",
-      wordFile: "documentos/Tesis_DOUGLAS-AG.docx",
-      summary: "La mayor cadena de perfumerías y belleza premium de Europa (23% de cuota, 1.850 tiendas y 64 millones de socios fidelizados). El mercado la castigó por concentrar un año de fuertes reformas e inversiones, ofreciendo el líder del sector a precio de liquidación.",
+      pdfFile: "documentos/Tesis_04_Douglas.pdf",
+      summary: "La mayor cadena de perfumerías premium de Europa (23% de cuota, 1.979 tiendas y 64 millones de socios). Cerró el año dentro de su guía rebajada, pero prevé ganar menos margen en 2026/27. Bajo el precio objetivo y la convicción; mantengo la compra.",
       simplified: {
-        whatTheyDo: "Venta de fragancias, cosmética y productos de cuidado personal premium a través de una red de 1.850 perfumerías en 22 países de Europa y una potente plataforma de comercio electrónico.",
-        theOpportunity: "La acción cayó con fuerza porque la empresa rebajó objetivos a corto plazo tras gastar cifras récord en renovar tiendas y modernizar almacenes robotizados. El mercado confundió este gasto temporal con un problema de clientes.",
-        theTurnaround: "Con las reformas concluidas, ese gasto se frena y la empresa genera más de 240 M€ en caja libre anual. Cotizando a un múltiplo de derribo de apenas 4x EBITDA, tiene un potencial alcista que supera el 100% conforme reduzca deuda."
+        whatTheyDo: "Venta de fragancias, cosmética y cuidado personal premium a través de 1.979 perfumerías en 22 países de Europa y de una tienda online que ya supone un tercio de las ventas.",
+        theOpportunity: "El margen bruto ha caído hasta el 43,2% por la competencia y las promociones, y la guía para 2026/27 quedó por debajo de lo que esperaba el mercado. La acción tocó 5,65 € el 9 de diciembre.",
+        theTurnaround: "Que el margen deje de caer. La inversión ya ha bajado a unos 130 M€ y la deuda está en 3,1x EBITDA. El nuevo consejero delegado presenta su estrategia entre abril y junio de 2027."
       },
       analysis: {
-        pitch: "A niveles actuales, el mercado descuenta casi un escenario de reestructuración o dilución inminente para el líder europeo de cosmética premium. Sin embargo, la realidad operativa es que Douglas sigue generando cientos de millones en Free Cash Flow. El pico de apalancamiento de 2026e (3,32x) se debió a una concentración puntual de CapEx que se normaliza en 2027.",
+        pitch: "Se paga algo más de 4x EBITDA por el líder europeo de la perfumería premium. El mercado trata la caída del margen como permanente. Yo la descuento entera durante cinco años y supongo que después se recupera la mitad; si no se recupera nada, mi valor es de 11,37 €.",
         moats: [
           "Liderazgo absoluto de escala: 23% de cuota en el mercado continental europeo (frente al 12% de su principal rival Sephora).",
           "Activo de datos masivo con Beauty Card: más de 64 millones de socios fidelizados con algoritmos de compra y personalización irreplicables para competidores pequeños.",
-          "Escala omnicanal: ~1.850 tiendas físicas en 22 países combinadas con una potente plataforma e-commerce.",
-          "Generación estructural de caja: FCF proyectado superior a 240 M€ incluso en su año de máximo estrés inversor."
+          "Escala omnicanal: 1.979 tiendas físicas en 22 países combinadas con una potente plataforma e-commerce.",
+          "Generación de caja: 123 M€ para el accionista en 2025/26, de los que 39 M€ vienen de financiar más a proveedores."
         ],
-        valuation: "Modelo DCF propio con WACC del 9,22%, normalización de CapEx convergiendo a la amortización en el año terminal y múltiplo conservador de salida de 6,5x EV/EBITDA. El valor intrínseco resultante es de 16,08 € por acción (+111,30% de potencial alcista). Margen de seguridad Klarman del 30% cumplido con holgura (precio óptimo ≤11,26 €).",
+        valuation: "Ajuste sobre mi modelo DCF de septiembre (WACC del 9,22%) con el punto medio de la guía 2026/27: valor de empresa de 3.590 M€ menos 2.185 M€ de deuda con alquileres y minoritarios. Precio objetivo de 12,93 € (antes, 16,08 €). Con un 30% menos de caja serían 3,02 €. Precio máximo de compra: 9,05 €.",
         risks: [
-          "Riesgo de una tercera rebaja consecutiva de guía en el cierre del ejercicio fiscal.",
+          "Que la compañía rebaje la guía de 2026/27 o que la deuda pase de 3,5x EBITDA.",
           "Competencia con el balance de un gigante de lujo (Sephora / LVMH).",
-          "Overhang de venta del 54% en manos del fondo de private equity CVC Capital Partners."
+          "Posible venta del 57,7% en manos del fondo de private equity CVC Capital Partners."
         ],
         charts: [
           { src: "assets/img/douglas-ag_image2.png", caption: "Mapa competitivo de distribuidores de belleza en Europa" },
-          { src: "assets/img/douglas-ag_image3.png", caption: "Trayectoria del ratio de apalancamiento: pico de estrés en 2026e y desapalancamiento" },
-          { src: "assets/img/douglas-ag_image4.png", caption: "Ventas, EBITDA y evolución del margen operativo 2024A-2028e" }
+          { src: "assets/img/douglas-ag_image3.png", caption: "Trayectoria del ratio de apalancamiento: previsión de septiembre de 2026" },
+          { src: "assets/img/douglas-ag_image4.png", caption: "Ventas, EBITDA y evolución del margen operativo 2024A-2028e (previsión de septiembre de 2026)" }
         ]
       }
     }
@@ -417,9 +422,9 @@ const INVESTOR_DATA = {
       name: "IBEX 35",
       type: "index",
       badge: "ÍNDICE",
-      price: "19.003,50 pts",
-      priceNum: 19003.50,
-      changePct: "+0,88%",
+      price: "19.464,30 pts",
+      priceNum: 19464.30,
+      changePct: "+1,70%",
       isPositive: true,
       currency: "pts"
     },
@@ -429,10 +434,10 @@ const INVESTOR_DATA = {
       name: "S&P 500",
       type: "index",
       badge: "ÍNDICE",
-      price: "7.301,33 pts",
-      priceNum: 7301.33,
-      changePct: "+1,46%",
-      isPositive: true,
+      price: "7.328,64 pts",
+      priceNum: 7328.64,
+      changePct: "-0,28%",
+      isPositive: false,
       currency: "pts"
     },
     {
@@ -441,9 +446,9 @@ const INVESTOR_DATA = {
       name: "Euro Stoxx 50",
       type: "index",
       badge: "ÍNDICE",
-      price: "6.120,59 pts",
-      priceNum: 6120.59,
-      changePct: "+1,15%",
+      price: "6.241,50 pts",
+      priceNum: 6241.50,
+      changePct: "+1,32%",
       isPositive: true,
       currency: "pts"
     },
@@ -453,10 +458,10 @@ const INVESTOR_DATA = {
       name: "Nasdaq 100",
       type: "index",
       badge: "ÍNDICE",
-      price: "27.826,76 pts",
-      priceNum: 27826.76,
-      changePct: "+1,53%",
-      isPositive: true,
+      price: "27.633,17 pts",
+      priceNum: 27633.17,
+      changePct: "-0,95%",
+      isPositive: false,
       currency: "pts"
     },
     {
@@ -466,10 +471,10 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "grenergy",
-      price: "55,80 €",
-      priceNum: 55.80,
-      changePct: "-1,06%",
-      isPositive: false,
+      price: "57,70 €",
+      priceNum: 57.70,
+      changePct: "+1,23%",
+      isPositive: true,
       currency: "€"
     },
     {
@@ -479,9 +484,9 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "amper",
-      price: "4,81 €",
-      priceNum: 4.81,
-      changePct: "+0,84%",
+      price: "5,50 €",
+      priceNum: 5.50,
+      changePct: "+7,84%",
       isPositive: true,
       currency: "€"
     },
@@ -492,9 +497,9 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "colonial",
-      price: "5,00 €",
-      priceNum: 5.00,
-      changePct: "+2,04%",
+      price: "5,08 €",
+      priceNum: 5.08,
+      changePct: "+0,69%",
       isPositive: true,
       currency: "€"
     },
@@ -505,10 +510,10 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "douglas",
-      price: "7,13 €",
-      priceNum: 7.13,
-      changePct: "+3,33%",
-      isPositive: true,
+      price: "6,88 €",
+      priceNum: 6.88,
+      changePct: "-0,58%",
+      isPositive: false,
       currency: "€"
     },
     {
@@ -518,8 +523,8 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS MONETIZADA",
       thesisId: "xp-inc",
-      price: "$15,89",
-      priceNum: 15.89,
+      price: "$16,52",
+      priceNum: 16.52,
       changePct: "+44,52% (Monetizada)",
       isPositive: true,
       currency: "$"
