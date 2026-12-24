@@ -16,11 +16,12 @@ on:
 
 permissions:
   contents: write
+  actions: write # para que un turno lance el siguiente
 
 concurrency:
   group: cotizaciones
-  # un turno programado espera a que acabe el anterior; un cambio en el código lo sustituye
-  cancel-in-progress: ${{ github.event_name != 'schedule' }}
+  # un turno espera a que acabe el anterior; un cambio en el código lo sustituye
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   actualizar:
@@ -33,4 +34,5 @@ jobs:
       - name: Renovar cotizaciones
         env:
           TOKEN: ${{ github.token }}
+          RELEVO: https://api.github.com/repos/${{ github.repository }}/actions/workflows/cotizaciones.yml/dispatches
         run: DESTINO="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .github/renovar_cotizaciones.sh

@@ -35,4 +35,8 @@ while :; do
   [ $((SECONDS + espera)) -lt "$DURACION" ] || { echo "Fin del turno"; break; }
   sleep "$espera"
 done
+if hay_mercado && [ "$bien" -gt 0 ] && [ -n "${RELEVO:-}" ]; then
+  # GitHub se salta muchas tareas programadas: el turno que acaba lanza el siguiente
+  curl -fsS -m 20 -X POST -H "Authorization: Bearer ${TOKEN}" -H "Accept: application/vnd.github+json" "$RELEVO" -d '{"ref":"main"}' && echo "Relevo lanzado" || echo "No se pudo lanzar el relevo"
+fi
 [ "$bien" -gt 0 ]
