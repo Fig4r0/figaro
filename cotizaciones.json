@@ -1,0 +1,37 @@
+{
+ "timestamp": "2026-12-25T23:33:19+00:00",
+ "quotes": {
+  "^IBEX": {
+   "price": 19532.3,
+   "changePct": 0.35
+  },
+  "^GSPC": {
+   "price": 7430.93,
+   "changePct": 0.71
+  },
+  "^STOXX50E": {
+   "price": 6257.19,
+   "changePct": 1.36
+  },
+  "^NDX": {
+   "price": 28003.51,
+   "changePct": 0.5
+  },
+  "GRE.MC": {
+   "price": 57.9,
+   "changePct": 0.35
+  },
+  "AMP.MC": {
+   "price": 5.8,
+   "changePct": 5.45
+  },
+  "COL.MC": {
+   "price": 5.09,
+   "changePct": 0.3
+  },
+  "DOU.F": {
+   "price": 6.88,
+   "changePct": -0.58
+  }
+ }
+}
