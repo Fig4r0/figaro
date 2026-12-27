@@ -15,18 +15,18 @@ const INVESTOR_DATA = {
     linkedin: "https://www.linkedin.com/in/jaime-danus-bontempini"
   },
 
-  // 2. Track Record (MyPortfolio Rankia — TWR al cierre del 23 dic 2026, posiciones a las 12:33 del 24 dic 2026)
+  // 2. Track Record (MyPortfolio Rankia — TWR y posiciones al cierre del 24 dic 2026)
   trackRecord: {
     rankiaPublicUrl: "https://myportfolio.rankia.com/portfolios/public/64ae6d6b-8717-4959-add8-2eddeb9287eb?cmp=1&metric=twr&tab=posiciones",
     stats: {
-      period: "2 oct 2026 – 23 dic 2026",
-      alpha: "+7,11%", // puntos porcentuales frente al ETF en dólares
+      period: "2 oct 2026 – 24 dic 2026",
+      alpha: "+7,14%", // puntos porcentuales frente al ETF en dólares
       alphaBenchmark: "Vanguard S&P 500 ETF (USD, con dividendos)",
-      portfolioReturn: "+2,86%",
-      benchmarkReturn: "-4,25%",
-      mwr: "+2,95%",
-      totalValue: "10.548,89 €",
-      investedCapital: "9.851,03 € (92,71%)",
+      portfolioReturn: "+3,64%",
+      benchmarkReturn: "-3,50%",
+      mwr: "+3,75%",
+      totalValue: "10.628,79 €",
+      investedCapital: "9.859,11 € (92,71%)",
       cashWeight: "774,90 € (7,29%)",
       realizedProfit: "+182,32 €",
       openPositionsCount: "16 Posiciones Activas"
@@ -34,9 +34,9 @@ const INVESTOR_DATA = {
 
     // Rentabilidad acumulada diaria (%): TWR de Rankia y VOO en dólares con dividendos (Yahoo Finance)
     chart: {
-      labels: ["2 oct", "5 oct", "6 oct", "7 oct", "8 oct", "9 oct", "12 oct", "13 oct", "14 oct", "15 oct", "16 oct", "19 oct", "20 oct", "21 oct", "22 oct", "23 oct", "26 oct", "27 oct", "28 oct", "29 oct", "30 oct", "2 nov", "3 nov", "4 nov", "5 nov", "6 nov", "9 nov", "10 nov", "11 nov", "12 nov", "13 nov", "16 nov", "17 nov", "18 nov", "19 nov", "20 nov", "23 nov", "24 nov", "25 nov", "26 nov", "27 nov", "30 nov", "1 dic", "2 dic", "3 dic", "4 dic", "7 dic", "8 dic", "9 dic", "10 dic", "11 dic", "14 dic", "15 dic", "16 dic", "17 dic", "18 dic", "21 dic", "22 dic", "23 dic"],
-      portfolioData: [0.02, 1.06, 2.11, 0.77, -0.09, 1.76, 2.3, 1.65, 1.07, 1.27, 2.25, 0.67, 0.97, 1.39, -0.62, -1.07, 0.34, 2.54, 1.78, 2.93, 1.67, 4.17, 4.77, 6.89, 5.64, 6.12, 7.89, 7.49, 7.8, 6.85, 6.02, 5.34, 3.72, 1.41, -1.0, -4.01, -1.65, -2.45, -2.67, -1.14, 0.0, -0.04, 0.79, 0.81, -0.01, -0.05, -0.21, -0.41, -0.1, -1.26, -2.24, -2.76, -2.74, -2.96, -0.86, 0.95, 1.23, 1.66, 2.86],
-      benchmarkData: [0.0, 0.68, 1.22, 0.96, 0.53, 1.14, 1.07, 1.08, -0.02, 0.27, -0.84, -0.42, -0.1, 0.45, -0.74, -1.27, -0.58, 0.0, 0.33, -0.03, -1.8, -2.29, -1.98, -0.39, -4.74, -4.46, -2.21, -2.55, -1.3, -1.63, -2.0, -3.86, -4.85, -5.12, -7.0, -10.18, -6.17, -6.62, -6.88, -6.88, -5.34, -4.9, -3.99, -4.01, -3.97, -5.39, -6.31, -5.89, -5.86, -8.59, -8.35, -9.4, -10.53, -9.57, -6.58, -5.21, -4.66, -5.03, -4.25]
+      labels: ["2 oct", "5 oct", "6 oct", "7 oct", "8 oct", "9 oct", "12 oct", "13 oct", "14 oct", "15 oct", "16 oct", "19 oct", "20 oct", "21 oct", "22 oct", "23 oct", "26 oct", "27 oct", "28 oct", "29 oct", "30 oct", "2 nov", "3 nov", "4 nov", "5 nov", "6 nov", "9 nov", "10 nov", "11 nov", "12 nov", "13 nov", "16 nov", "17 nov", "18 nov", "19 nov", "20 nov", "23 nov", "24 nov", "25 nov", "26 nov", "27 nov", "30 nov", "1 dic", "2 dic", "3 dic", "4 dic", "7 dic", "8 dic", "9 dic", "10 dic", "11 dic", "14 dic", "15 dic", "16 dic", "17 dic", "18 dic", "21 dic", "22 dic", "23 dic", "24 dic"],
+      portfolioData: [0.02, 1.06, 2.11, 0.77, -0.09, 1.76, 2.3, 1.65, 1.07, 1.27, 2.25, 0.67, 0.97, 1.39, -0.62, -1.07, 0.34, 2.54, 1.78, 2.93, 1.67, 4.17, 4.77, 6.89, 5.64, 6.12, 7.89, 7.49, 7.8, 6.85, 6.02, 5.34, 3.72, 1.41, -1.0, -4.01, -1.65, -2.45, -2.67, -1.14, 0.0, -0.04, 0.79, 0.81, -0.01, -0.05, -0.21, -0.41, -0.1, -1.26, -2.24, -2.76, -2.74, -2.96, -0.86, 0.95, 1.23, 1.66, 2.86, 3.64],
+      benchmarkData: [0.0, 0.68, 1.22, 0.96, 0.53, 1.14, 1.07, 1.08, -0.02, 0.27, -0.84, -0.42, -0.1, 0.45, -0.74, -1.27, -0.58, 0.0, 0.33, -0.03, -1.8, -2.29, -1.98, -0.39, -4.74, -4.46, -2.21, -2.55, -1.3, -1.63, -2.0, -3.86, -4.85, -5.12, -7.0, -10.18, -6.17, -6.62, -6.88, -6.88, -5.34, -4.9, -3.99, -4.01, -3.97, -5.39, -6.31, -5.89, -5.86, -8.59, -8.35, -9.4, -10.53, -9.57, -6.58, -5.21, -4.66, -5.03, -4.25, -3.5]
     },
 
     // Ventas totales y parciales
@@ -56,24 +56,24 @@ const INVESTOR_DATA = {
       { asset: "Burelle S.A.", ticker: "BUR.PA", returnPct: "-11,65%", profitEur: "-75,75 €", totalIncome: "574,25 €", closeDate: "15/10/2026", thesisId: null, status: "Posición cerrada" }
     ],
 
-    // Cartera activa (16 posiciones en MyPortfolio Rankia, precios del 24 de diciembre de 2026, 12:33)
+    // Cartera activa (16 posiciones en MyPortfolio Rankia, precios del 24 de diciembre de 2026)
     openPositions: [
-      { name: "Amper, S.A.", ticker: "AMP.MC", weight: "7,94%", value: "843,72 €", returnPct: "+28,41%", isThesis: true, thesisId: "amper" },
-      { name: "Grenergy Renovables", ticker: "GRE.MC", weight: "6,86%", value: "728,75 €", returnPct: "-20,81%", isThesis: true, thesisId: "grenergy-renovables" },
-      { name: "Atalaya Mining Plc", ticker: "ATYM.L", weight: "6,54%", value: "695,42 €", returnPct: "-19,22%", isThesis: false },
-      { name: "Pan African Resources PLC", ticker: "PAN.JO", weight: "6,01%", value: "639,09 €", returnPct: "+6,52%", isThesis: false },
-      { name: "Meliá Hotels International", ticker: "MEL.MC", weight: "5,97%", value: "634,85 €", returnPct: "+14,47%", isThesis: false },
-      { name: "Wizz Air Holdings", ticker: "WIZZ.L", weight: "5,77%", value: "613,10 €", returnPct: "+8,38%", isThesis: false },
-      { name: "Caltagirone S.p.A.", ticker: "CALT.MI", weight: "5,72%", value: "607,61 €", returnPct: "+1,27%", isThesis: false },
-      { name: "OKEA Asa", ticker: "OKEA.OL", weight: "5,71%", value: "607,21 €", returnPct: "+5,46%", isThesis: false },
-      { name: "Electrolux AB", ticker: "ELUX-A.ST", weight: "5,71%", value: "606,45 €", returnPct: "-0,52%", isThesis: false },
-      { name: "JPMorgan Chase & Co.", ticker: "JPM", weight: "5,56%", value: "591,14 €", returnPct: "-2,09%", isThesis: false },
-      { name: "Grifols, S.A.", ticker: "GRF.MC", weight: "5,38%", value: "571,92 €", returnPct: "+3,99%", isThesis: false },
-      { name: "Moody's Corporation", ticker: "MCO", weight: "5,29%", value: "561,95 €", returnPct: "+15,02%", isThesis: false },
+      { name: "Amper, S.A.", ticker: "AMP.MC", weight: "8,02%", value: "852,54 €", returnPct: "+29,75%", isThesis: true, thesisId: "amper" },
+      { name: "Grenergy Renovables", ticker: "GRE.MC", weight: "6,85%", value: "728,75 €", returnPct: "-20,81%", isThesis: true, thesisId: "grenergy-renovables" },
+      { name: "Atalaya Mining Plc", ticker: "ATYM.L", weight: "6,49%", value: "690,05 €", returnPct: "-19,84%", isThesis: false },
+      { name: "Pan African Resources PLC", ticker: "PAN.JO", weight: "6,01%", value: "639,43 €", returnPct: "+6,57%", isThesis: false },
+      { name: "Meliá Hotels International", ticker: "MEL.MC", weight: "5,93%", value: "631,06 €", returnPct: "+13,78%", isThesis: false },
+      { name: "Wizz Air Holdings", ticker: "WIZZ.L", weight: "5,77%", value: "613,36 €", returnPct: "+8,43%", isThesis: false },
+      { name: "Caltagirone S.p.A.", ticker: "CALT.MI", weight: "5,71%", value: "607,61 €", returnPct: "+1,27%", isThesis: false },
+      { name: "OKEA Asa", ticker: "OKEA.OL", weight: "5,70%", value: "605,83 €", returnPct: "+5,22%", isThesis: false },
+      { name: "Electrolux AB", ticker: "ELUX-A.ST", weight: "5,67%", value: "602,85 €", returnPct: "-1,11%", isThesis: false },
+      { name: "JPMorgan Chase & Co.", ticker: "JPM", weight: "5,58%", value: "593,59 €", returnPct: "-1,68%", isThesis: false },
+      { name: "Grifols, S.A.", ticker: "GRF.MC", weight: "5,41%", value: "575,73 €", returnPct: "+4,68%", isThesis: false },
+      { name: "Moody's Corporation", ticker: "MCO", weight: "5,30%", value: "563,80 €", returnPct: "+15,40%", isThesis: false },
       { name: "Douglas AG", ticker: "DOU.F", weight: "5,26%", value: "558,83 €", returnPct: "-4,58%", isThesis: true, thesisId: "douglas-ag" },
-      { name: "Slb N.V.", ticker: "SLB", weight: "5,03%", value: "534,18 €", returnPct: "+0,22%", isThesis: false },
-      { name: "TransDigm Group", ticker: "TDG", weight: "4,99%", value: "530,30 €", returnPct: "+3,98%", isThesis: false },
-      { name: "Colonial SFL SOCIMI", ticker: "COL.MC", weight: "4,95%", value: "526,51 €", returnPct: "+5,30%", isThesis: true, thesisId: "colonial-sfl" }
+      { name: "Slb N.V.", ticker: "SLB", weight: "5,07%", value: "539,52 €", returnPct: "+1,23%", isThesis: false },
+      { name: "TransDigm Group", ticker: "TDG", weight: "4,99%", value: "530,69 €", returnPct: "+4,06%", isThesis: false },
+      { name: "Colonial SFL SOCIMI", ticker: "COL.MC", weight: "4,94%", value: "525,47 €", returnPct: "+5,09%", isThesis: true, thesisId: "colonial-sfl" }
     ]
   },
 
@@ -144,11 +144,11 @@ const INVESTOR_DATA = {
       currency: "€",
       entryPrice: "5,25 € (0,21 € antes del contrasplit)",
       entryPriceNum: 5.25,
-      currentPrice: "5,78 €",
-      currentPriceNum: 5.78,
+      currentPrice: "5,80 €",
+      currentPriceNum: 5.80,
       targetPrice: "7,00 €",
       targetPriceNum: 7.0,
-      upside: "+21,11%",
+      upside: "+20,69%",
       horizon: "2026 - 2028",
       coverImage: "assets/img/portada-amper.webp",
       page: "tesis/amper/",
@@ -193,11 +193,11 @@ const INVESTOR_DATA = {
       currency: "€",
       entryPrice: "5,30 €",
       entryPriceNum: 5.30,
-      currentPrice: "5,10 €",
-      currentPriceNum: 5.10,
+      currentPrice: "5,09 €",
+      currentPriceNum: 5.09,
       targetPrice: "6,40 € – 7,10 €",
       targetPriceNum: 6.75,
-      upside: "+32,35%",
+      upside: "+32,61%",
       horizon: "12 - 18 meses",
       coverImage: "assets/img/portada-colonial.webp",
       page: "tesis/colonial/",
@@ -373,7 +373,7 @@ const INVESTOR_DATA = {
     ]
   },
 
-  quotesUpdatedAt: "2026-12-24T11:35:25+00:00",
+  quotesUpdatedAt: "2026-12-27T17:36:34+00:00",
 
   marketTicker: [
     {
@@ -382,9 +382,9 @@ const INVESTOR_DATA = {
       name: "IBEX 35",
       type: "index",
       badge: "ÍNDICE",
-      price: "19.523,60 pts",
-      priceNum: 19523.60,
-      changePct: "+0,30%",
+      price: "19.532,30 pts",
+      priceNum: 19532.30,
+      changePct: "+0,35%",
       isPositive: true,
       currency: "pts"
     },
@@ -394,9 +394,9 @@ const INVESTOR_DATA = {
       name: "S&P 500",
       type: "index",
       badge: "ÍNDICE",
-      price: "7.378,44 pts",
-      priceNum: 7378.44,
-      changePct: "+0,40%",
+      price: "7.430,93 pts",
+      priceNum: 7430.93,
+      changePct: "+0,71%",
       isPositive: true,
       currency: "pts"
     },
@@ -406,9 +406,9 @@ const INVESTOR_DATA = {
       name: "Euro Stoxx 50",
       type: "index",
       badge: "ÍNDICE",
-      price: "6.241,50 pts",
-      priceNum: 6241.50,
-      changePct: "+1,11%",
+      price: "6.257,19 pts",
+      priceNum: 6257.19,
+      changePct: "+1,36%",
       isPositive: true,
       currency: "pts"
     },
@@ -418,9 +418,9 @@ const INVESTOR_DATA = {
       name: "Nasdaq 100",
       type: "index",
       badge: "ÍNDICE",
-      price: "27.865,04 pts",
-      priceNum: 27865.04,
-      changePct: "+1,22%",
+      price: "28.003,51 pts",
+      priceNum: 28003.51,
+      changePct: "+0,50%",
       isPositive: true,
       currency: "pts"
     },
@@ -444,9 +444,9 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "amper",
-      price: "5,78 €",
-      priceNum: 5.78,
-      changePct: "+5,09%",
+      price: "5,80 €",
+      priceNum: 5.80,
+      changePct: "+5,45%",
       isPositive: true,
       currency: "€"
     },
@@ -457,9 +457,9 @@ const INVESTOR_DATA = {
       type: "thesis",
       badge: "TESIS",
       thesisId: "colonial",
-      price: "5,10 €",
-      priceNum: 5.10,
-      changePct: "+0,39%",
+      price: "5,09 €",
+      priceNum: 5.09,
+      changePct: "+0,30%",
       isPositive: true,
       currency: "€"
     },
