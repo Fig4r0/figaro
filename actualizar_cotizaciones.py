@@ -34,13 +34,15 @@ TICKER_MAP = [
     ("amper", "AMP.MC", "€"),
     ("colonial", "COL.MC", "€"),
     ("douglas", "DOU.F", "€"),
+    ("pan-african", "PAF.L", "p"),  # peniques
 ]
 
 THESIS_MAP = [
-    ("grenergy-renovables", "GRE.MC", 92.50),
-    ("amper", "AMP.MC", 7.00),
-    ("colonial-sfl", "COL.MC", 6.75),
-    ("douglas-ag", "DOU.F", 12.93),
+    ("grenergy-renovables", "GRE.MC", 92.50, "€"),
+    ("amper", "AMP.MC", 7.00, "€"),
+    ("colonial-sfl", "COL.MC", 6.75, "€"),
+    ("douglas-ag", "DOU.F", 12.93, "€"),
+    ("pan-african-resources", "PAF.L", 143.00, "p"),
 ]
 
 
@@ -105,14 +107,14 @@ def update_once(push: bool = True) -> bool:
         print("[ERROR] No se encontró el bloque marketTicker en data.js", file=sys.stderr)
         return False
 
-    # 1. Actualizar las 4 tesis activas (precio actual + potencial) en head_js
-    for thesis_id, sym, target_num in THESIS_MAP:
+    # 1. Actualizar las 5 tesis activas (precio actual + potencial) en head_js
+    for thesis_id, sym, target_num, unit in THESIS_MAP:
         if sym not in quotes:
             continue
         price, _ = quotes[sym]
         upside = ((target_num - price) / price) * 100.0
         sign = "+" if upside >= 0 else ""
-        price_str = f"{fmt_es_num(price)} €"
+        price_str = f"{fmt_es_num(price)} {unit}"
         upside_str = f"{sign}{fmt_es_num(upside)}%"
 
         pattern = re.compile(
@@ -127,7 +129,7 @@ def update_once(push: bool = True) -> bool:
         if n != 1:
             print(f"[WARN] No se encontró bloque de tesis para {thesis_id}", file=sys.stderr)
 
-    # 2. Actualizar los 8 elementos del marketTicker en ticker_js
+    # 2. Actualizar los 9 elementos del marketTicker en ticker_js
     for item_id, sym, currency in TICKER_MAP:
         if sym not in quotes:
             continue
@@ -137,7 +139,7 @@ def update_once(push: bool = True) -> bool:
         elif currency == "$":
             price_str = f"${fmt_es_num(price)}"
         else:
-            price_str = f"{fmt_es_num(price)} €"
+            price_str = f"{fmt_es_num(price)} {currency}"
 
         is_pos = "true" if pct >= 0 else "false"
         sign = "+" if pct >= 0 else ""
@@ -171,7 +173,7 @@ def update_once(push: bool = True) -> bool:
             [
                 JSC_BIN,
                 "-e",
-                "load('data.js'); if (!INVESTOR_DATA || INVESTOR_DATA.marketTicker.length !== 8) throw 'invalid';",
+                "load('data.js'); if (!INVESTOR_DATA || INVESTOR_DATA.marketTicker.length !== 9) throw 'invalid';",
             ],
             cwd=REPO_DIR,
             capture_output=True,

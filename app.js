@@ -277,7 +277,7 @@ function renderTheses(thesesList) {
 
     card.innerHTML = `
       <div class="thesis-card-img-wrap">
-        <img src="${item.coverImage}" alt="Sede o instalaciones de ${item.company}" width="900" height="560" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        <img src="${item.coverImage}" alt="${item.coverAlt || `Sede o instalaciones de ${item.company}`}" width="900" height="560" loading="lazy" decoding="async" onerror="this.style.display='none'">
         <span class="thesis-card-rating-badge">${item.ratingBadge || item.statusLabel}</span>
       </div>
 
@@ -882,6 +882,8 @@ async function initDynamicQuotes() {
           // Formateo según divisa
           if (thesis.currency === '$') {
             thesis.currentPrice = `$${livePrice.toFixed(2)}`;
+          } else if (thesis.currency === 'p') {
+            thesis.currentPrice = `${livePrice.toFixed(2).replace('.', ',')} p`; // peniques, bolsa de Londres
           } else {
             thesis.currentPrice = `${livePrice.toFixed(2).replace('.', ',')} €`;
           }
@@ -930,8 +932,8 @@ async function initDynamicQuotes() {
             let formattedPrice = '';
             if (item.currency === '$') {
               formattedPrice = `$${livePrice.toFixed(2)}`;
-            } else if (item.currency === '€') {
-              formattedPrice = `${livePrice.toFixed(2).replace('.', ',')} €`;
+            } else if (item.currency === '€' || item.currency === 'p') {
+              formattedPrice = `${livePrice.toFixed(2).replace('.', ',')} ${item.currency}`;
             } else {
               // Puntos de índice con separador de miles
               formattedPrice = `${new Intl.NumberFormat('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' }).format(livePrice)} pts`;

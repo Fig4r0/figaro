@@ -61,7 +61,7 @@ const INVESTOR_DATA = {
       { name: "Amper, S.A.", ticker: "AMP.MC", weight: "8,02%", value: "852,54 €", returnPct: "+29,75%", isThesis: true, thesisId: "amper" },
       { name: "Grenergy Renovables", ticker: "GRE.MC", weight: "6,85%", value: "728,75 €", returnPct: "-20,81%", isThesis: true, thesisId: "grenergy-renovables" },
       { name: "Atalaya Mining Plc", ticker: "ATYM.L", weight: "6,49%", value: "690,05 €", returnPct: "-19,84%", isThesis: false },
-      { name: "Pan African Resources PLC", ticker: "PAN.JO", weight: "6,01%", value: "639,43 €", returnPct: "+6,57%", isThesis: false },
+      { name: "Pan African Resources PLC", ticker: "PAN.JO", weight: "6,01%", value: "639,43 €", returnPct: "+6,57%", isThesis: true, thesisId: "pan-african-resources" },
       { name: "Meliá Hotels International", ticker: "MEL.MC", weight: "5,93%", value: "631,06 €", returnPct: "+13,78%", isThesis: false },
       { name: "Wizz Air Holdings", ticker: "WIZZ.L", weight: "5,77%", value: "613,36 €", returnPct: "+8,43%", isThesis: false },
       { name: "Caltagirone S.p.A.", ticker: "CALT.MI", weight: "5,71%", value: "607,61 €", returnPct: "+1,27%", isThesis: false },
@@ -79,6 +79,54 @@ const INVESTOR_DATA = {
 
   // 3. Catálogo de Tesis de Inversión Reales de Jaime Danús
   theses: [
+    {
+      id: "pan-african-resources",
+      ticker: "LSE: PAF",
+      symbol: "PAF.L",
+      company: "Pan African Resources",
+      sector: "Materiales / Minería de oro en Sudáfrica y Australia",
+      category: "materiales",
+      status: "active",
+      statusLabel: "COMPRA",
+      ratingBadge: "Convicción Media",
+      date: "29 de diciembre de 2026",
+      updated: "27 de diciembre de 2026",
+      currency: "p",
+      entryPrice: "98,70 p",
+      entryPriceNum: 98.7,
+      currentPrice: "98,70 p",
+      currentPriceNum: 98.70,
+      targetPrice: "143,00 p",
+      targetPriceNum: 143,
+      upside: "+44,88%",
+      horizon: "3 años",
+      coverImage: "assets/img/portada-pan-african.webp",
+      coverAlt: "Ilustración de una mina a cielo abierto",
+      page: "tesis/pan-african/",
+      pdfFile: "documentos/Tesis_06_PanAfrican.pdf",
+      summary: "Minera de oro que saca casi la mitad de sus onzas de volver a tratar residuos de minas antiguas. Cuesta menos que cinco de sus seis rivales con el oro al mismo precio. Con el oro de hoy el margen es escaso: compro hasta 100 peniques.",
+      simplified: {
+        whatTheyDo: "Saca oro en Sudáfrica y Australia de dos formas: excavando en minas y volviendo a tratar los residuos que dejaron minas antiguas, que es más barato.",
+        theOpportunity: "El mercado trata a todas las mineras como una apuesta por el oro. Pan African cuesta 5,7 veces su margen previsto y la mediana de seis rivales es 7,5. También hay motivos para el descuento: mucha inversión pendiente y un proceso penal abierto por permisos en Barberton.",
+        theTurnaround: "Que el oro no baje de 3.600 $ la onza, que las obras no se pasen de presupuesto y que reponga las reservas que gasta. El primer examen son las cuentas de febrero."
+      },
+      analysis: {
+        pitch: "Ya no tiene deuda neta, saca el 45% de sus onzas de residuos a unos 1.334 $ y se paga menos que casi todas sus rivales. El punto débil es la inversión: la caja libre bajará de 400 a unos 137 M$ este ejercicio.",
+        moats: [
+          "Residuos: no hay que bajar a una mina, y ha puesto en marcha cuatro plantas desde 2013.",
+          "Es un foso estrecho: cubre la mitad del negocio y los residuos baratos se acaban hacia 2034.",
+          "No puede subir precios: el del oro se lo dan."
+        ],
+        valuation: "Flujos de caja con el oro a 4.108 $ desde julio de 2027, una tasa del 8% sin inflación y reservas que se reponen: 143 peniques. Con el oro a 3.640 $ serían 100, y si además no repone reservas, 63. Al múltiplo de sus rivales, 127. Precio máximo de compra: 100 peniques.",
+        risks: [
+          "Que el oro siga bajando: por debajo de 3.600 $ no queda margen.",
+          "Que las obras cuesten más de lo previsto o produzca menos.",
+          "El proceso penal de Barberton por permisos ambientales, todavía abierto.",
+          "Permisos mineros: el de Mogale vence en 2029."
+        ],
+        charts: []
+      }
+    },
     {
       id: "grenergy-renovables",
       ticker: "BME: GRE",
@@ -373,7 +421,7 @@ const INVESTOR_DATA = {
     ]
   },
 
-  quotesUpdatedAt: "2026-12-28T23:08:40+00:00",
+  quotesUpdatedAt: "2026-12-28T23:15:43+00:00",
 
   marketTicker: [
     {
@@ -475,6 +523,19 @@ const INVESTOR_DATA = {
       changePct: "-0,73%",
       isPositive: false,
       currency: "€"
+    },
+    {
+      id: "pan-african",
+      symbol: "PAF.L",
+      name: "Pan African ($PAF)",
+      type: "thesis",
+      badge: "TESIS",
+      thesisId: "pan-african-resources",
+      price: "98,70 p",
+      priceNum: 98.70,
+      changePct: "+3,19%",
+      isPositive: true,
+      currency: "p"
     }
   ]
 };

@@ -11,7 +11,7 @@
       const q = d.quotes && d.quotes[caja.dataset.symbol];
       if (!q || !(q.price > 0)) return;
       const pot = (Number(caja.dataset.objetivo) / q.price - 1) * 100;
-      caja.querySelector('[data-precio]').textContent = num(q.price) + '\u00a0€';
+      caja.querySelector('[data-precio]').textContent = num(q.price) + '\u00a0' + (caja.dataset.unidad || '€');
       caja.querySelector('[data-potencial]').textContent = (pot >= 0 ? '+' : '') + num(pot) + '%';
       caja.querySelector('[data-hora]').textContent = new Date(d.timestamp).toLocaleString('es-ES', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
     } catch (e) { /* se queda el precio de la fecha de la tesis */ }
