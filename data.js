@@ -20,10 +20,10 @@ const INVESTOR_DATA = {
     rankiaPublicUrl: "https://myportfolio.rankia.com/portfolios/public/64ae6d6b-8717-4959-add8-2eddeb9287eb?cmp=1&metric=twr&tab=posiciones",
     stats: {
       period: "2 oct 2026 – 24 dic 2026",
-      alpha: "+7,14%", // puntos porcentuales frente al ETF en dólares
-      alphaBenchmark: "Vanguard S&P 500 ETF (USD, con dividendos)",
+      alpha: "+2,20%", // puntos porcentuales frente al ETF en euros
+      alphaBenchmark: "Vanguard S&P 500 ETF (en euros, con dividendos)",
       portfolioReturn: "+3,64%",
-      benchmarkReturn: "-3,50%",
+      benchmarkReturn: "+1,44%",
       mwr: "+3,75%",
       totalValue: "10.628,79 €",
       investedCapital: "9.859,11 € (92,71%)",
@@ -32,11 +32,11 @@ const INVESTOR_DATA = {
       openPositionsCount: "16 Posiciones Activas"
     },
 
-    // Rentabilidad acumulada diaria (%): TWR de Rankia y VOO en dólares con dividendos (Yahoo Finance)
+    // Rentabilidad acumulada diaria (%): TWR de Rankia y VOO con dividendos pasado a euros con el cambio al cierre de Nueva York (Yahoo Finance)
     chart: {
       labels: ["2 oct", "5 oct", "6 oct", "7 oct", "8 oct", "9 oct", "12 oct", "13 oct", "14 oct", "15 oct", "16 oct", "19 oct", "20 oct", "21 oct", "22 oct", "23 oct", "26 oct", "27 oct", "28 oct", "29 oct", "30 oct", "2 nov", "3 nov", "4 nov", "5 nov", "6 nov", "9 nov", "10 nov", "11 nov", "12 nov", "13 nov", "16 nov", "17 nov", "18 nov", "19 nov", "20 nov", "23 nov", "24 nov", "25 nov", "26 nov", "27 nov", "30 nov", "1 dic", "2 dic", "3 dic", "4 dic", "7 dic", "8 dic", "9 dic", "10 dic", "11 dic", "14 dic", "15 dic", "16 dic", "17 dic", "18 dic", "21 dic", "22 dic", "23 dic", "24 dic"],
       portfolioData: [0.02, 1.06, 2.11, 0.77, -0.09, 1.76, 2.3, 1.65, 1.07, 1.27, 2.25, 0.67, 0.97, 1.39, -0.62, -1.07, 0.34, 2.54, 1.78, 2.93, 1.67, 4.17, 4.77, 6.89, 5.64, 6.12, 7.89, 7.49, 7.8, 6.85, 6.02, 5.34, 3.72, 1.41, -1.0, -4.01, -1.65, -2.45, -2.67, -1.14, 0.0, -0.04, 0.79, 0.81, -0.01, -0.05, -0.21, -0.41, -0.1, -1.26, -2.24, -2.76, -2.74, -2.96, -0.86, 0.95, 1.23, 1.66, 2.86, 3.64],
-      benchmarkData: [0.0, 0.68, 1.22, 0.96, 0.53, 1.14, 1.07, 1.08, -0.02, 0.27, -0.84, -0.42, -0.1, 0.45, -0.74, -1.27, -0.58, 0.0, 0.33, -0.03, -1.8, -2.29, -1.98, -0.39, -4.74, -4.46, -2.21, -2.55, -1.3, -1.63, -2.0, -3.86, -4.85, -5.12, -7.0, -10.18, -6.17, -6.62, -6.88, -6.88, -5.34, -4.9, -3.99, -4.01, -3.97, -5.39, -6.31, -5.89, -5.86, -8.59, -8.35, -9.4, -10.53, -9.57, -6.58, -5.21, -4.66, -5.03, -4.25, -3.5]
+      benchmarkData: [0.0, 1.03, 1.21, 1.52, 0.92, 1.66, 2.02, 1.63, 0.91, 0.66, -0.66, 0.0, 0.1, 0.66, -0.37, -0.71, 0.13, 1.09, 1.26, 0.82, -1.0, -1.73, -1.39, -0.14, -4.41, -3.47, -1.91, -1.72, 0.21, 0.15, 0.08, -1.56, -2.68, -2.68, -4.61, -7.78, -3.09, -4.13, -4.49, -4.42, -2.55, -1.64, -0.46, -0.29, -0.01, -1.66, -2.98, -2.5, -2.69, -4.34, -4.31, -5.07, -6.45, -4.56, -1.97, 0.08, 0.33, -0.09, 0.97, 1.44]
     },
 
     // Ventas totales y parciales
