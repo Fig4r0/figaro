@@ -85,7 +85,7 @@ function initTrackRecordChart() {
       labels: chartData.labels,
       datasets: [
         {
-          label: 'Mi Cartera (Rankia)',
+          label: 'Mi cartera',
           data: chartData.portfolioData,
           borderColor: '#a8c1e6',
           backgroundColor: (c) => { const g = c.chart.ctx.createLinearGradient(0, 0, 0, c.chart.height || 400); g.addColorStop(0, 'rgba(168, 193, 230, 0.18)'); g.addColorStop(1, 'rgba(168, 193, 230, 0)'); return g; },
@@ -313,7 +313,7 @@ function renderTheses(thesesList) {
             <span class="val text-success upside-val" data-upside-ticker="${item.symbol}">${item.upside}</span>
           </div>
         </div>
-        <p class="thesis-interest">Declaración de intereses: este valor está en mi cartera pública de Rankia.</p>
+        <p class="thesis-interest">Declaración de intereses: este valor está en mi cartera pública.</p>
       </div>
 
       <div class="card-footer">
@@ -573,7 +573,7 @@ function openThesisModal(thesisId) {
 
       ${risksHtml}
     </div>
-    <p class="thesis-interest">Declaración de intereses: ${thesis.company} está en mi cartera pública de Rankia. Opinión personal actualizada el ${thesis.updated}.</p>
+    <p class="thesis-interest">Declaración de intereses: ${thesis.company} está en mi cartera pública. Opinión personal actualizada el ${thesis.updated}.</p>
   `;
 
   // Mostrar modal
