@@ -306,7 +306,7 @@ function renderTheses(thesesList) {
           </div>
           <div class="thesis-metric-item">
             <span class="lbl">Objetivo actual:</span>
-            <span class="val">${item.targetPrice}</span>
+            <span class="val">${item.targetPrice}${item.originalTarget ? `<small class="obj-antes">Revisado · antes <s>${item.originalTarget}</s></small>` : ''}</span>
           </div>
           <div class="thesis-metric-item">
             <span class="lbl">${isClosed ? 'Retorno Monetizado:' : 'Potencial a Objetivo:'}</span>

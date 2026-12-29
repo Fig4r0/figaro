@@ -3192,3 +3192,5 @@ button, input, select, textarea { font-family: inherit; }
 
 .hero-tabla td small { display: block; color: var(--text-muted); font-size: 0.8rem; }
 @media (max-width: 640px) { .hero-tabla td small { font-size: 0.72rem; } }
+.obj-antes { display: block; color: var(--text-muted); font-size: 0.8rem; font-weight: 400; }
+.hero-tabla s { color: var(--text-muted); }

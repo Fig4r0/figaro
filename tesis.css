@@ -75,3 +75,14 @@
 @media print { .t-barra-sup, .t-acciones, .t-indice, .t-mas, .t-pie { display: none; } }
 /* cabecera marina */
 .t-barra-sup { background: #090f1b; }
+
+/* Tesis revisada: objetivo nuevo junto al original */
+.t-revision { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 32px; margin: 0 0 24px; padding: 16px 20px; border: 1px solid var(--accent); border-radius: 6px; background: rgba(168, 193, 230, 0.08); }
+.t-revision p { margin: 0; color: var(--text-main); }
+.t-revision dl { display: flex; flex-wrap: wrap; gap: 10px 32px; margin: 0; }
+.t-revision dt { color: var(--text-muted); font-size: 0.8rem; }
+.t-revision dd { margin: 0; color: var(--text-main); font-variant-numeric: tabular-nums; }
+.t-revision s, .hero-tabla s { color: var(--text-muted); }
+.t-revision dd b { margin-left: 6px; font-size: 1.12rem; }
+.t-barra.es-rev .t-barra-n, .t-barra.es-rev b { color: var(--text-main); font-weight: 600; }
+.t-barra.es-rev .t-barra-v i { background: repeating-linear-gradient(135deg, var(--accent) 0 5px, transparent 5px 9px); }
