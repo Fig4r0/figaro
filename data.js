@@ -216,7 +216,7 @@ const INVESTOR_DATA = {
           "Posicionamiento único en tecnologías de uso dual: comunicaciones de misión crítica (TETRA/LTE/5G) y estructuras para eólica marina / offshore (Navacel).",
           "Financiación mixta de las compras: efectivo, acciones nuevas y un coinversor (COFIDES, con 50 M€)."
         ],
-        valuation: "Ajuste sobre mi modelo DCF de julio (WACC del 8,12%): valor de empresa de 924,9 M€, menos 236,2 M€ de deuda con Teltronic incluida y 91,2 M€ de minoritarios, entre 98,7 M de acciones. El modelo da 6,05 €. Mantengo el objetivo de julio, 7,68 €, que supone pagar 14,5x el EBITDA de 2026 con Teltronic. Precio máximo de compra: 5,38 €.",
+        valuation: "Mi modelo DCF de julio (WACC del 8,12%), con la deuda y las acciones de hoy: 898 M€ del negocio sin Teltronic, más unos 195 M€ de Teltronic a lo que ha costado, menos 236,2 M€ de deuda y 91,2 M€ de minoritarios, entre 98,7 M de acciones. Da 7,75 €. Mantengo el objetivo de julio, 7,68 €. Precio máximo de compra: 5,38 €.",
         risks: [
           "Deuda en el límite: unas 2,95x EBITDA con Teltronic, según mi cálculo, frente a un máximo de 3,0x.",
           "Riesgo de dilución accionarial por pagos mixtos en adquisiciones.",
