@@ -295,7 +295,7 @@ function renderTheses(thesesList) {
 
         <div class="thesis-metrics">
           <div class="thesis-metric-item">
-            <span class="lbl">Precio al publicar (${item.date}):</span>
+            <span class="lbl">Precio en la tesis (${item.date}):</span>
             <span class="val">${item.entryPrice}</span>
           </div>
           <div class="thesis-metric-item live-metric-item">
@@ -305,7 +305,7 @@ function renderTheses(thesesList) {
             </span>
           </div>
           <div class="thesis-metric-item">
-            <span class="lbl">Precio Objetivo:</span>
+            <span class="lbl">Objetivo actual:</span>
             <span class="val">${item.targetPrice}</span>
           </div>
           <div class="thesis-metric-item">
@@ -426,7 +426,7 @@ function openThesisModal(thesisId) {
   if (titleEl) titleEl.textContent = `${thesis.company} (${thesis.ticker})`;
 
   const dateEl = document.getElementById('modal-date');
-  if (dateEl) dateEl.textContent = `${thesis.date} · Actualizada el ${thesis.updated}`;
+  if (dateEl) dateEl.textContent = `${thesis.date} · Seguimiento del ${thesis.updated}`;
 
   const horizonEl = document.getElementById('modal-horizon');
   if (horizonEl) horizonEl.textContent = thesis.horizon;

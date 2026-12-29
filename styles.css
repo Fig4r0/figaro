@@ -3189,3 +3189,6 @@ button, input, select, textarea { font-family: inherit; }
   .hero-panel { padding: 18px 14px; }
   .hero-tabla th, .hero-tabla td { font-size: 0.8rem; padding-right: 5px; }
 }
+
+.hero-tabla td small { display: block; color: var(--text-muted); font-size: 0.8rem; }
+@media (max-width: 640px) { .hero-tabla td small { font-size: 0.72rem; } }

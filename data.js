@@ -137,7 +137,7 @@ const INVESTOR_DATA = {
       status: "active",
       statusLabel: "COMPRA",
       ratingBadge: "Convicción Media-Alta",
-      date: "Octubre 2026",
+      date: "3 de octubre de 2026",
       updated: "23 de diciembre de 2026",
       currency: "€",
       entryPrice: "73,60 €",
