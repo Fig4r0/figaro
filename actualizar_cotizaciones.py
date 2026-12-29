@@ -39,7 +39,7 @@ TICKER_MAP = [
 
 THESIS_MAP = [
     ("grenergy-renovables", "GRE.MC", 92.50, "€"),
-    ("amper", "AMP.MC", 7.00, "€"),
+    ("amper", "AMP.MC", 7.68, "€"),
     ("colonial-sfl", "COL.MC", 6.75, "€"),
     ("douglas-ag", "DOU.F", 12.93, "€"),
     ("pan-african-resources", "PAF.L", 143.00, "p"),
