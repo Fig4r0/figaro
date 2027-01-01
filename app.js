@@ -173,34 +173,32 @@ function paginaDe(id) {
 }
 
 function renderTrackRecordTables() {
-  // A) Posiciones Cerradas
-  const closedTbody = document.getElementById('closed-positions-body');
-  if (closedTbody && INVESTOR_DATA.trackRecord.closedPositions) {
-    closedTbody.innerHTML = '';
-    INVESTOR_DATA.trackRecord.closedPositions.forEach(item => {
-      const tr = document.createElement('tr');
-      const isPositive = item.returnPct.startsWith('+');
-
-      tr.innerHTML = `
+  // A) Posiciones cerradas y ajustes de peso
+  const filaVenta = (item, finales) => {
+    const color = item.returnPct.startsWith('+') ? 'text-success' : 'text-danger';
+    return `
+      <tr>
         <td>
           <strong>${item.asset}</strong>
           <span style="font-size: 0.75rem; color: var(--text-muted); display: block; font-family: var(--font-mono);">${item.ticker}</span>
         </td>
-        <td class="${isPositive ? 'text-success' : 'text-danger'}"><strong>${item.returnPct}</strong></td>
-        <td class="${isPositive ? 'text-success' : 'text-danger'}">${item.profitEur}</td>
+        <td class="${color}"><strong>${item.returnPct}</strong></td>
+        <td class="${color}">${item.profitEur}</td>
         <td>${item.totalIncome}</td>
-        <td style="color: var(--text-muted);">${item.closeDate}</td>
-        <td>
-          <div style="display: flex; align-items: center; gap: 8px;">
-            <span class="status-pill ${isPositive ? 'status-active' : 'status-closed'}">
-              ${item.status}
-            </span>
-            ${item.thesisId ? `<a class="btn-read-thesis" style="font-size: 0.75rem; padding: 2px 6px;" href="${paginaDe(item.thesisId)}">Leer tesis</a>` : ''}
-          </div>
-        </td>
-      `;
-      closedTbody.appendChild(tr);
-    });
+        ${finales.map(celda => `<td style="color: var(--text-muted);">${celda}</td>`).join('')}
+      </tr>`;
+  };
+  const closedTbody = document.getElementById('closed-positions-body');
+  if (closedTbody) {
+    closedTbody.innerHTML = (INVESTOR_DATA.trackRecord.closedPositions || [])
+      .map(item => filaVenta(item, [item.openDate, item.closeDate])).join('');
+  }
+  const trimmedTbody = document.getElementById('trimmed-positions-body');
+  if (trimmedTbody) {
+    trimmedTbody.innerHTML = (INVESTOR_DATA.trackRecord.trimmedPositions || [])
+      .map(item => filaVenta(item, [item.saleDate, item.thesisId
+        ? `<a class="btn-read-thesis" style="font-size: 0.8rem; font-weight: 600;" href="${paginaDe(item.thesisId)}">Leer tesis</a>`
+        : '—'])).join('');
   }
 
   // B) Cartera Activa (14 Posiciones — Estilo FactSet/Bloomberg)
