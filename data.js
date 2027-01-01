@@ -152,6 +152,7 @@ const INVESTOR_DATA = {
       coverImage: "assets/img/portada-grenergy.webp",
       page: "tesis/grenergy/",
       pdfFile: "documentos/Tesis_05_Grenergy.pdf",
+      calcFile: "documentos/Calculo_Grenergy.pdf", // explicación del cálculo, 6 páginas
       summary: "Construye baterías gigantes para guardar energía solar y venderla de noche, cuando la electricidad es más cara. La acción ha caído desde octubre por un trimestre flojo, más deuda y varios retrasos. Bajo el precio objetivo, pero mantengo la idea.",
       simplified: {
         whatTheyDo: "Construye y opera grandes parques de energía solar combinados con sistemas masivos de baterías (BESS) capaces de inyectar luz limpia durante las horas nocturnas en Chile, España y otros mercados.",
@@ -159,14 +160,14 @@ const INVESTOR_DATA = {
         theTurnaround: "Que los proyectos en construcción entren en funcionamiento a tiempo. La compañía calcula más de 250 M€ de EBITDA anual cuando estén en marcha los que ya opera o construye. Oviedo y Escuderos se han retrasado al tercer trimestre de 2027."
       },
       analysis: {
-        pitch: "La deuda neta es de 1.224 M€ y 5,1x EBITDA, pero con la definición de los contratos de deuda el ratio es de 1,8x. En junio, el 65% no tenía recurso a la matriz. El mercado castiga un trimestre sin ventas de proyectos (EBITDA de 14,6 M€, −40,9%), que no cambia el valor de lo que se está construyendo.",
+        pitch: "La deuda neta es de 1.224 M€ y 5,3x EBITDA de los últimos doce meses, pero con la definición de los contratos de deuda el ratio es de 1,8x. En junio, el 65% no tenía recurso a la matriz. El mercado castiga un trimestre sin ventas de proyectos (EBITDA de 14,6 M€, −40,9%), que no cambia el valor de lo que se está construyendo.",
         moats: [
-          "Escala pionera en almacenamiento (First-mover BESS): Oasis Atacama es el mayor proyecto BESS de América, con un pipeline de 63 GWh e integración vertical en baterías con CATL y BYD.",
+          "Escala pionera en almacenamiento (First-mover BESS): Oasis Atacama es el mayor proyecto BESS de América, con un pipeline de 60 GWh e integración vertical en baterías con CATL y BYD.",
           "Desvinculación de la 'curva de pato' solar: capacidad de inyectar energía nocturna capturando los precios más altos del pool eléctrico.",
           "Contratos tipo peaje y derisking regulatorio: Tollings financieros a 10-12 años y mercados de capacidad (UK a 15 años, Polonia a 17 años) con flujos indexados al IPC.",
           "Track record probado de rotación de activos: 73 proyectos rotados desde 2017 a una media de 1,6x EV/IC, autofinanciando el crecimiento sin diluir al accionista."
         ],
-        valuation: "Suma de las Partes con los últimos doce meses (D&C a 8-10x, Energía a 10-13x EV/EBITDA): el negocio actual vale unos 44 €/acción en el caso base y 26 € en el conservador. Al crecimiento le quito un 15% por los retrasos y los tipos. Precio objetivo de 90-95 € (antes, 105-110 €). Precio máximo de compra: 64,75 €.",
+        valuation: "Suma de las Partes con los últimos doce meses (D&C a 8-10x, Energía a 10-13x EV/EBITDA): el negocio actual vale unos 44 €/acción en el caso base y 26 € en el conservador. Al crecimiento le quito un 15% por los retrasos y los tipos. Precio objetivo de 90-95 € (antes, 105-110 €), hacia 2029 y si la compañía cumple su plan; traído a hoy serían unos 70 €. Precio máximo de compra: 64,75 €.",
         risks: [
           "Cuellos de botella logísticos o disrupción en la cadena asiática de contenedores de baterías.",
           "Refinanciación de la deuda corporativa (35% restante con bono verde al 5,0%).",

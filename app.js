@@ -568,7 +568,7 @@ function openThesisModal(thesisId) {
 
       <h4>Valoración, Modelo y Margen de Seguridad</h4>
       <p>${a.valuation}</p>
-      ${thesis.calcFile ? `<p><a href="${thesis.calcFile}" target="_blank" rel="noopener">Ver cómo calculo los ${thesis.targetPrice}, paso a paso (PDF)</a></p>` : ''}
+      ${thesis.calcFile ? `<p><a href="${thesis.calcFile}" target="_blank" rel="noopener">Ver cómo calculo los ${thesis.targetPrice.replace(/,00 €/g, '').replace(' – ', '–').replace(/(\d)$/, '$1 €')}, paso a paso (PDF)</a></p>` : ''}
 
       ${chartsHtml}
 
