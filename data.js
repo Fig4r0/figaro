@@ -202,6 +202,7 @@ const INVESTOR_DATA = {
       coverImage: "assets/img/portada-amper.webp",
       page: "tesis/amper/",
       pdfFile: "documentos/Tesis_02_Amper.pdf",
+      calcFile: "documentos/Calculo_DCF_Amper.pdf", // explicación del DCF, 6 páginas
       summary: "Compañía tecnológica e industrial española en transformación hacia la defensa y las comunicaciones críticas. Ya ha cerrado la compra de Teltronic. El negocio va mejor de lo que esperaba, pero la acción está cerca de máximos y la deuda, en el límite. Mantengo.",
       simplified: {
         whatTheyDo: "Diseña y fabrica redes de telecomunicaciones seguras para cuerpos policiales, emergencias y defensa nacional, junto con grandes estructuras metálicas para parques de energía eólica marina.",
