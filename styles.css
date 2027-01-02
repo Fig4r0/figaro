@@ -3194,3 +3194,6 @@ button, input, select, textarea { font-family: inherit; }
 @media (max-width: 640px) { .hero-tabla td small { font-size: 0.72rem; } }
 .obj-antes { display: block; color: var(--text-muted); font-size: 0.8rem; font-weight: 400; }
 .hero-tabla s { color: var(--text-muted); }
+.chart-legend-custom { flex-wrap: wrap; gap: 8px 20px; }
+.legend-item { white-space: nowrap; }
+.legend-dot { flex-shrink: 0; }

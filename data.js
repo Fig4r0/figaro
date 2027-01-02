@@ -20,10 +20,12 @@ const INVESTOR_DATA = {
     rankiaPublicUrl: "https://myportfolio.rankia.com/portfolios/public/64ae6d6b-8717-4959-add8-2eddeb9287eb?cmp=1&metric=twr&tab=posiciones",
     stats: {
       period: "2 oct 2026 – 31 dic 2026",
-      alpha: "+4,39%", // puntos porcentuales frente al ETF en euros
-      alphaBenchmark: "Vanguard S&P 500 ETF (en euros, con dividendos)",
+      alpha: "0,00%", // puntos porcentuales frente a Europa
+      alphaBenchmark: "Europa: iShares STOXX Europe 600 (con dividendos)",
       portfolioReturn: "+5,12%",
-      benchmarkReturn: "+0,73%",
+      benchmarkReturn: "+5,12%",
+      secondaryBenchmark: "S&P 500: Vanguard ETF (en euros, con dividendos)",
+      secondaryReturn: "+0,73%",
       mwr: "+5,25%",
       totalValue: "10.780,33 €",
       investedCapital: "10.007,00 € (92,81%)",
@@ -32,10 +34,11 @@ const INVESTOR_DATA = {
       openPositionsCount: "16 Posiciones Activas"
     },
 
-    // Rentabilidad acumulada diaria (%): TWR de Rankia y VOO con dividendos pasado a euros con el cambio al cierre de Nueva York (Yahoo Finance)
+    // Rentabilidad acumulada diaria (%): TWR de Rankia; Europa, EXSA.DE con dividendos (Xetra no abrió el 31 dic: se repite el precio del 30); S&P 500, VOO con dividendos pasado a euros con el cambio al cierre de Nueva York (Yahoo Finance)
     chart: {
       labels: ["2 oct", "5 oct", "6 oct", "7 oct", "8 oct", "9 oct", "12 oct", "13 oct", "14 oct", "15 oct", "16 oct", "19 oct", "20 oct", "21 oct", "22 oct", "23 oct", "26 oct", "27 oct", "28 oct", "29 oct", "30 oct", "2 nov", "3 nov", "4 nov", "5 nov", "6 nov", "9 nov", "10 nov", "11 nov", "12 nov", "13 nov", "16 nov", "17 nov", "18 nov", "19 nov", "20 nov", "23 nov", "24 nov", "25 nov", "26 nov", "27 nov", "30 nov", "1 dic", "2 dic", "3 dic", "4 dic", "7 dic", "8 dic", "9 dic", "10 dic", "11 dic", "14 dic", "15 dic", "16 dic", "17 dic", "18 dic", "21 dic", "22 dic", "23 dic", "24 dic", "28 dic", "29 dic", "30 dic", "31 dic"],
       portfolioData: [0.02, 1.06, 2.11, 0.77, -0.09, 1.76, 2.3, 1.69, 1.11, 1.31, 2.29, 0.7, 1.0, 1.43, -0.58, -1.03, 0.37, 2.58, 1.82, 2.98, 1.72, 4.2, 4.81, 6.94, 5.68, 6.18, 7.93, 7.53, 7.84, 6.9, 6.06, 5.38, 3.77, 1.45, -0.96, -3.97, -1.62, -2.42, -2.63, -1.11, 0.04, 0.0, 0.83, 0.84, 0.02, -0.01, -0.18, -0.38, -0.07, -1.23, -2.2, -2.72, -2.71, -2.93, -0.82, 0.99, 1.29, 1.72, 2.85, 3.8, 4.06, 4.8, 4.86, 5.12],
+      europeData: [0.0, 0.3, 0.77, -0.18, -0.99, 0.06, 0.62, 0.58, 0.98, 1.44, 2.16, 1.29, 1.26, 2.14, 0.99, 0.64, 1.37, 1.92, 2.06, 2.85, 2.45, 2.91, 2.29, 4.24, 4.0, 2.7, 4.06, 4.25, 5.12, 5.23, 5.28, 5.0, 3.1, 2.03, 1.25, -0.9, 1.07, 0.43, -0.66, 1.17, 2.24, 2.3, 3.13, 4.25, 4.33, 4.36, 3.98, 3.76, 4.16, 2.89, 2.25, 1.9, 0.77, -0.02, 1.11, 1.11, 2.89, 3.43, 4.39, 4.39, 5.31, 5.13, 5.12, 5.12],
       benchmarkData: [0.0, 1.03, 1.21, 1.52, 0.92, 1.66, 2.02, 1.63, 0.91, 0.66, -0.66, 0.0, 0.1, 0.66, -0.37, -0.71, 0.13, 1.09, 1.26, 0.82, -1.0, -1.73, -1.39, -0.14, -4.41, -3.47, -1.91, -1.72, 0.21, 0.15, 0.08, -1.56, -2.68, -2.68, -4.61, -7.78, -3.09, -4.13, -4.49, -4.42, -2.55, -1.64, -0.46, -0.29, -0.01, -1.66, -2.98, -2.5, -2.69, -4.34, -4.31, -5.07, -6.45, -4.56, -1.97, 0.08, 0.33, -0.09, 0.97, 1.44, 1.63, 1.66, 1.04, 0.73]
     },
 
